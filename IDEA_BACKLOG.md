@@ -71,17 +71,16 @@ P6. QQQ lagging SPY >= 2-3% over 10d as an early heads-up (2.5x base rate live, 
     (Yahoo, 1999+). If the sandbox can't fetch it, add a fetch step to a workflow_dispatch workflow and say so.
 P7. 2-day GEX confirmation: a 1-day GEX flip positive after >=3 negative days (Nov 4) preceded a >=3% dip 3/15 times
     live. Test whether requiring 2 consecutive positive days before GREEN reduces false all-clears.
-P8. (new 2026-11-07) STRONG_BUY re-fire / "early not confirmed" problem. Live: 7 STRONG_BUYs Oct 16-Nov 3 (SPY 752-764,
-    composite 4.5-4.7, VIX 18.4-21.2) all -2.2% to -3.7% by 11-06; the gate never blocked them. Test, with the deep proxy
-    (RSI<50/SKEW>138/VIX>17 legs, no GEX): (a) first fire of a cluster vs re-fires when legs already fired >=3 of prior
-    10 days and price is below the first fire; (b) a whale-flow veto (SMH/SPY 10d <= -6% or defensive/cyclical 10d >= +3%,
-    flow_history.csv) on STRONG_BUY — P0 run 2026-11-11 suggests testing "rotation R ON AND HYG/IEF 10d <= -1" as the
-    veto (Oct-2026 cluster had it; Aug-2024 rebound also had it, so measure the upside cost); P2 (2026-11-18) drawdown side of (a): 2018+ first fires P(MAE20<=-3) 20.7%, hit 79.3%, +1.59 (n=29) vs
-    re-fires 36.5%, 66.3%, +1.37 (n=104). Live re-fires 11-13/11-16/11-18 are in this subgroup. (c) RSI<40 instead of <50 — first read 2018+: A-group 20d hit 88.2%/+3.18% (52 days,
-    17 episodes) vs 69.2%/+1.42% at RSI<50. Report fire-rate cost (fewer signals) alongside accuracy. Overlaps P3/P0.
-    (d) (from P3, 2026-11-21) invalidation: once a first fire is -5% (or -3% with composite<1) within 20d, suppress
-    STRONG_BUY re-fires below the first-fire price until a new episode. Live: 4 re-fires below 761.68 (11-06..11-16)
-    are all -6% to -8% to date. Measure upside missed (2010-17 tranches were positive) vs drawdown avoided.
+P8. [TESTED 2026-11-28 — (c) PASS, PR claude/pr-strongbuy-rsi40; (a) REJECTED; (b) rejected/untestable; (d) inconclusive;
+    see WEEKLY_RESEARCH_LOG.md] STRONG_BUY RSI leg <40: SB 2018+ 88.2%/+3.18 vs 40-50 fires 57.3%/+0.32 (below base);
+    RSI<40 beats 40-50 within the same episode 10/11 (SB), 18/22, 18/22, 22/26 (SBX by era). Cost: 13/29 2018+ episodes
+    never reach RSI<40 (+1.67 20d) -> BUY_WATCH. Live contradicts on return (+0.98 n=7 vs +1.44 n=10). Re-fires below the
+    first fire were the BEST fires (88%/+3.66), so no re-fire veto. Rotation R / R+credit veto: 0-1 historical SB days.
+    Follow-up: after merge, track live STRONG_BUY (RSI<40) vs BUY_WATCH-with-RSI 40-50-and-GEX<-10 separately, monthly.
+P8e. (new 2026-11-28, from P8) Whale-flow veto, live-only hypothesis. V_RC (SMH/SPY10<=-6 & RSP/SPY10>=+2.5 & HYG/IEF10<=-1)
+    caught live 10-16/10-22/10-26 (-4.19% avg 20d, n=3) but fires on 0 deep-history SB days, so it can't be backtested.
+    V_OR (SMH/SPY10<=-6 or def/cyc10>=+3) on top of RSI<40 helps SBX 2018+ (+3.02 vs +0.66) and pre-2010 but reverses
+    2010-17. Re-test V_OR as a filter on RSI<40 fires once the deep log is re-run through Nov 2026; log V_RC live.
 P10. (new 2026-11-25, from P5) DEFENSIVE vs "first RSI<30 after a shock". Live 11-20: regime_signal DEFENSIVE on the same
     close (690.43) where the RSI<30 ledger entry fired (+3.8% by 11-25). P5: first RSI14<30 close at/after a <= -3.5% shock
     had less drawdown than the trigger close in every era/definition (+0.9 to +2.6pp MAE). Test on the deep log: shock-window

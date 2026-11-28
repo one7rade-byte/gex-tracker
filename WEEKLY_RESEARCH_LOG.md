@@ -1,5 +1,59 @@
 # Weekly Research Log
 
+## 2026-11-28 — P8: STRONG_BUY re-fire veto / whale-flow veto / RSI<40 / invalidation
+
+**VERDICT: P8(c) PASS — ready for review. P8(a) REJECTED. P8(b) rejected / untestable. P8(d) inconclusive.** Tightening the STRONG_BUY RSI leg from < 50 to < 40 is the only one of the four refinements that improves both sides in every era and every cut. RSI 40–50 fires drop to BUY_WATCH automatically, because the BUY_WATCH branch (composite ≥ 0, GEX < −5, RSI < 57) already covers them. It is the only refinement in this test that fits Simon's rule: the first RSI < 40 fire comes later and deeper in the dip than the current first fire, and it was the better entry on both return and drawdown in every era. The known cost: about 45% of 2018+ episodes (13/29) never get to RSI < 40, so they never become STRONG_BUY. Those were good shallow dips (+1.67% at 20d, 77% hit). They would still show BUY_WATCH. **The live record contradicts it on return** (see Live check), so the PR is labelled as a backtest-led change. PR: `claude/pr-strongbuy-rsi40`.
+
+**Data and method** (`research/p8_refire_veto.py`, `research/p8c_rsi40_robustness.py`; outputs `*_output.txt`, `*_results.json`):
+- deep_history_backtest_log.csv 1995-10-17..2026-08-21, closes only, simple-average RSI14 (the same formula as gex_tracker.py's live `spy_rsi_14`). **SB** = composite ≥ 1 & RSI < 50 & SKEW > 138 & VIX > 17 (P1/P2/P3 proxy, no GEX leg; 143 fire days / 35 episodes, effectively 2015+). **SBX** = same without SKEW (1,152 days / 114 episodes, 1996+) for the by-era check. Episode = fires separated by ≤ 10 trading days. Flow from flow_history.csv (SMH/RSP 2003+, HYG/IEF 2007+).
+- Every variant was scored on the fires it keeps AND the fires it suppresses (upside missed vs drawdown avoided): fwd20, fwd60, MAE20 (worst close in 20d), P(MAE20 ≤ −3/−5). Base = all days.
+
+**1. Headline table (day level; kept vs suppressed fires):**
+
+| Variant | Set | 2018+ kept | 2018+ suppressed | 2010–17 kept / supp | pre-2010 kept / supp |
+|---|---|---|---|---|---|
+| current rule | SB | n=133, 69.2%, +1.42, MAE −2.61 | – | n=10, +0.30 | – |
+| (a) re-fire-below veto | SB | n=83, 57.8%, +0.06, MAE −3.10 | **n=50, 88.0%, +3.66, MAE −1.80** | no fires suppressed | – |
+| (a) | SBX | n=149, 61.1%, +0.38 | n=182, 68.7%, +1.63 | +1.57 / +2.24 | +0.21 / +1.11 |
+| (b) V_OR (SMH/SPY10 ≤ −6 or def/cyc10 ≥ +3) | SB | n=82, 69.5%, +1.83, MAE −3.06 | n=51, 68.6%, +0.76, MAE −1.90 | +2.27 / −2.65 (n=6/4) | – |
+| (b) V_OR | SBX | n=185, +1.55, MAE −3.15 | n=146, +0.46, MAE −3.06 | +2.03 / +1.86 | +1.02 / −0.33 |
+| (b) V_C (HYG/IEF10 ≤ −1) | SB | n=104, 73.1%, +1.66 | n=29, 55.2%, +0.55 | −1.17 / +0.67 (n=2/8) | – |
+| (b) V_C | SBX | +0.82 | +1.54 | +1.86 / +2.07 | +1.23 / −1.04 |
+| **(c) RSI < 40** | SB | **n=51, 88.2%, +3.18, MAE −2.03, P(MAE≤−3) 31.4%** | n=82, 57.3%, +0.32, MAE −2.97, 34.1% | +1.20 / −1.05 (n=6/4) | – |
+| **(c) RSI < 40** | SBX | **n=162, 71.6%, +1.81, MAE −2.77** | n=169, 59.2%, +0.36, MAE −3.44 | **+2.38 / +1.46**, MAE −2.23 / −2.80 | **+1.48 / +0.14**, MAE −2.74 / −3.34 |
+| (d) invalidation | SB | nothing suppressed in 2018+ | – | +1.35 / −3.90 (n=8/2) | – |
+| (d) | SBX | n=263, +1.40, MAE −2.65 | n=68, 50.0%, −0.22, MAE −4.90 | +1.87 / **+2.34** | +0.79 / +0.42 |
+
+Base 2018+: 67.2%, +1.06, MAE −2.69. Base 2010–17: +0.97, MAE −2.05. Base pre-2010: +0.49, MAE −3.17.
+
+**2. Why (a) is rejected.** The backlog hypothesis was that re-fires below the first-fire price, in a hot cluster, are the bad ones. In history they are the **best** fires. SB 2018+: 88.0% hit, +3.66%, MAE −1.80. The kept fires are near zero (+0.06). The same holds for SBX in every era. Buying lower within a working dip is what made the proxy money. The live Nov-2026 re-fires below 761.68 are the exception so far, not the rule. Combining (a) and (d) is just as bad (SB kept +0.18 vs suppressed +3.37).
+
+**3. Why (b) is rejected or untestable.**
+- **V_R and V_RC** (the rotation-shakeout veto P0 suggested) fire on 1 and 0 SB days in all of history. They cannot be tested. Live, they caught the 10-16/10-22/10-26 fires (resolved 20d avg −4.19%, n=3). This stays a live hypothesis.
+- **V_C** (credit selling alone) flips sign by era: it suppresses better-than-kept fires in SBX 2010–17 and 2018+.
+- **V_OR** lowers average return in every era, but the suppressed fires have *less* drawdown in SB 2018+ (MAE −1.90 vs −3.06), and in 2010–17 they are above base. Layered on top of RSI < 40, it helps in SBX 2018+ (kept +3.02 vs suppressed +0.66) and pre-2010 (+1.90 vs +0.57) but reverses in 2010–17 (+2.22 vs +2.78). Era-unstable, so not wired. Noted as P8e.
+
+**4. (d) invalidation is inconclusive.** On the live-like SB proxy it suppresses only 2 days in history (2016-01, both losses). On SBX it helps clearly in 2018+ (suppressed 50.0% hit, −0.22, MAE −4.90, P(MAE ≤ −5) 35.3%), but in 2010–17 the suppressed fires beat the kept ones (+2.34 vs +1.87). Pre-2010 is mildly in favour. The P3 finding ("don't average down a failed STRONG_BUY") holds in 2018+ only. Keep as a caution in the text, not a rule.
+
+**5. (c) RSI < 40 robustness** (`p8c_rsi40_robustness_output.txt`):
+- **Within the same episode**, RSI < 40 days beat RSI 40–50 days on fwd20 in SB 2018+ 10/11 episodes (+2.02 vs +0.15, MAE −2.30 vs −3.31). For SBX: 2018+ 18/22, 2010–17 18/22, pre-2010 22/26. This is the strongest evidence, because it compares fires from the same market episode.
+- **"Wait for RSI < 40" as a later entry.** In episodes that reach it, the first RSI < 40 fire beats the current first fire in every era. SB 2018+: +2.35 / MAE −1.50 vs +1.52 / −2.00 (n=16). SBX 2018+: +1.67 / −2.45 vs +0.28 / −3.45 (n=25). SBX 2010–17: +0.80 / −3.14 vs +0.03 / −3.58 (n=26). SBX pre-2010: +0.72 / −2.53 vs +0.20 / −2.78 (n=28). This is the "not first" half of Simon's rule, measured.
+- **Upside cost ("not last" side).** Episodes that never reach RSI < 40 lose their STRONG_BUY. SB 2018+: 13/29 episodes, first-fire +1.67%, 77% hit, MAE −2.01. SBX: 9–13 episodes per era, +2.5 to +4.1%, 85–89% hit, shallow MAE. These were good, shallow dips, so this cost is real. Under the change they show BUY_WATCH ("setup building, scale in"), not nothing. Fire count falls 62% (SB 2018+ 133 → 51 days). Suppressed fires held 14% of the summed 20d points (26.2 of 188.4).
+- **Threshold neighbours.** SB 2018+ improves monotonically: <35 +4.68 / 95.8%, <40 +3.18, <45 +2.10, <50 +1.42. SBX 2018+ and pre-2010 also improve monotonically. SBX 2010–17 is not monotonic: [35,40) +0.81 is worse than [45,50) +1.88, though <40 still beats 40–50 overall (+2.38 vs +1.46). 40 is the backlog's pre-registered value. I did not pick it from this table.
+- **fwd60 is weaker.** SBX 2018+ RSI < 40 +3.46 vs 40–50 +3.86. SB 2018+ +6.50 vs +4.75. The edge is a 20-day edge. Past 60 days, most dip entries converge.
+- **By year (SB, 40–50 vs < 40 fwd20):** 2021 +1.76 vs +3.86. 2025 −1.13 vs −0.31. 2026 (through Aug) −0.24 vs +4.30. 2022 had 2 fires at 40–50, −8.07, and none < 40. RSI < 40 was not better in every year: 2020 was a near-tie (+4.72 vs +5.03, n=2/1).
+
+**Failure cases for RSI < 40 (still fired, still lost):** 2025-02/03 (SB < 40 fires averaged −0.31% 20d, MAE −3.40), 2015-12 / 2016-01 slow grinds. Live: 10-26 (RSI 38.1, −5.35%) and 10-30 (34.3, −3.66%) would still have been STRONG_BUY. **RSI < 40 would not have avoided the Oct-2026 cluster, only delayed it by 6 sessions** (761.68 → 762.64).
+
+**Caveats:** the deep proxy has no GEX leg (live STRONG_BUY also needs GEX < −10). SB is effectively 2015+ (SKEW), and 2010–17 SB has n=10 days. Day-level rows overlap, which is why episode-level comparisons are shown. Closes only. 4 variants plus sub-variants were tested; (c) passes on consistency across eras and within episodes, not on one big number. The deep log ends 2026-08-21, so the Oct–Nov 2026 cluster is only in the live replay.
+
+**Live check (signal_performance_log.csv through 11-27; event tracking_log through 11-27):**
+- STRONG_BUY 20d now n=17, 76.5% hit, +1.25%, worst −6.22. 10-30 resolved at −3.66% (11-27). 10d n=22, 59.1%, +0.66. BUY_WATCH 20d n=29, 69.0%, +0.39, worst −10.05.
+- **RSI < 40 on live STRONG_BUYs contradicts the backtest on return.** Kept (RSI < 40): 7 resolved, avg20 +0.98% (5/7 hits). Demoted (RSI 40–50): 10 resolved, avg20 +1.44% (8/10). The demoted bull-run fires (Jun–Sep) all won. The two demoted losers were 10-16 (−1.01) and 10-22 (−6.22). Open fires to date: RSI < 40 11-02/11-03/11-06/11-16 at −3.3/−3.6/−1.1/−1.6; RSI ≥ 40 11-10/11-13 at −3.0/−3.5. One bull run plus one drawdown: hypothesis-grade, but it is the reason the PR says "backtest-led".
+- (a) on live: would have suppressed 10 fires (4 resolved, avg20 +2.30) vs kept +0.92. Live agrees with the rejection.
+- V_RC / V_C on live: suppressed 10-16/10-22/10-26 (−4.19 avg, n=3). This is the one place live disagrees with "untestable/rejected". Still a hypothesis (P8e).
+- Event 2026-11-05 (day 16, 11-27): SPY 727.33 (−0.96% vs trigger), contango restored, VIX 23.81, credit holding, status UNRESOLVED (2/6). Ledger: H/I (RSI < 30 / −10% from high, 690.43) +5.34% with 0 drawdown. B/C/F (753.01) −3.41%. D/E (759.62) −4.25%. regime_signal HOLD, composite back to +1.5. The best live entry so far was the deepest, most oversold one, consistent with (c)'s direction.
+
 ## 2026-11-25 — P5: early vs confirmation entries after SPY ≤ −3.5% one-day drops
 
 **VERDICT: inconclusive, no new entry rule.** In a typical shock the trigger-day close is as good as or better than every confirmation entry. The confirmation rules' better *average* numbers come almost entirely from the two crash events (2008-09-15 and 2020-02-27). In those, the confirmation never fired or fired weeks later, so the rule sat in cash. Take those two out and every confirmation rule costs return, and most don't cut drawdown much either. Two specific results: **"first contango" is not confirmation.** It fires a median 2.5 days after the trigger, costs about 1%, and in the median event gives no drawdown protection. **"Credit holding" (HYG 5d ≥ 0) is worse than the trigger close on both sides.** The only waiting rule that held up on drawdown in every definition was "first close with RSI14 < 30 at or after the trigger". Its return edge changes sign across definitions, so I'm not wiring it in. No PR.

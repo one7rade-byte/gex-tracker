@@ -1,0 +1,265 @@
+===== SB =====  raw fire days 147, episodes 35; fires with SMH/RSP data 147, with HYG/IEF data 147
+--- SB full
+  base (all days)                    n=7742 hit  63.8% fwd20  +0.77 (med  +1.29) fwd60  +2.27 MAE20  -2.75 P(<=-3)  34.5% P(<=-5)  18.1% sum +5971.3
+  proxy fires (current rule)         n= 143 hit  68.5% fwd20  +1.34 (med  +1.98) fwd60  +5.26 MAE20  -2.66 P(<=-3)  35.0% P(<=-5)  20.3% sum  +191.5
+    first fires                      n=  35 hit  77.1% fwd20  +1.33 (med  +2.75) fwd60  +3.31 MAE20  -2.30 P(<=-3)  25.7% P(<=-5)  17.1% sum   +46.7
+    re-fires                         n= 108 hit  65.7% fwd20  +1.34 (med  +1.84) fwd60  +5.92 MAE20  -2.77 P(<=-3)  38.0% P(<=-5)  21.3% sum  +144.8
+  (a) kept                           n=  93 hit  58.1% fwd20  +0.09 (med  +0.99) fwd60  +4.18 MAE20  -3.12 P(<=-3)  36.6% P(<=-5)  21.5% sum    +8.4
+  (a) SUPPRESSED re-fire-below       n=  50 hit  88.0% fwd20  +3.66 (med  +3.37) fwd60  +7.28 MAE20  -1.80 P(<=-3)  32.0% P(<=-5)  18.0% sum  +183.1
+  (b) V_R kept                       n= 142 hit  68.3% fwd20  +1.30 (med  +1.96) fwd60  +5.22 MAE20  -2.69 P(<=-3)  35.2% P(<=-5)  20.4% sum  +185.1
+  (b) V_R SUPPRESSED                 n=   1 hit 100.0% fwd20  +6.35 (med  +6.35) fwd60 +11.51 MAE20  +1.33 P(<=-3)   0.0% P(<=-5)   0.0% sum    +6.3
+  (b) V_OR kept                      n=  88 hit  70.5% fwd20  +1.86 (med  +2.23) fwd60  +5.90 MAE20  -2.99 P(<=-3)  38.6% P(<=-5)  22.7% sum  +163.3
+  (b) V_OR SUPPRESSED                n=  55 hit  65.5% fwd20  +0.51 (med  +1.73) fwd60  +4.20 MAE20  -2.12 P(<=-3)  29.1% P(<=-5)  16.4% sum   +28.2
+  (b) V_RC kept                      n= 143 hit  68.5% fwd20  +1.34 (med  +1.98) fwd60  +5.26 MAE20  -2.66 P(<=-3)  35.0% P(<=-5)  20.3% sum  +191.5
+  (b) V_RC SUPPRESSED                n=  0
+  (b) V_C kept                       n= 106 hit  72.6% fwd20  +1.60 (med  +1.96) fwd60  +6.24 MAE20  -2.78 P(<=-3)  32.1% P(<=-5)  20.8% sum  +170.0
+  (b) V_C SUPPRESSED                 n=  37 hit  56.8% fwd20  +0.58 (med  +2.64) fwd60  +2.80 MAE20  -2.29 P(<=-3)  43.2% P(<=-5)  18.9% sum   +21.4
+  (c) RSI<40 kept                    n=  57 hit  86.0% fwd20  +2.97 (med  +3.63) fwd60  +6.27 MAE20  -1.97 P(<=-3)  31.6% P(<=-5)  14.0% sum  +169.5
+  (c) SUPPRESSED (RSI 40-50)         n=  86 hit  57.0% fwd20  +0.26 (med  +0.85) fwd60  +4.60 MAE20  -3.11 P(<=-3)  37.2% P(<=-5)  24.4% sum   +22.0
+  (d) kept                           n= 141 hit  69.5% fwd20  +1.41 (med  +2.01) fwd60  +5.25 MAE20  -2.64 P(<=-3)  34.0% P(<=-5)  20.6% sum  +199.3
+  (d) SUPPRESSED invalidated         n=   2 hit   0.0% fwd20  -3.90 (med  -3.90) fwd60  +5.88 MAE20  -3.91 P(<=-3) 100.0% P(<=-5)   0.0% sum    -7.8
+  (a)+(d) kept                       n=  91 hit  59.3% fwd20  +0.18 (med  +1.29) fwd60  +4.13 MAE20  -3.10 P(<=-3)  35.2% P(<=-5)  22.0% sum   +16.2
+  (a)|(d) SUPPRESSED                 n=  52 hit  84.6% fwd20  +3.37 (med  +3.18) fwd60  +7.22 MAE20  -1.89 P(<=-3)  34.6% P(<=-5)  17.3% sum  +175.3
+--- SB 2010-17
+  base (all days)                    n=2013 hit  67.3% fwd20  +0.97 (med  +1.39) fwd60  +2.82 MAE20  -2.05 P(<=-3)  26.5% P(<=-5)  12.1% sum +1943.9
+  proxy fires (current rule)         n=  10 hit  60.0% fwd20  +0.30 (med  +1.62) fwd60  +3.48 MAE20  -3.26 P(<=-3)  60.0% P(<=-5)  20.0% sum    +3.0
+    first fires                      n=   6 hit  66.7% fwd20  +0.11 (med  +1.62) fwd60  +2.06 MAE20  -3.71 P(<=-3)  50.0% P(<=-5)  33.3% sum    +0.7
+    re-fires                         n=   4 hit  50.0% fwd20  +0.58 (med  +0.05) fwd60  +5.62 MAE20  -2.58 P(<=-3)  75.0% P(<=-5)   0.0% sum    +2.3
+  (a) kept                           n=  10 hit  60.0% fwd20  +0.30 (med  +1.62) fwd60  +3.48 MAE20  -3.26 P(<=-3)  60.0% P(<=-5)  20.0% sum    +3.0
+  (a) SUPPRESSED re-fire-below       n=  0
+  (b) V_R kept                       n=  10 hit  60.0% fwd20  +0.30 (med  +1.62) fwd60  +3.48 MAE20  -3.26 P(<=-3)  60.0% P(<=-5)  20.0% sum    +3.0
+  (b) V_R SUPPRESSED                 n=  0
+  (b) V_OR kept                      n=   6 hit  83.3% fwd20  +2.27 (med  +3.54) fwd60  +3.41 MAE20  -2.11 P(<=-3)  33.3% P(<=-5)  16.7% sum   +13.6
+  (b) V_OR SUPPRESSED                n=   4 hit  25.0% fwd20  -2.65 (med  -3.90) fwd60  +3.59 MAE20  -4.98 P(<=-3) 100.0% P(<=-5)  25.0% sum   -10.6
+  (b) V_RC kept                      n=  10 hit  60.0% fwd20  +0.30 (med  +1.62) fwd60  +3.48 MAE20  -3.26 P(<=-3)  60.0% P(<=-5)  20.0% sum    +3.0
+  (b) V_RC SUPPRESSED                n=  0
+  (b) V_C kept                       n=   2 hit  50.0% fwd20  -1.17 (med  -1.17) fwd60  +5.82 MAE20  -5.01 P(<=-3)  50.0% P(<=-5)  50.0% sum    -2.3
+  (b) V_C SUPPRESSED                 n=   8 hit  62.5% fwd20  +0.67 (med  +1.88) fwd60  +2.90 MAE20  -2.82 P(<=-3)  62.5% P(<=-5)  12.5% sum    +5.4
+  (c) RSI<40 kept                    n=   6 hit  66.7% fwd20  +1.20 (med  +1.62) fwd60  +4.56 MAE20  -1.49 P(<=-3)  33.3% P(<=-5)   0.0% sum    +7.2
+  (c) SUPPRESSED (RSI 40-50)         n=   4 hit  50.0% fwd20  -1.05 (med  -0.91) fwd60  +1.87 MAE20  -5.92 P(<=-3) 100.0% P(<=-5)  50.0% sum    -4.2
+  (d) kept                           n=   8 hit  75.0% fwd20  +1.35 (med  +3.32) fwd60  +2.88 MAE20  -3.10 P(<=-3)  50.0% P(<=-5)  25.0% sum   +10.8
+  (d) SUPPRESSED invalidated         n=   2 hit   0.0% fwd20  -3.90 (med  -3.90) fwd60  +5.88 MAE20  -3.91 P(<=-3) 100.0% P(<=-5)   0.0% sum    -7.8
+  (a)+(d) kept                       n=   8 hit  75.0% fwd20  +1.35 (med  +3.32) fwd60  +2.88 MAE20  -3.10 P(<=-3)  50.0% P(<=-5)  25.0% sum   +10.8
+  (a)|(d) SUPPRESSED                 n=   2 hit   0.0% fwd20  -3.90 (med  -3.90) fwd60  +5.88 MAE20  -3.91 P(<=-3) 100.0% P(<=-5)   0.0% sum    -7.8
+--- SB 2018+
+  base (all days)                    n=2151 hit  67.2% fwd20  +1.06 (med  +1.77) fwd60  +3.19 MAE20  -2.69 P(<=-3)  33.2% P(<=-5)  18.1% sum +2278.9
+  proxy fires (current rule)         n= 133 hit  69.2% fwd20  +1.42 (med  +1.98) fwd60  +5.41 MAE20  -2.61 P(<=-3)  33.1% P(<=-5)  20.3% sum  +188.4
+    first fires                      n=  29 hit  79.3% fwd20  +1.59 (med  +2.75) fwd60  +3.59 MAE20  -2.01 P(<=-3)  20.7% P(<=-5)  13.8% sum   +46.0
+    re-fires                         n= 104 hit  66.3% fwd20  +1.37 (med  +1.84) fwd60  +5.94 MAE20  -2.78 P(<=-3)  36.5% P(<=-5)  22.1% sum  +142.5
+  (a) kept                           n=  83 hit  57.8% fwd20  +0.06 (med  +0.99) fwd60  +4.27 MAE20  -3.10 P(<=-3)  33.7% P(<=-5)  21.7% sum    +5.4
+  (a) SUPPRESSED re-fire-below       n=  50 hit  88.0% fwd20  +3.66 (med  +3.37) fwd60  +7.28 MAE20  -1.80 P(<=-3)  32.0% P(<=-5)  18.0% sum  +183.1
+  (b) V_R kept                       n= 132 hit  68.9% fwd20  +1.38 (med  +1.96) fwd60  +5.36 MAE20  -2.64 P(<=-3)  33.3% P(<=-5)  20.5% sum  +182.1
+  (b) V_R SUPPRESSED                 n=   1 hit 100.0% fwd20  +6.35 (med  +6.35) fwd60 +11.51 MAE20  +1.33 P(<=-3)   0.0% P(<=-5)   0.0% sum    +6.3
+  (b) V_OR kept                      n=  82 hit  69.5% fwd20  +1.83 (med  +2.10) fwd60  +6.10 MAE20  -3.06 P(<=-3)  39.0% P(<=-5)  23.2% sum  +149.7
+  (b) V_OR SUPPRESSED                n=  51 hit  68.6% fwd20  +0.76 (med  +1.80) fwd60  +4.25 MAE20  -1.90 P(<=-3)  23.5% P(<=-5)  15.7% sum   +38.8
+  (b) V_RC kept                      n= 133 hit  69.2% fwd20  +1.42 (med  +1.98) fwd60  +5.41 MAE20  -2.61 P(<=-3)  33.1% P(<=-5)  20.3% sum  +188.4
+  (b) V_RC SUPPRESSED                n=  0
+  (b) V_C kept                       n= 104 hit  73.1% fwd20  +1.66 (med  +1.96) fwd60  +6.24 MAE20  -2.74 P(<=-3)  31.7% P(<=-5)  20.2% sum  +172.4
+  (b) V_C SUPPRESSED                 n=  29 hit  55.2% fwd20  +0.55 (med  +2.64) fwd60  +2.77 MAE20  -2.15 P(<=-3)  37.9% P(<=-5)  20.7% sum   +16.1
+  (c) RSI<40 kept                    n=  51 hit  88.2% fwd20  +3.18 (med  +3.80) fwd60  +6.50 MAE20  -2.03 P(<=-3)  31.4% P(<=-5)  15.7% sum  +162.3
+  (c) SUPPRESSED (RSI 40-50)         n=  82 hit  57.3% fwd20  +0.32 (med  +0.85) fwd60  +4.75 MAE20  -2.97 P(<=-3)  34.1% P(<=-5)  23.2% sum   +26.2
+  (d) kept                           n= 133 hit  69.2% fwd20  +1.42 (med  +1.98) fwd60  +5.41 MAE20  -2.61 P(<=-3)  33.1% P(<=-5)  20.3% sum  +188.4
+  (d) SUPPRESSED invalidated         n=  0
+  (a)+(d) kept                       n=  83 hit  57.8% fwd20  +0.06 (med  +0.99) fwd60  +4.27 MAE20  -3.10 P(<=-3)  33.7% P(<=-5)  21.7% sum    +5.4
+  (a)|(d) SUPPRESSED                 n=  50 hit  88.0% fwd20  +3.66 (med  +3.37) fwd60  +7.28 MAE20  -1.80 P(<=-3)  32.0% P(<=-5)  18.0% sum  +183.1
+--- SB episodes with suppressed days ((a) or (d)); per episode: first-fire date/close, #suppressed, avg fwd20 of suppressed, avg MAE20 of suppressed, first-fire fwd20
+  2016-01-04 P0=  201.02 sup= 2 (a  0, d  2) sup fwd20 -3.9 sup MAE20 -3.91 | first-fire fwd20 -5.4
+  2021-02-25 P0=  382.33 sup= 2 (a  2, d  0) sup fwd20 5.13 sup MAE20 0.05 | first-fire fwd20 1.93
+  2021-05-05 P0=  415.75 sup= 6 (a  6, d  0) sup fwd20 2.01 sup MAE20 -0.06 | first-fire fwd20 0.73
+  2021-09-13 P0=  446.58 sup= 8 (a  8, d  0) sup fwd20 2.97 sup MAE20 -2.31 | first-fire fwd20 -2.66
+  2021-11-26 P0=  458.97 sup= 4 (a  4, d  0) sup fwd20 4.75 sup MAE20 -0.18 | first-fire fwd20 3.99
+  2024-09-05 P0=  549.61 sup= 1 (a  1, d  0) sup fwd20 4.44 sup MAE20 1.03 | first-fire fwd20 3.31
+  2025-02-21 P0=  599.94 sup= 3 (a  3, d  0) sup fwd20 -4.64 sup MAE20 -6.73 | first-fire fwd20 -5.99
+  2025-11-07 P0=  670.97 sup= 5 (a  5, d  0) sup fwd20 2.98 sup MAE20 0.04 | first-fire fwd20 1.89
+  2026-01-20 P0=  677.58 sup=17 (a 17, d  0) sup fwd20 6.35 sup MAE20 -3.01 | first-fire fwd20 1.29
+  2026-06-05 P0=  737.55 sup= 4 (a  4, d  0) sup fwd20 1.14 sup MAE20 -0.17 | first-fire fwd20 1.38
+  2026-07-23 P0=  738.18 sup= 1 (a  1, d  0) sup fwd20 None sup MAE20 None | first-fire fwd20 3.31
+
+===== SBX =====  raw fire days 1156, episodes 114; fires with SMH/RSP data 965, with HYG/IEF data 856
+--- SBX full
+  base (all days)                    n=7742 hit  63.8% fwd20  +0.77 (med  +1.29) fwd60  +2.27 MAE20  -2.75 P(<=-3)  34.5% P(<=-5)  18.1% sum +5971.3
+  proxy fires (current rule)         n=1152 hit  67.1% fwd20  +1.20 (med  +2.02) fwd60  +2.78 MAE20  -2.91 P(<=-3)  39.8% P(<=-5)  21.2% sum +1388.1
+    first fires                      n= 114 hit  68.4% fwd20  +1.03 (med  +1.82) fwd60  +3.41 MAE20  -2.48 P(<=-3)  36.0% P(<=-5)  16.7% sum  +117.9
+    re-fires                         n=1038 hit  67.0% fwd20  +1.22 (med  +2.08) fwd60  +2.71 MAE20  -2.95 P(<=-3)  40.2% P(<=-5)  21.7% sum +1270.2
+  (a) kept                           n= 478 hit  63.6% fwd20  +0.62 (med  +1.39) fwd60  +3.05 MAE20  -3.09 P(<=-3)  42.1% P(<=-5)  22.4% sum  +297.4
+  (a) SUPPRESSED re-fire-below       n= 674 hit  69.6% fwd20  +1.62 (med  +2.43) fwd60  +2.58 MAE20  -2.78 P(<=-3)  38.1% P(<=-5)  20.3% sum +1090.7
+  (b) V_R kept                       n=1149 hit  67.0% fwd20  +1.19 (med  +2.01) fwd60  +2.76 MAE20  -2.92 P(<=-3)  39.9% P(<=-5)  21.2% sum +1369.5
+  (b) V_R SUPPRESSED                 n=   3 hit 100.0% fwd20  +6.22 (med  +6.35) fwd60 +10.34 MAE20  +0.75 P(<=-3)   0.0% P(<=-5)   0.0% sum   +18.7
+  (b) V_OR kept                      n= 825 hit  69.1% fwd20  +1.47 (med  +2.24) fwd60  +3.67 MAE20  -2.74 P(<=-3)  37.9% P(<=-5)  19.4% sum +1209.4
+  (b) V_OR SUPPRESSED                n= 327 hit  62.1% fwd20  +0.55 (med  +1.61) fwd60  +0.50 MAE20  -3.33 P(<=-3)  44.3% P(<=-5)  25.7% sum  +178.7
+  (b) V_RC kept                      n=1152 hit  67.1% fwd20  +1.20 (med  +2.02) fwd60  +2.78 MAE20  -2.91 P(<=-3)  39.8% P(<=-5)  21.2% sum +1388.1
+  (b) V_RC SUPPRESSED                n=  0
+  (b) V_C kept                       n= 710 hit  68.3% fwd20  +1.22 (med  +2.01) fwd60  +3.66 MAE20  -2.83 P(<=-3)  36.9% P(<=-5)  20.4% sum  +862.7
+  (b) V_C SUPPRESSED                 n= 442 hit  65.2% fwd20  +1.19 (med  +2.08) fwd60  +1.38 MAE20  -3.02 P(<=-3)  44.3% P(<=-5)  22.4% sum  +525.5
+  (c) RSI<40 kept                    n= 569 hit  71.7% fwd20  +1.89 (med  +2.60) fwd60  +3.09 MAE20  -2.57 P(<=-3)  36.6% P(<=-5)  18.3% sum +1076.4
+  (c) SUPPRESSED (RSI 40-50)         n= 583 hit  62.6% fwd20  +0.53 (med  +1.45) fwd60  +2.47 MAE20  -3.23 P(<=-3)  42.9% P(<=-5)  24.0% sum  +311.8
+  (d) kept                           n= 908 hit  69.3% fwd20  +1.27 (med  +2.17) fwd60  +2.93 MAE20  -2.71 P(<=-3)  36.8% P(<=-5)  18.8% sum +1150.1
+  (d) SUPPRESSED invalidated         n= 244 hit  59.0% fwd20  +0.98 (med  +1.29) fwd60  +2.20 MAE20  -3.65 P(<=-3)  50.8% P(<=-5)  29.9% sum  +238.0
+  (a)+(d) kept                       n= 446 hit  63.7% fwd20  +0.53 (med  +1.37) fwd60  +2.89 MAE20  -3.03 P(<=-3)  41.3% P(<=-5)  21.1% sum  +236.5
+  (a)|(d) SUPPRESSED                 n= 706 hit  69.3% fwd20  +1.63 (med  +2.47) fwd60  +2.70 MAE20  -2.83 P(<=-3)  38.8% P(<=-5)  21.2% sum +1151.6
+--- SBX pre2010
+  base (all days)                    n=3578 hit  59.7% fwd20  +0.49 (med  +0.94) fwd60  +1.42 MAE20  -3.17 P(<=-3)  39.9% P(<=-5)  21.6% sum +1748.6
+  proxy fires (current rule)         n= 476 hit  64.3% fwd20  +0.73 (med  +1.66) fwd60  +1.33 MAE20  -3.08 P(<=-3)  39.9% P(<=-5)  23.7% sum  +346.0
+    first fires                      n=  41 hit  65.9% fwd20  +0.98 (med  +1.76) fwd60  +3.19 MAE20  -2.23 P(<=-3)  34.1% P(<=-5)  12.2% sum   +40.3
+    re-fires                         n= 435 hit  64.1% fwd20  +0.70 (med  +1.56) fwd60  +1.15 MAE20  -3.16 P(<=-3)  40.5% P(<=-5)  24.8% sum  +305.8
+  (a) kept                           n= 203 hit  59.1% fwd20  +0.21 (med  +1.04) fwd60  +1.90 MAE20  -3.24 P(<=-3)  41.9% P(<=-5)  26.1% sum   +42.9
+  (a) SUPPRESSED re-fire-below       n= 273 hit  68.1% fwd20  +1.11 (med  +2.31) fwd60  +0.90 MAE20  -2.96 P(<=-3)  38.5% P(<=-5)  22.0% sum  +303.1
+  (b) V_R kept                       n= 476 hit  64.3% fwd20  +0.73 (med  +1.66) fwd60  +1.33 MAE20  -3.08 P(<=-3)  39.9% P(<=-5)  23.7% sum  +346.0
+  (b) V_R SUPPRESSED                 n=  0
+  (b) V_OR kept                      n= 373 hit  65.4% fwd20  +1.02 (med  +1.89) fwd60  +2.67 MAE20  -2.77 P(<=-3)  36.7% P(<=-5)  20.9% sum  +379.6
+  (b) V_OR SUPPRESSED                n= 103 hit  60.2% fwd20  -0.33 (med  +0.94) fwd60  -3.52 MAE20  -4.20 P(<=-3)  51.5% P(<=-5)  34.0% sum   -33.6
+  (b) V_RC kept                      n= 476 hit  64.3% fwd20  +0.73 (med  +1.66) fwd60  +1.33 MAE20  -3.08 P(<=-3)  39.9% P(<=-5)  23.7% sum  +346.0
+  (b) V_RC SUPPRESSED                n=  0
+  (b) V_C kept                       n= 370 hit  68.9% fwd20  +1.23 (med  +2.24) fwd60  +3.29 MAE20  -2.66 P(<=-3)  33.2% P(<=-5)  19.2% sum  +455.8
+  (b) V_C SUPPRESSED                 n= 106 hit  48.1% fwd20  -1.04 (med  -0.21) fwd60  -5.53 MAE20  -4.54 P(<=-3)  63.2% P(<=-5)  39.6% sum  -109.8
+  (c) RSI<40 kept                    n= 208 hit  67.8% fwd20  +1.48 (med  +2.29) fwd60  +1.63 MAE20  -2.74 P(<=-3)  38.0% P(<=-5)  22.6% sum  +308.6
+  (c) SUPPRESSED (RSI 40-50)         n= 268 hit  61.6% fwd20  +0.14 (med  +1.18) fwd60  +1.10 MAE20  -3.34 P(<=-3)  41.4% P(<=-5)  24.6% sum   +37.4
+  (d) kept                           n= 393 hit  65.9% fwd20  +0.79 (med  +1.82) fwd60  +1.37 MAE20  -2.97 P(<=-3)  37.9% P(<=-5)  22.4% sum  +310.8
+  (d) SUPPRESSED invalidated         n=  83 hit  56.6% fwd20  +0.42 (med  +0.87) fwd60  +1.14 MAE20  -3.58 P(<=-3)  49.4% P(<=-5)  30.1% sum   +35.3
+  (a)+(d) kept                       n= 188 hit  59.0% fwd20  +0.10 (med  +1.01) fwd60  +1.72 MAE20  -3.15 P(<=-3)  41.0% P(<=-5)  25.5% sum   +18.2
+  (a)|(d) SUPPRESSED                 n= 288 hit  67.7% fwd20  +1.14 (med  +2.32) fwd60  +1.07 MAE20  -3.03 P(<=-3)  39.2% P(<=-5)  22.6% sum  +327.8
+--- SBX 2010-17
+  base (all days)                    n=2013 hit  67.3% fwd20  +0.97 (med  +1.39) fwd60  +2.82 MAE20  -2.05 P(<=-3)  26.5% P(<=-5)  12.1% sum +1943.9
+  proxy fires (current rule)         n= 345 hit  72.8% fwd20  +1.99 (med  +2.68) fwd60  +3.95 MAE20  -2.47 P(<=-3)  39.4% P(<=-5)  16.8% sum  +688.1
+    first fires                      n=  35 hit  68.6% fwd20  +1.08 (med  +1.90) fwd60  +3.55 MAE20  -2.73 P(<=-3)  37.1% P(<=-5)  20.0% sum   +37.9
+    re-fires                         n= 310 hit  73.2% fwd20  +2.10 (med  +2.77) fwd60  +4.00 MAE20  -2.44 P(<=-3)  39.7% P(<=-5)  16.5% sum  +650.2
+  (a) kept                           n= 126 hit  73.8% fwd20  +1.57 (med  +2.44) fwd60  +3.82 MAE20  -2.74 P(<=-3)  43.7% P(<=-5)  15.9% sum  +197.8
+  (a) SUPPRESSED re-fire-below       n= 219 hit  72.1% fwd20  +2.24 (med  +2.80) fwd60  +4.03 MAE20  -2.32 P(<=-3)  37.0% P(<=-5)  17.4% sum  +490.3
+  (b) V_R kept                       n= 345 hit  72.8% fwd20  +1.99 (med  +2.68) fwd60  +3.95 MAE20  -2.47 P(<=-3)  39.4% P(<=-5)  16.8% sum  +688.1
+  (b) V_R SUPPRESSED                 n=  0
+  (b) V_OR kept                      n= 267 hit  75.3% fwd20  +2.03 (med  +2.62) fwd60  +3.89 MAE20  -2.42 P(<=-3)  38.2% P(<=-5)  15.0% sum  +543.2
+  (b) V_OR SUPPRESSED                n=  78 hit  64.1% fwd20  +1.86 (med  +2.90) fwd60  +4.16 MAE20  -2.66 P(<=-3)  43.6% P(<=-5)  23.1% sum  +144.9
+  (b) V_RC kept                      n= 345 hit  72.8% fwd20  +1.99 (med  +2.68) fwd60  +3.95 MAE20  -2.47 P(<=-3)  39.4% P(<=-5)  16.8% sum  +688.1
+  (b) V_RC SUPPRESSED                n=  0
+  (b) V_C kept                       n= 123 hit  74.8% fwd20  +1.86 (med  +2.74) fwd60  +4.58 MAE20  -2.61 P(<=-3)  44.7% P(<=-5)  19.5% sum  +228.8
+  (b) V_C SUPPRESSED                 n= 222 hit  71.6% fwd20  +2.07 (med  +2.67) fwd60  +3.60 MAE20  -2.40 P(<=-3)  36.5% P(<=-5)  15.3% sum  +459.3
+  (c) RSI<40 kept                    n= 199 hit  75.9% fwd20  +2.38 (med  +2.90) fwd60  +4.31 MAE20  -2.23 P(<=-3)  35.2% P(<=-5)  13.1% sum  +474.5
+  (c) SUPPRESSED (RSI 40-50)         n= 146 hit  68.5% fwd20  +1.46 (med  +2.23) fwd60  +3.46 MAE20  -2.80 P(<=-3)  45.2% P(<=-5)  21.9% sum  +213.5
+  (d) kept                           n= 252 hit  74.6% fwd20  +1.87 (med  +2.67) fwd60  +3.54 MAE20  -2.36 P(<=-3)  36.5% P(<=-5)  13.5% sum  +470.1
+  (d) SUPPRESSED invalidated         n=  93 hit  67.7% fwd20  +2.34 (med  +2.74) fwd60  +5.07 MAE20  -2.78 P(<=-3)  47.3% P(<=-5)  25.8% sum  +217.9
+  (a)+(d) kept                       n= 116 hit  75.0% fwd20  +1.55 (med  +2.55) fwd60  +3.70 MAE20  -2.57 P(<=-3)  41.4% P(<=-5)  12.1% sum  +179.8
+  (a)|(d) SUPPRESSED                 n= 229 hit  71.6% fwd20  +2.22 (med  +2.74) fwd60  +4.08 MAE20  -2.42 P(<=-3)  38.4% P(<=-5)  19.2% sum  +508.2
+--- SBX 2018+
+  base (all days)                    n=2151 hit  67.2% fwd20  +1.06 (med  +1.77) fwd60  +3.19 MAE20  -2.69 P(<=-3)  33.2% P(<=-5)  18.1% sum +2278.9
+  proxy fires (current rule)         n= 331 hit  65.3% fwd20  +1.07 (med  +1.93) fwd60  +3.67 MAE20  -3.11 P(<=-3)  39.9% P(<=-5)  22.1% sum  +354.0
+    first fires                      n=  38 hit  71.1% fwd20  +1.05 (med  +1.85) fwd60  +3.52 MAE20  -2.53 P(<=-3)  36.8% P(<=-5)  18.4% sum   +39.7
+    re-fires                         n= 293 hit  64.5% fwd20  +1.07 (med  +2.01) fwd60  +3.68 MAE20  -3.19 P(<=-3)  40.3% P(<=-5)  22.5% sum  +314.3
+  (a) kept                           n= 149 hit  61.1% fwd20  +0.38 (med  +1.36) fwd60  +4.03 MAE20  -3.17 P(<=-3)  40.9% P(<=-5)  22.8% sum   +56.7
+  (a) SUPPRESSED re-fire-below       n= 182 hit  68.7% fwd20  +1.63 (med  +2.30) fwd60  +3.38 MAE20  -3.06 P(<=-3)  39.0% P(<=-5)  21.4% sum  +297.3
+  (b) V_R kept                       n= 328 hit  64.9% fwd20  +1.02 (med  +1.89) fwd60  +3.60 MAE20  -3.15 P(<=-3)  40.2% P(<=-5)  22.3% sum  +335.4
+  (b) V_R SUPPRESSED                 n=   3 hit 100.0% fwd20  +6.22 (med  +6.35) fwd60 +10.34 MAE20  +0.75 P(<=-3)   0.0% P(<=-5)   0.0% sum   +18.7
+  (b) V_OR kept                      n= 185 hit  67.6% fwd20  +1.55 (med  +2.07) fwd60  +5.42 MAE20  -3.15 P(<=-3)  40.0% P(<=-5)  22.7% sum  +286.6
+  (b) V_OR SUPPRESSED                n= 146 hit  62.3% fwd20  +0.46 (med  +1.72) fwd60  +1.42 MAE20  -3.06 P(<=-3)  39.7% P(<=-5)  21.2% sum   +67.5
+  (b) V_RC kept                      n= 331 hit  65.3% fwd20  +1.07 (med  +1.93) fwd60  +3.67 MAE20  -3.11 P(<=-3)  39.9% P(<=-5)  22.1% sum  +354.0
+  (b) V_RC SUPPRESSED                n=  0
+  (b) V_C kept                       n= 217 hit  63.6% fwd20  +0.82 (med  +1.55) fwd60  +3.78 MAE20  -3.26 P(<=-3)  38.7% P(<=-5)  23.0% sum  +178.1
+  (b) V_C SUPPRESSED                 n= 114 hit  68.4% fwd20  +1.54 (med  +2.74) fwd60  +3.47 MAE20  -2.83 P(<=-3)  42.1% P(<=-5)  20.2% sum  +176.0
+  (c) RSI<40 kept                    n= 162 hit  71.6% fwd20  +1.81 (med  +2.74) fwd60  +3.46 MAE20  -2.77 P(<=-3)  36.4% P(<=-5)  19.1% sum  +293.2
+  (c) SUPPRESSED (RSI 40-50)         n= 169 hit  59.2% fwd20  +0.36 (med  +1.24) fwd60  +3.86 MAE20  -3.44 P(<=-3)  43.2% P(<=-5)  24.9% sum   +60.8
+  (d) kept                           n= 263 hit  69.2% fwd20  +1.40 (med  +2.12) fwd60  +4.78 MAE20  -2.65 P(<=-3)  35.4% P(<=-5)  18.6% sum  +369.2
+  (d) SUPPRESSED invalidated         n=  68 hit  50.0% fwd20  -0.22 (med  +0.05) fwd60  -0.45 MAE20  -4.90 P(<=-3)  57.4% P(<=-5)  35.3% sum   -15.2
+  (a)+(d) kept                       n= 142 hit  60.6% fwd20  +0.27 (med  +1.30) fwd60  +3.85 MAE20  -3.22 P(<=-3)  41.5% P(<=-5)  22.5% sum   +38.5
+  (a)|(d) SUPPRESSED                 n= 189 hit  68.8% fwd20  +1.67 (med  +2.35) fwd60  +3.53 MAE20  -3.03 P(<=-3)  38.6% P(<=-5)  21.7% sum  +315.6
+--- SBX episodes with suppressed days ((a) or (d)); per episode: first-fire date/close, #suppressed, avg fwd20 of suppressed, avg MAE20 of suppressed, first-fire fwd20
+  1996-02-29 P0=   63.88 sup= 4 (a  4, d  0) sup fwd20 1.79 sup MAE20 0.1 | first-fire fwd20 1.76
+  1996-06-13 P0=   67.22 sup= 2 (a  2, d  0) sup fwd20 -3.75 sup MAE20 -5.77 | first-fire fwd20 -3.95
+  1996-07-11 P0=   64.52 sup=12 (a 12, d  0) sup fwd20 5.06 sup MAE20 -0.45 | first-fire fwd20 2.98
+  1996-08-30 P0=   65.33 sup= 1 (a  1, d  0) sup fwd20 6.75 sup MAE20 1.42 | first-fire fwd20 5.05
+  1996-12-11 P0=   74.36 sup= 5 (a  5, d  0) sup fwd20 5.65 sup MAE20 0.56 | first-fire fwd20 2.37
+  1997-02-28 P0=   79.16 sup=21 (a 21, d  0) sup fwd20 4.93 sup MAE20 -3.34 | first-fire fwd20 -4.78
+  1997-08-12 P0=   92.56 sup= 8 (a  8, d  0) sup fwd20 4.08 sup MAE20 -0.71 | first-fire fwd20 -0.98
+  1998-01-21 P0=   96.94 sup= 1 (a  1, d  0) sup fwd20 7.69 sup MAE20 1.01 | first-fire fwd20 6.14
+  1998-04-23 P0=  112.00 sup=21 (a 21, d  0) sup fwd20 2.47 sup MAE20 -1.93 | first-fire fwd20 -0.28
+  1998-07-23 P0=  114.19 sup= 2 (a  2, d  0) sup fwd20 -5.38 sup MAE20 -6.61 | first-fire fwd20 -4.16
+  1999-05-21 P0=  133.34 sup= 3 (a  0, d  3) sup fwd20 5.3 sup MAE20 -2.05 | first-fire fwd20 0.96
+  1999-07-22 P0=  136.02 sup=25 (a 16, d 20) sup fwd20 2.36 sup MAE20 -2.68 | first-fire fwd20 -2.54
+  2000-01-12 P0=  143.06 sup= 1 (a  1, d  0) sup fwd20 -3.83 sup MAE20 -3.83 | first-fire fwd20 -1.05
+  2003-06-24 P0=   98.52 sup= 9 (a  9, d  0) sup fwd20 3.7 sup MAE20 -0.66 | first-fire fwd20 0.73
+  2003-09-22 P0=  102.55 sup= 5 (a  5, d  0) sup fwd20 3.5 sup MAE20 0.24 | first-fire fwd20 2.43
+  2003-11-17 P0=  104.93 sup= 2 (a  2, d  0) sup fwd20 5.08 sup MAE20 0.87 | first-fire fwd20 3.08
+  2004-03-10 P0=  112.58 sup= 8 (a  8, d  0) sup fwd20 2.61 sup MAE20 -0.38 | first-fire fwd20 1.82
+  2004-04-30 P0=  110.96 sup=11 (a 11, d  0) sup fwd20 3.87 sup MAE20 -0.1 | first-fire fwd20 1.71
+  2004-07-26 P0=  108.75 sup= 6 (a  6, d  0) sup fwd20 4.97 sup MAE20 -0.1 | first-fire fwd20 1.33
+  2006-05-19 P0=  127.10 sup=11 (a 11, d  0) sup fwd20 0.5 sup MAE20 -1.64 | first-fire fwd20 -2.7
+  2006-07-13 P0=  124.00 sup= 1 (a  1, d  0) sup fwd20 5.44 sup MAE20 1.82 | first-fire fwd20 2.72
+  2007-02-27 P0=  139.50 sup= 2 (a  2, d  0) sup fwd20 4.02 sup MAE20 -0.17 | first-fire fwd20 2.41
+  2007-06-26 P0=  148.29 sup=18 (a 18, d  0) sup fwd20 2.04 sup MAE20 -2.4 | first-fire fwd20 2.24
+  2007-10-19 P0=  149.67 sup=63 (a 60, d 60) sup fwd20 -0.42 sup MAE20 -4.04 | first-fire fwd20 -2.59
+  2008-05-21 P0=  139.49 sup=39 (a 39, d  0) sup fwd20 -2.43 sup MAE20 -5.49 | first-fire fwd20 -3.63
+  2008-08-19 P0=  126.99 sup= 6 (a  6, d  0) sup fwd20 -19.78 sup MAE20 -19.84 | first-fire fwd20 -8.17
+  2009-10-28 P0=  104.41 sup= 1 (a  1, d  0) sup fwd20 6.69 sup MAE20 0.32 | first-fire fwd20 6.68
+  2010-01-21 P0=  111.70 sup=15 (a 15, d  6) sup fwd20 4.92 sup MAE20 -1.22 | first-fire fwd20 -0.5
+  2010-04-30 P0=  118.81 sup=35 (a 32, d 34) sup fwd20 0.09 sup MAE20 -3.85 | first-fire fwd20 -7.95
+  2010-08-11 P0=  109.30 sup=11 (a 11, d  0) sup fwd20 6.68 sup MAE20 -0.69 | first-fire fwd20 1.48
+  2011-03-01 P0=  130.93 sup=11 (a 11, d  0) sup fwd20 2.34 sup MAE20 -0.78 | first-fire fwd20 0.71
+  2011-05-16 P0=  133.19 sup=22 (a 22, d  0) sup fwd20 2.48 sup MAE20 -1.62 | first-fire fwd20 -2.91
+  2011-07-26 P0=  133.33 sup=23 (a 18, d 21) sup fwd20 1.38 sup MAE20 -4.79 | first-fire fwd20 -12.67
+  2011-11-16 P0=  124.08 sup= 6 (a  6, d  4) sup fwd20 5.58 sup MAE20 -0.33 | first-fire fwd20 -1.53
+  2012-04-09 P0=  138.22 sup=31 (a 31, d  0) sup fwd20 -0.26 sup MAE20 -3.23 | first-fire fwd20 -0.81
+  2012-10-19 P0=  143.39 sup=11 (a 11, d  2) sup fwd20 1.44 sup MAE20 -2.88 | first-fire fwd20 -2.93
+  2013-06-05 P0=  161.27 sup= 5 (a  5, d  0) sup fwd20 6.43 sup MAE20 -0.12 | first-fire fwd20 0.01
+  2013-10-03 P0=  167.62 sup= 1 (a  1, d  0) sup fwd20 6.99 sup MAE20 2.16 | first-fire fwd20 4.87
+  2014-01-24 P0=  178.89 sup= 5 (a  5, d  0) sup fwd20 6.41 sup MAE20 0.15 | first-fire fwd20 3.37
+  2014-10-07 P0=  193.26 sup= 5 (a  5, d  3) sup fwd20 7.98 sup MAE20 0.4 | first-fire fwd20 4.04
+  2014-12-10 P0=  203.16 sup= 3 (a  3, d  0) sup fwd20 0.39 sup MAE20 -0.54 | first-fire fwd20 0.54
+  2015-01-09 P0=  204.25 sup= 9 (a  9, d  0) sup fwd20 4.64 sup MAE20 -0.46 | first-fire fwd20 0.19
+  2015-06-29 P0=  205.42 sup= 2 (a  2, d  0) sup fwd20 2.2 sup MAE20 0.55 | first-fire fwd20 1.9
+  2015-08-20 P0=  203.97 sup=21 (a 19, d 21) sup fwd20 3.32 sup MAE20 -2.32 | first-fire fwd20 -4.18
+  2015-12-09 P0=  205.34 sup= 9 (a  9, d  2) sup fwd20 -5.52 sup MAE20 -6.92 | first-fire fwd20 -6.54
+  2016-06-15 P0=  207.75 sup= 2 (a  2, d  0) sup fwd20 7.57 sup MAE20 1.75 | first-fire fwd20 4.03
+  2016-10-31 P0=  212.55 sup= 2 (a  2, d  0) sup fwd20 5.6 sup MAE20 1.05 | first-fire fwd20 3.93
+  2018-02-02 P0=  275.45 sup= 9 (a  7, d  9) sup fwd20 1.47 sup MAE20 -0.78 | first-fire fwd20 -1.18
+  2018-03-19 P0=  270.49 sup=13 (a 13, d  0) sup fwd20 1.39 sup MAE20 -0.84 | first-fire fwd20 -0.11
+  2018-10-10 P0=  278.30 sup=34 (a 29, d 29) sup fwd20 -1.99 sup MAE20 -6.76 | first-fire fwd20 0.97
+  2019-05-07 P0=  287.93 sup= 4 (a  4, d  0) sup fwd20 4.69 sup MAE20 -0.86 | first-fire fwd20 -1.73
+  2019-08-01 P0=  294.84 sup=12 (a 12, d  0) sup fwd20 3.42 sup MAE20 -0.87 | first-fire fwd20 -0.77
+  2019-09-27 P0=  295.40 sup= 6 (a  6, d  0) sup fwd20 5.04 sup MAE20 -0.27 | first-fire fwd20 2.1
+  2020-06-23 P0=  312.05 sup= 1 (a  1, d  1) sup fwd20 5.44 sup MAE20 0.7 | first-fire fwd20 4.75
+  2020-09-08 P0=  333.21 sup= 7 (a  7, d  0) sup fwd20 4.76 sup MAE20 -0.38 | first-fire fwd20 0.52
+  2021-02-25 P0=  382.33 sup= 3 (a  3, d  0) sup fwd20 5.55 sup MAE20 0.51 | first-fire fwd20 1.93
+  2021-05-05 P0=  415.75 sup= 6 (a  6, d  0) sup fwd20 2.01 sup MAE20 -0.06 | first-fire fwd20 0.73
+  2021-09-13 P0=  446.58 sup=17 (a 17, d  0) sup fwd20 4.85 sup MAE20 -1.14 | first-fire fwd20 -2.66
+  2021-11-26 P0=  458.97 sup= 5 (a  5, d  0) sup fwd20 3.65 sup MAE20 -0.28 | first-fire fwd20 3.99
+  2022-01-05 P0=  468.38 sup=31 (a 31, d 28) sup fwd20 0.73 sup MAE20 -3.94 | first-fire fwd20 -4.65
+  2022-04-11 P0=  439.92 sup= 6 (a  6, d  1) sup fwd20 -7.77 sup MAE20 -9.8 | first-fire fwd20 -9.28
+  2024-09-05 P0=  549.61 sup= 1 (a  1, d  0) sup fwd20 4.44 sup MAE20 1.03 | first-fire fwd20 3.31
+  2025-02-21 P0=  599.94 sup= 3 (a  3, d  0) sup fwd20 -4.64 sup MAE20 -6.73 | first-fire fwd20 -5.99
+  2025-03-17 P0=  567.15 sup= 2 (a  2, d  0) sup fwd20 -5.89 sup MAE20 -12.21 | first-fire fwd20 -4.94
+  2025-11-07 P0=  670.97 sup= 6 (a  6, d  0) sup fwd20 2.81 sup MAE20 -0.3 | first-fire fwd20 1.89
+  2026-01-20 P0=  677.58 sup=19 (a 19, d  0) sup fwd20 6.19 sup MAE20 -3.17 | first-fire fwd20 1.29
+  2026-06-05 P0=  737.55 sup= 4 (a  4, d  0) sup fwd20 1.14 sup MAE20 -0.17 | first-fire fwd20 1.38
+  2026-07-23 P0=  738.18 sup= 1 (a  1, d  0) sup fwd20 None sup MAE20 None | first-fire fwd20 3.31
+
+===== LIVE replay: regime_log.csv STRONG_BUY days =====
+  latest SPY close 2026-11-27 727.33
+  2026-06-05   735.34 ep 2026-06-05 p10= 0 comp +6.0 rsi  48.6 smh10 1.02 rsp10 2.23 hy/ief10 -0.4 defcyc10 -0.73 | suppress: rsi_ge40                     fwd20 1.42 MAE20 -1.48 to-date -1.09
+  2026-06-10   724.49 ep 2026-06-05 p10= 1 comp +4.8 rsi  37.2 smh10 -0.82 rsp10 2.97 hy/ief10 -0.16 defcyc10 5.28 | suppress: V_OR                         fwd20 2.73 MAE20 0.88 to-date 0.39
+  2026-06-23   734.85 ep 2026-06-05 p10= 1 comp +6.2 rsi  37.7 smh10 4.79 rsp10 1.39 hy/ief10 -0.22 defcyc10 2.29 | suppress: -                            fwd20 1.81 MAE20 -0.54 to-date -1.02
+  2026-06-26   730.85 ep 2026-06-05 p10= 1 comp +6.2 rsi  44.9 smh10 1.56 rsp10 1.47 hy/ief10 -0.86 defcyc10 2.61 | suppress: rsi_ge40                     fwd20 1.0 MAE20 1.0 to-date -0.48
+  2026-07-23   738.88 ep 2026-07-23 p10= 0 comp +6.2 rsi  44.7 smh10 -2.78 rsp10 1.08 hy/ief10 0.27 defcyc10 6.1 | suppress: V_OR,rsi_ge40                fwd20 3.01 MAE20 -1.58 to-date -1.56
+  2026-07-24   738.18 ep 2026-07-23 p10= 1 comp +6.2 rsi  39.1 smh10 -6.17 rsp10 1.82 hy/ief10 0.04 defcyc10 6.95 | suppress: V_OR                         fwd20 3.67 MAE20 -1.49 to-date -1.47
+  2026-07-27   737.16 ep 2026-07-23 p10= 2 comp +6.2 rsi  41.9 smh10 -5.05 rsp10 1.81 hy/ief10 -0.3 defcyc10 4.86 | suppress: V_OR,rsi_ge40                fwd20 3.75 MAE20 -1.35 to-date -1.33
+  2026-07-28   738.55 ep 2026-07-23 p10= 3 comp +6.2 rsi  45.7 smh10 -10.47 rsp10 3.49 hy/ief10 -0.34 defcyc10 8.46 | suppress: a,V_R,V_OR,rsi_ge40          fwd20 3.3 MAE20 -1.54 to-date -1.52
+  2026-07-29   727.18 ep 2026-07-23 p10= 4 comp +5.0 rsi  30.7 smh10 -11.68 rsp10 4.82 hy/ief10 -0.06 defcyc10 10.32 | suppress: a,V_R,V_OR                   fwd20 5.04 MAE20 1.31 to-date 0.02
+  2026-07-30   736.73 ep 2026-07-23 p10= 5 comp +7.2 rsi  40.1 smh10 -4.12 rsp10 1.37 hy/ief10 0.13 defcyc10 1.44 | suppress: a,rsi_ge40                   fwd20 4.53 MAE20 1.08 to-date -1.28
+  2026-09-14   761.48 ep 2026-09-14 p10= 0 comp +6.7 rsi  47.6 smh10 -1.01 rsp10 -1.49 hy/ief10 0.56 defcyc10 0.4 | suppress: rsi_ge40                     fwd20 2.1 MAE20 -0.98 to-date -4.48
+  2026-09-15   757.05 ep 2026-09-14 p10= 1 comp +6.7 rsi  42.2 smh10 -1.37 rsp10 -1.23 hy/ief10 0.28 defcyc10 1.13 | suppress: rsi_ge40                     fwd20 2.5 MAE20 -0.4 to-date -3.93
+  2026-09-16   754.05 ep 2026-09-14 p10= 2 comp +4.7 rsi  39.6 smh10 1.09 rsp10 -1.44 hy/ief10 0.64 defcyc10 -1.11 | suppress: -                            fwd20 2.61 MAE20 0.65 to-date -3.54
+  2026-10-16   761.68 ep 2026-10-16 p10= 0 comp +4.7 rsi  47.6 smh10 -13.68 rsp10 2.94 hy/ief10 -1.58 defcyc10 12.94 | suppress: V_R,V_OR,V_RC,V_C,rsi_ge40   fwd20 -1.01 MAE20 -3.58 to-date -4.51
+  2026-10-22   763.86 ep 2026-10-16 p10= 1 comp +4.7 rsi  45.1 smh10 -12.69 rsp10 4.34 hy/ief10 -1.97 defcyc10 11.08 | suppress: V_R,V_OR,V_RC,V_C,rsi_ge40   fwd20 -6.22 MAE20 -6.22 to-date -4.78
+  2026-10-26   762.64 ep 2026-10-16 p10= 2 comp +4.7 rsi  38.1 smh10 -6.83 rsp10 3.62 hy/ief10 -1.97 defcyc10 6.32 | suppress: V_R,V_OR,V_RC,V_C            fwd20 -5.35 MAE20 -9.47 to-date -4.63
+  2026-10-30   755.00 ep 2026-10-16 p10= 3 comp +4.7 rsi  34.3 smh10 -2.24 rsp10 2.99 hy/ief10 -0.73 defcyc10 2.69 | suppress: a                            fwd20 -3.66 MAE20 -8.55 to-date -3.66
+  2026-11-02   751.96 ep 2026-10-16 p10= 3 comp +4.5 rsi  32.6 smh10 -5.55 rsp10 5.05 hy/ief10 -1.47 defcyc10 7.49 | suppress: a,V_OR,V_C                   fwd20 None MAE20 -8.18 to-date -3.28
+  2026-11-03   754.65 ep 2026-10-16 p10= 4 comp +4.5 rsi  38.9 smh10 -3.25 rsp10 3.56 hy/ief10 -0.8 defcyc10 4.58 | suppress: a,V_OR                       fwd20 None MAE20 -8.51 to-date -3.62
+  2026-11-06   735.40 ep 2026-10-16 p10= 4 comp +2.1 rsi  34.9 smh10 -9.04 rsp10 3.12 hy/ief10 -0.65 defcyc10 6.88 | suppress: a,d,V_R,V_OR                 fwd20 None MAE20 -6.12 to-date -1.1
+  2026-11-10   749.88 ep 2026-10-16 p10= 4 comp +4.7 rsi  40.1 smh10 -11.04 rsp10 4.22 hy/ief10 -0.44 defcyc10 9.02 | suppress: a,d,V_R,V_OR,rsi_ge40        fwd20 None MAE20 -7.93 to-date -3.01
+  2026-11-13   753.99 ep 2026-10-16 p10= 5 comp +3.7 rsi  45.1 smh10 -6.67 rsp10 1.49 hy/ief10 1.27 defcyc10 4.3 | suppress: a,d,V_OR,rsi_ge40            fwd20 None MAE20 -8.43 to-date -3.54
+  2026-11-16   739.27 ep 2026-10-16 p10= 5 comp +2.5 rsi  38.0 smh10 -7.64 rsp10 1.16 hy/ief10 1.19 defcyc10 5.05 | suppress: a,d,V_OR                     fwd20 None MAE20 -6.61 to-date -1.62
+  Live summary (20d resolved where available; to-date otherwise):
+   a         suppressed: n=10 resolved20  4 avg20 +2.30 to-date avg -2.26 | kept: n=13 resolved20 13 avg20 +0.92 to-date avg -2.49
+   d         suppressed: n= 4 resolved20  0 to-date avg -2.32 | kept: n=19 resolved20 17 avg20 +1.25 to-date avg -2.41
+   V_R       suppressed: n= 7 resolved20  5 avg20 -0.85 to-date avg -2.79 | kept: n=16 resolved20 12 avg20 +2.12 to-date avg -2.22
+   V_OR      suppressed: n=15 resolved20  9 avg20 +0.99 to-date avg -2.37 | kept: n= 8 resolved20  8 avg20 +1.54 to-date avg -2.44
+   V_RC      suppressed: n= 3 resolved20  3 avg20 -4.19 to-date avg -4.64 | kept: n=20 resolved20 14 avg20 +2.42 to-date avg -2.06
+   V_C       suppressed: n= 4 resolved20  3 avg20 -4.19 to-date avg -4.30 | kept: n=19 resolved20 14 avg20 +2.42 to-date avg -1.99
+   rsi_ge40  suppressed: n=12 resolved20 10 avg20 +1.44 to-date avg -2.63 | kept: n=11 resolved20  7 avg20 +0.98 to-date avg -2.14
