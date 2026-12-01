@@ -50,7 +50,7 @@
   },
   {
    "label": "Fear",
-   "text": "VIX 19.4, contango",
+   "text": "VIX 19.3, contango",
    "tone": "green"
   },
   {
@@ -60,7 +60,7 @@
   },
   {
    "label": "Money flow",
-   "text": "Risk-Off Flows: risk appetite at the 15th percentile (falling over 20 days). Biggest moves: into the dollar; US over EM; defensives over cyclicals; Treasuries over junk; stocks over gold. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
+   "text": "Risk-Off Flows: risk appetite at the 16th percentile (falling over 20 days). Biggest moves: into the dollar; US over EM; defensives over cyclicals; Treasuries over junk; stocks over gold. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
    "tone": "amber"
   },
   {
@@ -78,7 +78,7 @@
  "ladder": {
   "ath": 779.09,
   "ath_date": "2026-10-06",
-  "last": 739.14,
+  "last": 739.05,
   "drawdown_pct": -5.1,
   "tiers": [
    {
@@ -319,8 +319,8 @@
  "tqqq": {
   "qqq_ath": 759.66,
   "qqq_ath_date": "2026-10-06",
-  "qqq_last": 668.64,
-  "qqq_dd_pct": -12.0,
+  "qqq_last": 670.01,
+  "qqq_dd_pct": -11.8,
   "trigger_level": 607.73,
   "entry_date": "2026-11-20",
   "status": "ZONE OPEN",
@@ -372,12 +372,12 @@
   "caution_why": [
    "bear flattener (Fed tightening)"
   ],
-  "hyg_ief_20d_pct": 0.19
+  "hyg_ief_20d_pct": 0.23
  },
  "money_flow": {
   "date": "2026-12-01",
   "score": -0.68,
-  "percentile": 15.3,
+  "percentile": 15.5,
   "score_20d_change": -0.1,
   "state": "RISK-OFF FLOWS",
   "spy_vs_high_pct": -5.1,
@@ -389,70 +389,70 @@
     "name": "Dollar",
     "toward": "the dollar",
     "risk_on": false,
-    "rel_60d_pct": -6.15,
-    "detail": "dollar +6.6% over 60 days",
-    "z": -1.82
+    "rel_60d_pct": -6.12,
+    "detail": "dollar +6.5% over 60 days",
+    "z": -1.81
    },
    {
     "key": "em_vs_us",
     "name": "EM vs US",
     "toward": "US stocks",
     "risk_on": false,
-    "rel_60d_pct": -8.56,
-    "detail": "emerging markets lagged US stocks by 8.6% over 60 days",
-    "z": -1.62
+    "rel_60d_pct": -8.35,
+    "detail": "emerging markets lagged US stocks by 8.3% over 60 days",
+    "z": -1.58
    },
    {
     "key": "cyclical_vs_defens",
     "name": "Cyclicals vs defensives",
     "toward": "defensive sectors",
     "risk_on": false,
-    "rel_60d_pct": -9.66,
-    "detail": "cyclicals/tech lagged defensive sectors by 9.7% over 60 days",
-    "z": -1.21
+    "rel_60d_pct": -9.81,
+    "detail": "cyclicals/tech lagged defensive sectors by 9.8% over 60 days",
+    "z": -1.22
    },
    {
     "key": "credit_vs_treasury",
     "name": "Junk vs Treasuries",
     "toward": "Treasuries",
     "risk_on": false,
-    "rel_60d_pct": -1.88,
-    "detail": "junk bonds lagged Treasuries by 1.9% over 60 days",
-    "z": -1.09
+    "rel_60d_pct": -1.85,
+    "detail": "junk bonds lagged Treasuries by 1.8% over 60 days",
+    "z": -1.08
    },
    {
     "key": "stocks_vs_bonds",
     "name": "Stocks vs bonds",
     "toward": "bonds",
     "risk_on": false,
-    "rel_60d_pct": -1.33,
-    "detail": "stocks lagged bonds by 1.3% over 60 days",
-    "z": -0.91
+    "rel_60d_pct": -1.24,
+    "detail": "stocks lagged bonds by 1.2% over 60 days",
+    "z": -0.89
    },
    {
     "key": "small_vs_large",
     "name": "Small vs large caps",
     "toward": "large caps",
     "risk_on": false,
-    "rel_60d_pct": -2.83,
-    "detail": "small caps lagged large caps by 2.8% over 60 days",
-    "z": -0.51
+    "rel_60d_pct": -3.0,
+    "detail": "small caps lagged large caps by 3.0% over 60 days",
+    "z": -0.55
    },
    {
     "key": "copper_vs_gold",
     "name": "Copper vs gold",
     "toward": "copper",
     "risk_on": true,
-    "rel_60d_pct": 4.32,
-    "detail": "copper beat gold by 4.3% over 60 days",
-    "z": 0.38
+    "rel_60d_pct": 4.51,
+    "detail": "copper beat gold by 4.5% over 60 days",
+    "z": 0.39
    },
    {
     "key": "stocks_vs_gold",
     "name": "Stocks vs gold",
     "toward": "stocks",
     "risk_on": true,
-    "rel_60d_pct": 18.05,
+    "rel_60d_pct": 18.06,
     "detail": "stocks beat gold by 18.1% over 60 days",
     "z": 1.32
    }
@@ -489,9 +489,9 @@
   ]
  },
  "flow_10d_pct": {
-  "smh_spy": 1.07,
-  "rsp_spy": 0.0,
-  "defensive_cyclical": -3.24,
-  "hyg_ief": -0.98
+  "smh_spy": 1.26,
+  "rsp_spy": -0.03,
+  "defensive_cyclical": -3.07,
+  "hyg_ief": -0.95
  }
 }

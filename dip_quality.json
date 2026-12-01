@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T19:04:16+00:00",
+ "generated_at": "2026-12-01T23:03:34+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -9,50 +9,50 @@
    "ticker": "AAPL",
    "status": "no_shock",
    "date": "2026-12-01",
-   "day_pct": -1.0,
-   "five_day_pct": 0.4
+   "day_pct": -0.8,
+   "five_day_pct": 0.6
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
    "date": "2026-12-01",
    "day_pct": -2.4,
-   "five_day_pct": -3.4
+   "five_day_pct": -3.5
   },
   "NVDA": {
    "ticker": "NVDA",
    "status": "no_shock",
    "date": "2026-12-01",
-   "day_pct": 2.5,
-   "five_day_pct": -5.3
+   "day_pct": 2.7,
+   "five_day_pct": -5.1
   },
   "AMZN": {
    "ticker": "AMZN",
    "status": "no_shock",
    "date": "2026-12-01",
-   "day_pct": 0.6,
-   "five_day_pct": 1.9
+   "day_pct": 1.4,
+   "five_day_pct": 2.8
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
    "date": "2026-12-01",
-   "day_pct": 1.8,
-   "five_day_pct": 6.5
+   "day_pct": 1.6,
+   "five_day_pct": 6.3
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
    "date": "2026-12-01",
-   "day_pct": 2.9,
-   "five_day_pct": 9.1
+   "day_pct": 2.3,
+   "five_day_pct": 8.4
   },
   "TSLA": {
    "ticker": "TSLA",
    "status": "no_shock",
    "date": "2026-12-01",
-   "day_pct": 2.1,
-   "five_day_pct": 9.6
+   "day_pct": 2.6,
+   "five_day_pct": 10.1
   }
  },
  "sp500_shocks": [
@@ -63,7 +63,7 @@
    "date": "2026-12-01",
    "drop_pct": -8.6,
    "excess_pct": -8.1,
-   "since_shock_pct": 9.9,
+   "since_shock_pct": 9.6,
    "score": 67,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -106,7 +106,7 @@
    "date": "2026-12-01",
    "drop_pct": -11.8,
    "excess_pct": -11.3,
-   "since_shock_pct": 18.2,
+   "since_shock_pct": 19.6,
    "score": 65,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -145,7 +145,7 @@
    "date": "2026-12-01",
    "drop_pct": -7.9,
    "excess_pct": -7.5,
-   "since_shock_pct": 13.7,
+   "since_shock_pct": 14.3,
    "score": 65,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -184,7 +184,7 @@
    "date": "2026-12-01",
    "drop_pct": -11.2,
    "excess_pct": -10.8,
-   "since_shock_pct": 14.5,
+   "since_shock_pct": 14.1,
    "score": 64,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -219,7 +219,7 @@
    "date": "2026-12-01",
    "drop_pct": -8.9,
    "excess_pct": -8.4,
-   "since_shock_pct": 11.7,
+   "since_shock_pct": 12.2,
    "score": 62,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -258,7 +258,7 @@
    "date": "2026-12-01",
    "drop_pct": -16.3,
    "excess_pct": -15.8,
-   "since_shock_pct": 15.7,
+   "since_shock_pct": 16.1,
    "score": 62,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -297,7 +297,7 @@
    "date": "2026-12-01",
    "drop_pct": -17.4,
    "excess_pct": -16.9,
-   "since_shock_pct": 17.3,
+   "since_shock_pct": 18.0,
    "score": 60,
    "band": 4,
    "verdict": "LEANS BUYABLE",
