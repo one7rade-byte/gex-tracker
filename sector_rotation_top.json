@@ -1,181 +1,181 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "benchmark": "SPY",
   "rs_window_days": 21,
   "momentum_lag_days": 5,
   "note": "LEADING/IMPROVING = money flowing TOWARD (outperforming SPY and gaining, or still lagging but starting to gain). WEAKENING/LAGGING = money flowing AWAY FROM. Ranked by rs_momentum, most inflow-like first.",
   "ranked": [
     {
+      "ticker": "XLK",
+      "label": "Technology",
+      "quadrant": "IMPROVING",
+      "rs_now": 95.52,
+      "rs_momentum": 5.75,
+      "return_21d": -6.16
+    },
+    {
       "ticker": "XLC",
       "label": "Communication Services",
       "quadrant": "LEADING",
-      "rs_now": 113.32,
-      "rs_momentum": 10.19,
-      "return_21d": 7.95
+      "rs_now": 111.86,
+      "rs_momentum": 4.77,
+      "return_21d": 9.89
+    },
+    {
+      "ticker": "XLE",
+      "label": "Energy",
+      "quadrant": "IMPROVING",
+      "rs_now": 96.8,
+      "rs_momentum": 4.37,
+      "return_21d": -4.9
     },
     {
       "ticker": "EEM",
       "label": "Emerging Market Equities",
-      "quadrant": "LEADING",
-      "rs_now": 100.02,
-      "rs_momentum": 3.41,
-      "return_21d": -4.72
-    },
-    {
-      "ticker": "XLY",
-      "label": "Consumer Discretionary",
-      "quadrant": "LEADING",
-      "rs_now": 108.67,
-      "rs_momentum": 0.37,
-      "return_21d": 3.52
-    },
-    {
-      "ticker": "BTC-USD",
-      "label": "Bitcoin",
       "quadrant": "IMPROVING",
-      "rs_now": 80.35,
-      "rs_momentum": 0.27,
-      "return_21d": -23.45
-    },
-    {
-      "ticker": "XLB",
-      "label": "Materials",
-      "quadrant": "LEADING",
-      "rs_now": 103.59,
-      "rs_momentum": 0.02,
-      "return_21d": -1.31
-    },
-    {
-      "ticker": "XLK",
-      "label": "Technology",
-      "quadrant": "LAGGING",
-      "rs_now": 90.02,
-      "rs_momentum": -0.49,
-      "return_21d": -14.25
-    },
-    {
-      "ticker": "XLI",
-      "label": "Industrials",
-      "quadrant": "WEAKENING",
-      "rs_now": 103.01,
-      "rs_momentum": -0.86,
-      "return_21d": -1.87
-    },
-    {
-      "ticker": "IWM",
-      "label": "Small Caps (Russell 2000)",
-      "quadrant": "WEAKENING",
-      "rs_now": 101.12,
-      "rs_momentum": -1.6,
-      "return_21d": -3.67
-    },
-    {
-      "ticker": "XLF",
-      "label": "Financials",
-      "quadrant": "WEAKENING",
-      "rs_now": 104.84,
-      "rs_momentum": -1.84,
-      "return_21d": -0.12
+      "rs_now": 99.7,
+      "rs_momentum": 2.06,
+      "return_21d": -2.05
     },
     {
       "ticker": "GLD",
       "label": "Gold",
       "quadrant": "LAGGING",
-      "rs_now": 94.6,
-      "rs_momentum": -2.31,
-      "return_21d": -9.88
+      "rs_now": 94.05,
+      "rs_momentum": -0.17,
+      "return_21d": -7.61
     },
     {
-      "ticker": "XLP",
-      "label": "Consumer Staples",
-      "quadrant": "WEAKENING",
-      "rs_now": 108.58,
-      "rs_momentum": -2.75,
-      "return_21d": 3.44
-    },
-    {
-      "ticker": "XLV",
-      "label": "Healthcare",
-      "quadrant": "WEAKENING",
-      "rs_now": 104.55,
-      "rs_momentum": -3.72,
-      "return_21d": -0.4
-    },
-    {
-      "ticker": "XLRE",
-      "label": "Real Estate",
-      "quadrant": "WEAKENING",
-      "rs_now": 106.51,
-      "rs_momentum": -4.09,
-      "return_21d": 1.46
-    },
-    {
-      "ticker": "XLE",
-      "label": "Energy",
+      "ticker": "BTC-USD",
+      "label": "Bitcoin",
       "quadrant": "LAGGING",
-      "rs_now": 95.06,
-      "rs_momentum": -4.12,
-      "return_21d": -9.45
+      "rs_now": 79.05,
+      "rs_momentum": -0.47,
+      "return_21d": -22.34
     },
     {
-      "ticker": "XLU",
-      "label": "Utilities",
+      "ticker": "XLI",
+      "label": "Industrials",
       "quadrant": "WEAKENING",
-      "rs_now": 105.99,
-      "rs_momentum": -4.29,
-      "return_21d": 0.97
+      "rs_now": 102.57,
+      "rs_momentum": -0.5,
+      "return_21d": 0.77
     },
     {
-      "ticker": "TLT",
-      "label": "Long-Term US Treasuries (20yr+)",
+      "ticker": "IWM",
+      "label": "Small Caps (Russell 2000)",
       "quadrant": "WEAKENING",
-      "rs_now": 105.0,
-      "rs_momentum": -5.36,
-      "return_21d": 0.02
+      "rs_now": 100.79,
+      "rs_momentum": -1.9,
+      "return_21d": -0.98
     },
     {
       "ticker": "UUP",
       "label": "US Dollar Index",
       "quadrant": "WEAKENING",
-      "rs_now": 107.83,
-      "rs_momentum": -5.68,
-      "return_21d": 2.72
+      "rs_now": 105.2,
+      "rs_momentum": -3.56,
+      "return_21d": 3.35
     },
     {
       "ticker": "HYG",
       "label": "High-Yield Credit",
       "quadrant": "WEAKENING",
-      "rs_now": 103.67,
-      "rs_momentum": -5.97,
-      "return_21d": -1.24
+      "rs_now": 101.02,
+      "rs_momentum": -4.4,
+      "return_21d": -0.75
+    },
+    {
+      "ticker": "XLU",
+      "label": "Utilities",
+      "quadrant": "WEAKENING",
+      "rs_now": 103.71,
+      "rs_momentum": -4.89,
+      "return_21d": 1.89
+    },
+    {
+      "ticker": "XLY",
+      "label": "Consumer Discretionary",
+      "quadrant": "WEAKENING",
+      "rs_now": 104.75,
+      "rs_momentum": -4.96,
+      "return_21d": 2.9
+    },
+    {
+      "ticker": "XLF",
+      "label": "Financials",
+      "quadrant": "WEAKENING",
+      "rs_now": 101.64,
+      "rs_momentum": -5.01,
+      "return_21d": -0.15
+    },
+    {
+      "ticker": "XLRE",
+      "label": "Real Estate",
+      "quadrant": "WEAKENING",
+      "rs_now": 102.08,
+      "rs_momentum": -6.04,
+      "return_21d": 0.29
+    },
+    {
+      "ticker": "XLB",
+      "label": "Materials",
+      "quadrant": "LAGGING",
+      "rs_now": 97.91,
+      "rs_momentum": -6.06,
+      "return_21d": -3.81
+    },
+    {
+      "ticker": "TLT",
+      "label": "Long-Term US Treasuries (20yr+)",
+      "quadrant": "LAGGING",
+      "rs_now": 99.45,
+      "rs_momentum": -6.78,
+      "return_21d": -2.3
+    },
+    {
+      "ticker": "XLV",
+      "label": "Healthcare",
+      "quadrant": "WEAKENING",
+      "rs_now": 101.76,
+      "rs_momentum": -7.95,
+      "return_21d": -0.03
+    },
+    {
+      "ticker": "XLP",
+      "label": "Consumer Staples",
+      "quadrant": "WEAKENING",
+      "rs_now": 102.46,
+      "rs_momentum": -8.76,
+      "return_21d": 0.66
     }
   ],
   "by_quadrant": {
     "LEADING": [
-      "XLC",
-      "EEM",
-      "XLY",
-      "XLB"
+      "XLC"
     ],
     "IMPROVING": [
-      "BTC-USD"
+      "XLK",
+      "XLE",
+      "EEM"
     ],
     "WEAKENING": [
       "XLI",
       "IWM",
-      "XLF",
-      "XLP",
-      "XLV",
-      "XLRE",
-      "XLU",
-      "TLT",
       "UUP",
-      "HYG"
+      "HYG",
+      "XLU",
+      "XLY",
+      "XLF",
+      "XLRE",
+      "XLV",
+      "XLP"
     ],
     "LAGGING": [
-      "XLK",
       "GLD",
-      "XLE"
+      "BTC-USD",
+      "XLB",
+      "TLT"
     ],
     "unknown": []
   }
