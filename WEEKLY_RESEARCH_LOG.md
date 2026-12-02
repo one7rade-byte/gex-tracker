@@ -1,5 +1,59 @@
 # Weekly Research Log
 
+## 2026-12-02 — P6: QQQ lagging SPY (10d) as an early heads-up
+
+**VERDICT: REJECTED as a heads-up, a wait rule, or a STRONG_BUY veto. No PR.** The live "≈2.5x base rate" reproduces (2.4x in 2026), but in 27 years of history the flag is mostly coincident with an SPY selloff (QQQ has beta > 1, so it lags whenever SPY falls), is *below* base in 2010–17, and in the case it was meant for (QQQ lagging while SPY is flat/up near its high) it does not raise first-episode dip odds and comes with *higher* forward returns. Waiting for QQQ to stop lagging costs return without cutting drawdown. As a veto on STRONG_BUY proxies the suppressed fires are bad on average only because of the 2008 and 2022 bear markets; at the cluster level most suppressed fires were winners. The one live split it makes (Jul-2026 winners vs Oct-2026 losers) comes from adding a credit leg, which is a P8e question, not a QQQ one.
+
+**Data and method** (`research/p6_qqq_lag.py`; output `research/p6_qqq_lag_output.txt`, `p6_qqq_lag_results.json`):
+- flow_history.csv SPY/QQQ closes 1999-03-10..2026-12-01 (6,946 days with fwd20). Flag **L_T** = 10d % change of QQQ/SPY ≤ T, T ∈ {−1.5, **−2**, −2.5, **−3**, −4}; −2 and −3 are the backlog's pre-registered values. Context split: **calm** = SPY 10d ≥ 0 (QQQ lags while the index holds: the heads-up case), **near** = calm and SPY within 3% of its 60d closing high, **falling** = SPY 10d < 0.
+- Outcomes on SPY: P(close ≥ 3% below entry within 10d), P(≥ 5% within 20d), fwd10/20/60, hit20, MAE20 (worst close t+1..t+20). Episode = first fire after > 10 trading days without one. Eras 1999–2009 / 2010–17 / 2018+.
+- Signal tie-in: deep_history_backtest_log.csv proxies as in P8 (SBX = composite ≥ 1 & VIX > 17 & RSI14 < 50; SBX40 = RSI < 40; SB/SB40 add SKEW > 138, effectively 2015+). Kept vs suppressed fires if L_−2 vetoed them.
+
+**1. Day level, L ≤ −2 (P(dip ≥ 3% in 10d) / fwd20 / fwd60 / MAE20):**
+
+| Context | 1999–2009 | 2010–17 | 2018+ | context base 2018+ |
+|---|---|---|---|---|
+| any (n=549 / 83 / 202) | 40.8% / −1.30 / −2.42 / −4.98 | **9.6%** / +1.59 / +4.72 / −1.73 | 29.7% / +0.85 / +4.09 / −3.22 | 21.1% / +1.00 / +3.11 / −2.69 |
+| calm (143 / 44 / 51) | 35.7% / −0.31 / −0.49 / −3.92 | 11.4% / +1.04 / +4.41 / −1.84 | 27.5% / **+2.30** (74.5% hit) / +5.21 / −2.45 | 16.4% / +0.83 / +2.49 / −2.37 |
+| near (64 / 38 / 38) | 15.6% / −0.40 / +0.78 / −3.37 | 10.5% / +0.71 / +4.32 / −1.74 | 28.9% / +1.34 / +4.44 / −2.78 | 13.2% / +0.54 / +1.84 / −2.24 |
+| falling (406 / 39 / 151) | 42.6% / −1.65 / −3.10 / −5.35 | 7.7% / +2.22 / +5.07 / −1.61 | 30.5% / +0.37 / +3.71 / −3.48 | – |
+
+Base: all 22.3% / +0.61 / +1.81 / −2.80; 1999–2009 28.3% / +0.02; 2010–17 15.6% / +0.97; 2018+ 21.1% / +1.00. 596 of the 834 L ≤ −2 days (71%) are "falling" days, i.e. coincident. In 2018+ every context has above-base dip odds *and* at-or-above-base forward returns: it is a chop/volatility flag, not a direction flag. Thresholds behave the same way (L ≤ −3 calm 2018+: 27.8% dip, fwd20 +3.24, n=18; L ≤ −4 2018+: fwd20 +2.58, n=23).
+
+**2. Episode level (first fire, gap > 10d):**
+
+| | all | 1999–2009 | 2010–17 | 2018+ |
+|---|---|---|---|---|
+| L ≤ −2 near: n / P(dip3/10d) / fwd20 (med) / MAE20 | 43 / **11.6%** / +0.44 (+0.76) / −2.22 | 20 / 5.0% / +0.59 / −1.86 | 10 / 10.0% / −0.07 / −2.07 | 13 / 23.1% / +0.62 / −2.87 |
+| L ≤ −2 calm | 79 / 30.4% / +0.46 (+0.79) / −3.27 | 46 / 37.0% / −0.17 | 15 / 13.3% / +1.13 | 18 / 27.8% / +1.51 |
+| L ≤ −3 calm | 39 / 43.6% / −0.28 (+1.04) / −4.21 | 24 / 58.3% / −1.33 | 6 / 16.7% / −0.90 | 9 / 22.2% / +2.95 |
+
+Near-high base for dip3/10d is 13.9% (all), 17.9% / 10.9% / 13.2% by era. The near-high first fire, the actual "early heads-up" use, is at or below base in two of three eras. 2018+ is 23.1% on n=13.
+
+**3. "Wait until QQQ/SPY 10d > −1" vs buying the flag close** (calm episodes, both held to t+60; n=78, median wait 6d): return −0.76 median (+0.14 mean, carried by 1999–2009), MAE −0.10 median (+0.66 mean). 2010–17: −0.68 / −0.01. 2018+: −0.52 / +0.43 mean, −0.86 / −0.06 median. Costs return in the median event and buys no drawdown protection. Not "confirmation".
+
+**4. As a veto on STRONG_BUY proxies (kept vs suppressed fwd20 / hit / MAE20):**
+
+| Proxy | 1999–2009 | 2010–17 | 2018+ |
+|---|---|---|---|
+| SBX | +0.42 vs −1.04 (n=260/74) | +1.99 vs **+2.16** (333/12) | +1.34 vs +0.25 (249/82) |
+| SBX40 | +0.70 vs −0.03 (116/33) | +2.40 vs +2.07, MAE −2.27 vs **−1.39** (190/9) | +2.49 / 78.0% vs −0.01 / 54.5% (118/44) |
+| SB40 (live-like) | – | no suppressed | +3.19 / 90.5% / −2.18 vs **+3.13 / 77.8% / −1.31** (42/9) |
+
+On the live-like SKEW-gated proxy the veto removes fires that were as good as the kept ones with less drawdown. The SBX/SBX40 gap is concentrated in bear markets: SBX40 suppressed fires 2018+ by month were winners in 12 of 18 months (2018-03/04/10, 2019-05/06, 2020-09, 2021-02/03/09/10, 2024-09, 2026-07, at +1.7 to +7.7) and losers in 6 (2018-11 −10.08, 2022-01 −1.69, 2022-02 −3.23, 2022-04 −9.44, 2025-02 −3.07, 2026-02 −1.27). The mean is 2022-04 and 2018-11.
+
+**5. QQQ lag + credit selling (V_QC = QQQ/SPY10 ≤ −2 AND HYG/IEF10 ≤ −1)**, tried because it is what separated the live clusters (below). SBX40 kept vs suppressed: 2007–09 −0.58 vs −1.76 (72/19), **2010–17 +2.36 vs +3.29 (194/5), reverses**, 2018+ +2.04 vs −1.03 (150/12). SB40: 2 suppressed days in all history (2025-02, 2026-02). By cluster: 8 winners (2007-11, 2011-03, 2011-06, 2018-04, 2018-10, 2019-05, 2019-06, 2022-01 +0.15) vs 7 losers (2008-01, 2008-07, 2008-09 −10.57, 2018-11 −10.08, 2022-02, 2025-02, 2026-02). Same era flip as P8's V_C. Not wired; folded into P8e.
+
+**Failure cases.** Flag worked (near-high first fire, then a real drop): 2011-10-27 (fwd20 −9.55), 2012-10-09 (−4.27), 2022-01-05 (−4.65, MAE20 −7.93), 2024-07-17 (−2.37, MAE20 −7.10), 2026-10-14 (−1.27, MAE20 −4.76). False alarms in strong tapes: 2016-11-10 (+4.42), 2020-07-23 (+4.74), 2020-11-10 (+3.62), 2021-03-12 (+4.46). The 2020–21 "rotation out of growth" alarms are the reason the calm 2018+ forward return is above base.
+
+**Caveats:** closes only. QQQ/SPY is a raw ratio, not beta-adjusted; a beta-adjusted residual was not tested (the falling/calm split is the cheap control). Day-level rows overlap, so episode tables are the honest ones. 2010–17 has few fires (44 calm days, 15 episodes). The veto tables use the P8 proxies without the live GEX leg. 5 thresholds × 4 contexts × 3 eras were printed; the verdict rests on the pre-registered −2/−3 and on results that held across contexts, not on any single cell.
+
+**Live check (signal_performance_log.csv through 11-24 resolutions; event tracking_log through 12-01; flow_history through 12-01):**
+- **The live 2.5x claim reproduces:** 2026 L ≤ −2 days had a 33.3% chance of a ≥ 3% dip in 10d vs 14.0% for all live days (n=30 days, but only two clusters: Jul 6–29 and Oct 14–Nov 12). In the calm context it is 14.3% vs 9.8% (n=7). Two clusters cannot overrule 27 years.
+- **Live STRONG_BUY 20d split by the flag:** QQQ lag ≤ −2 on the fire day, 10 resolved, avg +0.17% (median +1.0, worst −6.22); no lag, 9 resolved, +1.67%. But the lag fires split cleanly by cluster: Jul 23–29 (5) all won (+3.0 to +5.0), Oct 16–Nov 3 (5) all lost (−1.0 to −6.2), which is the historical pattern (2021 wins, 2022 losses). HYG/IEF 10d was −0.34 to +0.27 in July and −1.47 to −1.97 on 10-16/10-22/10-26/11-02, so V_QC would have suppressed exactly the four Oct/Nov losers with credit selling (11-03, HYG/IEF −0.80, lost −2.16 and was not caught). BUY_WATCH 20d with lag: 5 resolved, avg −2.56 (incl. 10-23 −10.05) vs +1.00 without (n=24).
+- Overall live: STRONG_BUY 20d n=19, 68.4% hit, +0.88%, worst −6.22 (5d n=23 69.6% / +0.75; 10d n=23 56.5% / +0.61). BUY_WATCH 20d n=29, 69.0%, +0.39%, worst −10.05. The 11-10 / 11-13 / 11-16 STRONG_BUYs resolved 10d at −4.24 / −3.54 / −0.64.
+- Event 2026-11-05 (day 18, 12-01): **STABILIZING** 4/6, escalation 0/6. SPY 738.34 at the pull (+0.54% vs trigger, −5.52% from high), VIX 19.26 in contango, GEX +3.6B, above zero gamma and the 200MA. regime_signal HOLD (composite +2.7, below the STRONG_BUY gate at RSI 46). Ledger: H/I (RSI < 30 / −10% from high, 690.43) **+6.94% with 0 drawdown**, A/G +0.54% (MAE −5.99), B/C/F −1.95% (MAE −8.31), D/E −2.80% (MAE −9.11). Every "normalization" entry is still the worst; the deepest, most oversold entry is still the best. Consistent with P5 and P8(c); nothing in the live data contradicts a current rule. QQQ/SPY 10d is back to +0.66 (12-02), so no lag flag is on.
+
 ## 2026-11-28 — P8: STRONG_BUY re-fire veto / whale-flow veto / RSI<40 / invalidation
 
 **VERDICT: P8(c) PASS — ready for review. P8(a) REJECTED. P8(b) rejected / untestable. P8(d) inconclusive.** Tightening the STRONG_BUY RSI leg from < 50 to < 40 is the only one of the four refinements that improves both sides in every era and every cut. RSI 40–50 fires drop to BUY_WATCH automatically, because the BUY_WATCH branch (composite ≥ 0, GEX < −5, RSI < 57) already covers them. It is the only refinement in this test that fits Simon's rule: the first RSI < 40 fire comes later and deeper in the dip than the current first fire, and it was the better entry on both return and drawdown in every era. The known cost: about 45% of 2018+ episodes (13/29) never get to RSI < 40, so they never become STRONG_BUY. Those were good shallow dips (+1.67% at 20d, 77% hit). They would still show BUY_WATCH. **The live record contradicts it on return** (see Live check), so the PR is labelled as a backtest-led change. PR #9: `claude/pr-strongbuy-rsi40`.

@@ -1,0 +1,257 @@
+P6 QQQ-lag study, data 1999-03-10..2026-12-01 (run 2026-12-02)
+
+== 1. Base rates ==
+base all        n= 6946  dip3/10d  22.3%  dip5/20d  18.7%  fwd10 +0.31  fwd20 +0.61 hit 62.9%  fwd60 +1.81  MAE20 -2.80
+  calm    all        n= 4154  dip3/10d  17.8%  dip5/20d  15.5%  fwd10 +0.26  fwd20 +0.54 hit 63.4%  fwd60 +1.62  MAE20 -2.38
+  near    all        n= 3249  dip3/10d  13.9%  dip5/20d  12.2%  fwd10 +0.20  fwd20 +0.41 hit 63.1%  fwd60 +1.67  MAE20 -2.13
+base 1999-2009  n= 2712  dip3/10d  28.3%  dip5/20d  24.1%  fwd10 +0.02  fwd20 +0.02 hit 56.7%  fwd60 +0.01  MAE20 -3.45
+  calm    1999-2009  n= 1467  dip3/10d  23.7%  dip5/20d  20.0%  fwd10 +0.03  fwd20 +0.07 hit 57.4%  fwd60 +0.12  MAE20 -2.86
+  near    1999-2009  n=  993  dip3/10d  17.9%  dip5/20d  15.3%  fwd10 +0.01  fwd20 -0.00 hit 56.8%  fwd60 +0.93  MAE20 -2.43
+base 2010-17    n= 2013  dip3/10d  15.6%  dip5/20d  12.1%  fwd10 +0.47  fwd20 +0.97 hit 67.3%  fwd60 +2.82  MAE20 -2.05
+  calm    2010-17    n= 1264  dip3/10d  12.4%  dip5/20d  10.3%  fwd10 +0.31  fwd20 +0.75 hit 66.2%  fwd60 +2.38  MAE20 -1.85
+  near    2010-17    n= 1100  dip3/10d  10.9%  dip5/20d   8.2%  fwd10 +0.23  fwd20 +0.65 hit 65.4%  fwd60 +2.15  MAE20 -1.73
+base 2018+      n= 2221  dip3/10d  21.1%  dip5/20d  18.1%  fwd10 +0.51  fwd20 +1.00 hit 66.3%  fwd60 +3.11  MAE20 -2.69
+  calm    2018+      n= 1423  dip3/10d  16.4%  dip5/20d  15.5%  fwd10 +0.46  fwd20 +0.83 hit 67.1%  fwd60 +2.49  MAE20 -2.37
+  near    2018+      n= 1156  dip3/10d  13.2%  dip5/20d  13.2%  fwd10 +0.35  fwd20 +0.54 hit 66.3%  fwd60 +1.84  MAE20 -2.24
+
+== 2. Day level: flag by threshold x context x era ==
+L<=-1.5 any     all        n= 1146  dip3/10d  31.8%  dip5/20d  28.8%  fwd10 +0.00  fwd20 -0.25 hit 56.2%  fwd60 +0.27  MAE20 -3.91
+L<=-1.5 any     1999-2009  n=  686  dip3/10d  37.2%  dip5/20d  32.8%  fwd10 -0.44  fwd20 -1.02 hit 50.4%  fwd60 -2.12  MAE20 -4.67
+L<=-1.5 any     2010-17    n=  158  dip3/10d  13.3%  dip5/20d  13.9%  fwd10 +0.45  fwd20 +0.99 hit 67.1%  fwd60 +4.35  MAE20 -1.96
+L<=-1.5 any     2018+      n=  302  dip3/10d  29.1%  dip5/20d  27.5%  fwd10 +0.77  fwd20 +0.86 hit 63.6%  fwd60 +3.69  MAE20 -3.21
+L<=-1.5 calm    all        n=  390  dip3/10d  26.4%  dip5/20d  21.5%  fwd10 +0.07  fwd20 +0.27 hit 58.2%  fwd60 +1.55  MAE20 -3.08
+L<=-1.5 calm    1999-2009  n=  215  dip3/10d  30.2%  dip5/20d  26.0%  fwd10 -0.20  fwd20 -0.45 hit 52.1%  fwd60 -0.76  MAE20 -3.74
+L<=-1.5 calm    2010-17    n=   87  dip3/10d  17.2%  dip5/20d  16.1%  fwd10 +0.09  fwd20 +0.66 hit 63.2%  fwd60 +4.51  MAE20 -2.10
+L<=-1.5 calm    2018+      n=   88  dip3/10d  26.1%  dip5/20d  15.9%  fwd10 +0.71  fwd20 +1.62 hit 68.2%  fwd60 +4.33  MAE20 -2.42
+L<=-1.5 near    all        n=  259  dip3/10d  17.8%  dip5/20d  15.4%  fwd10 -0.06  fwd20 +0.21 hit 59.1%  fwd60 +2.43  MAE20 -2.58
+L<=-1.5 near    1999-2009  n=  117  dip3/10d  14.5%  dip5/20d  15.4%  fwd10 -0.17  fwd20 -0.26 hit 54.7%  fwd60 +0.50  MAE20 -2.92
+L<=-1.5 near    2010-17    n=   78  dip3/10d  16.7%  dip5/20d  15.4%  fwd10 -0.12  fwd20 +0.26 hit 60.3%  fwd60 +4.41  MAE20 -2.08
+L<=-1.5 near    2018+      n=   64  dip3/10d  25.0%  dip5/20d  15.6%  fwd10 +0.23  fwd20 +1.02 hit 65.6%  fwd60 +3.61  MAE20 -2.58
+L<=-1.5 falling all        n=  756  dip3/10d  34.5%  dip5/20d  32.5%  fwd10 -0.03  fwd20 -0.51 hit 55.2%  fwd60 -0.40  MAE20 -4.34
+L<=-1.5 falling 1999-2009  n=  471  dip3/10d  40.3%  dip5/20d  35.9%  fwd10 -0.55  fwd20 -1.28 hit 49.7%  fwd60 -2.74  MAE20 -5.10
+L<=-1.5 falling 2010-17    n=   71  dip3/10d   8.5%  dip5/20d  11.3%  fwd10 +0.90  fwd20 +1.39 hit 71.8%  fwd60 +4.15  MAE20 -1.79
+L<=-1.5 falling 2018+      n=  214  dip3/10d  30.4%  dip5/20d  32.2%  fwd10 +0.80  fwd20 +0.55 hit 61.7%  fwd60 +3.42  MAE20 -3.53
+
+L<=-2   any     all        n=  834  dip3/10d  35.0%  dip5/20d  32.0%  fwd10 -0.03  fwd20 -0.49 hit 54.4%  fwd60 -0.18  MAE20 -4.23
+L<=-2   any     1999-2009  n=  549  dip3/10d  40.8%  dip5/20d  36.8%  fwd10 -0.48  fwd20 -1.30 hit 47.9%  fwd60 -2.42  MAE20 -4.98
+L<=-2   any     2010-17    n=   83  dip3/10d   9.6%  dip5/20d  12.0%  fwd10 +0.92  fwd20 +1.59 hit 75.9%  fwd60 +4.72  MAE20 -1.73
+L<=-2   any     2018+      n=  202  dip3/10d  29.7%  dip5/20d  27.2%  fwd10 +0.81  fwd20 +0.85 hit 63.4%  fwd60 +4.09  MAE20 -3.22
+L<=-2   calm    all        n=  238  dip3/10d  29.4%  dip5/20d  25.2%  fwd10 +0.26  fwd20 +0.50 hit 60.9%  fwd60 +1.61  MAE20 -3.22
+L<=-2   calm    1999-2009  n=  143  dip3/10d  35.7%  dip5/20d  32.2%  fwd10 +0.00  fwd20 -0.31 hit 53.1%  fwd60 -0.49  MAE20 -3.92
+L<=-2   calm    2010-17    n=   44  dip3/10d  11.4%  dip5/20d  13.6%  fwd10 +0.40  fwd20 +1.04 hit 70.5%  fwd60 +4.41  MAE20 -1.84
+L<=-2   calm    2018+      n=   51  dip3/10d  27.5%  dip5/20d  15.7%  fwd10 +0.87  fwd20 +2.30 hit 74.5%  fwd60 +5.21  MAE20 -2.45
+L<=-2   near    all        n=  140  dip3/10d  17.9%  dip5/20d  18.6%  fwd10 +0.00  fwd20 +0.37 hit 62.1%  fwd60 +2.71  MAE20 -2.77
+L<=-2   near    1999-2009  n=   64  dip3/10d  15.6%  dip5/20d  23.4%  fwd10 -0.24  fwd20 -0.40 hit 53.1%  fwd60 +0.78  MAE20 -3.37
+L<=-2   near    2010-17    n=   38  dip3/10d  10.5%  dip5/20d  10.5%  fwd10 +0.17  fwd20 +0.71 hit 68.4%  fwd60 +4.32  MAE20 -1.74
+L<=-2   near    2018+      n=   38  dip3/10d  28.9%  dip5/20d  18.4%  fwd10 +0.26  fwd20 +1.34 hit 71.1%  fwd60 +4.44  MAE20 -2.78
+L<=-2   falling all        n=  596  dip3/10d  37.2%  dip5/20d  34.7%  fwd10 -0.15  fwd20 -0.89 hit 51.8%  fwd60 -0.90  MAE20 -4.63
+L<=-2   falling 1999-2009  n=  406  dip3/10d  42.6%  dip5/20d  38.4%  fwd10 -0.66  fwd20 -1.65 hit 46.1%  fwd60 -3.10  MAE20 -5.35
+L<=-2   falling 2010-17    n=   39  dip3/10d   7.7%  dip5/20d  10.3%  fwd10 +1.50  fwd20 +2.22 hit 82.1%  fwd60 +5.07  MAE20 -1.61
+L<=-2   falling 2018+      n=  151  dip3/10d  30.5%  dip5/20d  31.1%  fwd10 +0.79  fwd20 +0.37 hit 59.6%  fwd60 +3.71  MAE20 -3.48
+
+L<=-2.5 any     all        n=  624  dip3/10d  38.8%  dip5/20d  37.0%  fwd10 -0.22  fwd20 -0.92 hit 51.0%  fwd60 -0.95  MAE20 -4.70
+L<=-2.5 any     1999-2009  n=  454  dip3/10d  43.2%  dip5/20d  40.3%  fwd10 -0.58  fwd20 -1.54 hit 44.9%  fwd60 -2.92  MAE20 -5.27
+L<=-2.5 any     2010-17    n=   30  dip3/10d  10.0%  dip5/20d  20.0%  fwd10 +0.58  fwd20 +1.31 hit 73.3%  fwd60 +4.72  MAE20 -2.08
+L<=-2.5 any     2018+      n=  140  dip3/10d  30.7%  dip5/20d  30.0%  fwd10 +0.76  fwd20 +0.62 hit 65.7%  fwd60 +4.56  MAE20 -3.41
+L<=-2.5 calm    all        n=  152  dip3/10d  32.9%  dip5/20d  31.6%  fwd10 +0.27  fwd20 +0.33 hit 59.2%  fwd60 +1.12  MAE20 -3.69
+L<=-2.5 calm    1999-2009  n=  104  dip3/10d  38.5%  dip5/20d  37.5%  fwd10 -0.02  fwd20 -0.49 hit 51.0%  fwd60 -0.96  MAE20 -4.34
+L<=-2.5 calm    2010-17    n=   15  dip3/10d  13.3%  dip5/20d  26.7%  fwd10 +0.47  fwd20 +0.71 hit 66.7%  fwd60 +4.11  MAE20 -2.41
+L<=-2.5 calm    2018+      n=   33  dip3/10d  24.2%  dip5/20d  15.2%  fwd10 +1.08  fwd20 +2.75 hit 81.8%  fwd60 +6.48  MAE20 -2.23
+L<=-2.5 near    all        n=   80  dip3/10d  20.0%  dip5/20d  26.2%  fwd10 +0.02  fwd20 +0.34 hit 60.0%  fwd60 +2.77  MAE20 -3.39
+L<=-2.5 near    1999-2009  n=   40  dip3/10d  15.0%  dip5/20d  32.5%  fwd10 -0.25  fwd20 -0.71 hit 45.0%  fwd60 +0.71  MAE20 -4.19
+L<=-2.5 near    2010-17    n=   14  dip3/10d  14.3%  dip5/20d  21.4%  fwd10 +0.54  fwd20 +1.03 hit 71.4%  fwd60 +4.38  MAE20 -2.19
+L<=-2.5 near    2018+      n=   26  dip3/10d  30.8%  dip5/20d  19.2%  fwd10 +0.14  fwd20 +1.60 hit 76.9%  fwd60 +5.16  MAE20 -2.80
+L<=-2.5 falling all        n=  472  dip3/10d  40.7%  dip5/20d  38.8%  fwd10 -0.38  fwd20 -1.32 hit 48.3%  fwd60 -1.62  MAE20 -5.02
+L<=-2.5 falling 1999-2009  n=  350  dip3/10d  44.6%  dip5/20d  41.1%  fwd10 -0.75  fwd20 -1.85 hit 43.1%  fwd60 -3.50  MAE20 -5.54
+L<=-2.5 falling 2010-17    n=   15  dip3/10d   6.7%  dip5/20d  13.3%  fwd10 +0.70  fwd20 +1.90 hit 80.0%  fwd60 +5.32  MAE20 -1.75
+L<=-2.5 falling 2018+      n=  107  dip3/10d  32.7%  dip5/20d  34.6%  fwd10 +0.66  fwd20 -0.03 hit 60.7%  fwd60 +3.94  MAE20 -3.78
+
+L<=-3   any     all        n=  477  dip3/10d  43.4%  dip5/20d  41.3%  fwd10 -0.36  fwd20 -1.28 hit 48.6%  fwd60 -1.66  MAE20 -5.17
+L<=-3   any     1999-2009  n=  375  dip3/10d  46.4%  dip5/20d  44.3%  fwd10 -0.65  fwd20 -1.80 hit 44.0%  fwd60 -3.16  MAE20 -5.66
+L<=-3   any     2010-17    n=   18  dip3/10d  11.1%  dip5/20d  22.2%  fwd10 +0.51  fwd20 +1.15 hit 72.2%  fwd60 +5.27  MAE20 -2.68
+L<=-3   any     2018+      n=   84  dip3/10d  36.9%  dip5/20d  32.1%  fwd10 +0.76  fwd20 +0.56 hit 64.3%  fwd60 +4.02  MAE20 -3.54
+L<=-3   calm    all        n=  106  dip3/10d  39.6%  dip5/20d  38.7%  fwd10 +0.24  fwd20 -0.11 hit 55.7%  fwd60 +1.09  MAE20 -4.16
+L<=-3   calm    1999-2009  n=   78  dip3/10d  44.9%  dip5/20d  44.9%  fwd10 +0.03  fwd20 -0.80 hit 50.0%  fwd60 -0.56  MAE20 -4.64
+L<=-3   calm    2010-17    n=   10  dip3/10d  20.0%  dip5/20d  40.0%  fwd10 +0.02  fwd20 -0.80 hit 50.0%  fwd60 +4.15  MAE20 -3.72
+L<=-3   calm    2018+      n=   18  dip3/10d  27.8%  dip5/20d  11.1%  fwd10 +1.26  fwd20 +3.24 hit 83.3%  fwd60 +6.52  MAE20 -2.28
+L<=-3   near    all        n=   50  dip3/10d  26.0%  dip5/20d  36.0%  fwd10 -0.18  fwd20 -0.14 hit 52.0%  fwd60 +2.43  MAE20 -4.17
+L<=-3   near    1999-2009  n=   27  dip3/10d  22.2%  dip5/20d  48.1%  fwd10 -0.43  fwd20 -1.21 hit 37.0%  fwd60 +0.05  MAE20 -5.11
+L<=-3   near    2010-17    n=    9  dip3/10d  22.2%  dip5/20d  33.3%  fwd10 +0.08  fwd20 -0.48 hit 55.6%  fwd60 +4.58  MAE20 -3.52
+L<=-3   near    2018+      n=   14  dip3/10d  35.7%  dip5/20d  14.3%  fwd10 +0.14  fwd20 +2.15 hit 78.6%  fwd60 +5.64  MAE20 -2.77
+L<=-3   falling all        n=  371  dip3/10d  44.5%  dip5/20d  42.0%  fwd10 -0.53  fwd20 -1.61 hit 46.6%  fwd60 -2.46  MAE20 -5.46
+L<=-3   falling 1999-2009  n=  297  dip3/10d  46.8%  dip5/20d  44.1%  fwd10 -0.84  fwd20 -2.07 hit 42.4%  fwd60 -3.84  MAE20 -5.92
+L<=-3   falling 2010-17    n=    8  dip3/10d   0.0%  dip5/20d   0.0%  fwd10 +1.13  fwd20 +3.59 hit 100.0%  fwd60 +6.66  MAE20 -1.39
+L<=-3   falling 2018+      n=   66  dip3/10d  39.4%  dip5/20d  37.9%  fwd10 +0.62  fwd20 -0.17 hit 59.1%  fwd60 +3.26  MAE20 -3.89
+
+L<=-4   any     all        n=  291  dip3/10d  46.7%  dip5/20d  43.6%  fwd10 -0.19  fwd20 -1.46 hit 47.1%  fwd60 -2.14  MAE20 -5.43
+L<=-4   any     1999-2009  n=  265  dip3/10d  49.4%  dip5/20d  47.2%  fwd10 -0.41  fwd20 -1.90 hit 43.4%  fwd60 -2.97  MAE20 -5.75
+L<=-4   any     2010-17    n=    3  dip3/10d   0.0%  dip5/20d   0.0%  fwd10 +3.85  fwd20 +7.08 hit 100.0%  fwd60 +10.26  MAE20 -1.82
+L<=-4   any     2018+      n=   23  dip3/10d  21.7%  dip5/20d   8.7%  fwd10 +1.77  fwd20 +2.58 hit 82.6%  fwd60 +6.90  MAE20 -2.17
+L<=-4   calm    all        n=   61  dip3/10d  41.0%  dip5/20d  41.0%  fwd10 +0.59  fwd20 -0.58 hit 55.7%  fwd60 +0.52  MAE20 -4.40
+L<=-4   calm    1999-2009  n=   53  dip3/10d  47.2%  dip5/20d  47.2%  fwd10 +0.19  fwd20 -1.38 hit 49.1%  fwd60 -0.56  MAE20 -4.92
+L<=-4   calm    2010-17    n=0
+L<=-4   calm    2018+      n=    8  dip3/10d   0.0%  dip5/20d   0.0%  fwd10 +3.26  fwd20 +4.73 hit 100.0%  fwd60 +7.68  MAE20 -0.94
+L<=-4   near    all        n=   22  dip3/10d  18.2%  dip5/20d  40.9%  fwd10 -0.10  fwd20 -1.07 hit 45.5%  fwd60 +1.62  MAE20 -4.80
+L<=-4   near    1999-2009  n=   17  dip3/10d  23.5%  dip5/20d  52.9%  fwd10 -0.76  fwd20 -2.46 hit 29.4%  fwd60 +0.25  MAE20 -5.84
+L<=-4   near    2010-17    n=0
+L<=-4   near    2018+      n=    5  dip3/10d   0.0%  dip5/20d   0.0%  fwd10 +2.15  fwd20 +3.67 hit 100.0%  fwd60 +6.29  MAE20 -1.25
+L<=-4   falling all        n=  230  dip3/10d  48.3%  dip5/20d  44.3%  fwd10 -0.40  fwd20 -1.69 hit 44.8%  fwd60 -2.86  MAE20 -5.70
+L<=-4   falling 1999-2009  n=  212  dip3/10d  50.0%  dip5/20d  47.2%  fwd10 -0.56  fwd20 -2.03 hit 42.0%  fwd60 -3.57  MAE20 -5.96
+L<=-4   falling 2010-17    n=    3  dip3/10d   0.0%  dip5/20d   0.0%  fwd10 +3.85  fwd20 +7.08 hit 100.0%  fwd60 +10.26  MAE20 -1.82
+L<=-4   falling 2018+      n=   15  dip3/10d  33.3%  dip5/20d  13.3%  fwd10 +0.97  fwd20 +1.43 hit 73.3%  fwd60 +6.39  MAE20 -2.83
+
+== 3. Episode level (first fire, gap>10d), calm and near contexts ==
+EP L<=-2 calm  all        n= 79 dip3/10d  30.4% dip5/20d  25.3% fwd20 +0.46 (med +0.79) hit 58.2% MAE20 -3.27
+EP L<=-2 calm  1999-2009  n= 46 dip3/10d  37.0% dip5/20d  32.6% fwd20 -0.17 (med +0.66) hit 54.3% MAE20 -3.94
+EP L<=-2 calm  2010-17    n= 15 dip3/10d  13.3% dip5/20d  13.3% fwd20 +1.13 (med +1.66) hit 66.7% MAE20 -1.97
+EP L<=-2 calm  2018+      n= 18 dip3/10d  27.8% dip5/20d  16.7% fwd20 +1.51 (med +0.77) hit 61.1% MAE20 -2.64
+EP L<=-2 near  all        n= 43 dip3/10d  11.6% dip5/20d  11.6% fwd20 +0.44 (med +0.76) hit 60.5% MAE20 -2.22
+EP L<=-2 near  1999-2009  n= 20 dip3/10d   5.0% dip5/20d  10.0% fwd20 +0.59 (med +0.97) hit 60.0% MAE20 -1.86
+EP L<=-2 near  2010-17    n= 10 dip3/10d  10.0% dip5/20d  10.0% fwd20 -0.07 (med +1.19) hit 60.0% MAE20 -2.07
+EP L<=-2 near  2018+      n= 13 dip3/10d  23.1% dip5/20d  15.4% fwd20 +0.62 (med +0.68) hit 61.5% MAE20 -2.87
+EP L<=-2 any   all        n=105 dip3/10d  24.8% dip5/20d  21.0% fwd20 +0.84 (med +1.28) hit 64.8% MAE20 -2.85
+EP L<=-2 any   1999-2009  n= 52 dip3/10d  30.8% dip5/20d  23.1% fwd20 +0.23 (med +0.99) hit 61.5% MAE20 -3.29
+EP L<=-2 any   2010-17    n= 21 dip3/10d  19.0% dip5/20d  14.3% fwd20 +1.16 (med +1.66) hit 66.7% MAE20 -2.14
+EP L<=-2 any   2018+      n= 32 dip3/10d  18.8% dip5/20d  21.9% fwd20 +1.62 (med +1.28) hit 68.8% MAE20 -2.61
+
+EP L<=-3 calm  all        n= 39 dip3/10d  43.6% dip5/20d  35.9% fwd20 -0.28 (med +1.04) hit 61.5% MAE20 -4.21
+EP L<=-3 calm  1999-2009  n= 24 dip3/10d  58.3% dip5/20d  50.0% fwd20 -1.33 (med +0.31) hit 54.2% MAE20 -5.22
+EP L<=-3 calm  2010-17    n=  6 dip3/10d  16.7% dip5/20d  33.3% fwd20 -0.90 (med +0.53) hit 50.0% MAE20 -3.46
+EP L<=-3 calm  2018+      n=  9 dip3/10d  22.2% dip5/20d   0.0% fwd20 +2.95 (med +3.16) hit 88.9% MAE20 -2.03
+EP L<=-3 near  all        n= 21 dip3/10d  23.8% dip5/20d  19.0% fwd20 +0.46 (med +1.08) hit 66.7% MAE20 -2.84
+EP L<=-3 near  1999-2009  n=  8 dip3/10d  25.0% dip5/20d  37.5% fwd20 -0.80 (med -0.49) hit 50.0% MAE20 -3.38
+EP L<=-3 near  2010-17    n=  5 dip3/10d  20.0% dip5/20d  20.0% fwd20 -0.34 (med +1.08) hit 60.0% MAE20 -3.05
+EP L<=-3 near  2018+      n=  8 dip3/10d  25.0% dip5/20d   0.0% fwd20 +2.23 (med +2.41) hit 87.5% MAE20 -2.16
+EP L<=-3 any   all        n= 70 dip3/10d  32.9% dip5/20d  30.0% fwd20 -0.60 (med +1.06) hit 57.1% MAE20 -3.99
+EP L<=-3 any   1999-2009  n= 42 dip3/10d  38.1% dip5/20d  33.3% fwd20 -1.54 (med +0.42) hit 52.4% MAE20 -4.69
+EP L<=-3 any   2010-17    n=  8 dip3/10d  12.5% dip5/20d  25.0% fwd20 +0.31 (med +1.14) hit 62.5% MAE20 -3.04
+EP L<=-3 any   2018+      n= 20 dip3/10d  30.0% dip5/20d  25.0% fwd20 +1.02 (med +1.35) hit 65.0% MAE20 -2.91
+
+== 4. Near-high calm-lag episodes L<=-2 (2010+): list ==
+2011-10-27 qs10 -3.48 spy10 +6.74 smh10 +0.45 | fwd10 -3.35 fwd20 -9.55 MAE10 -5.15 MAE20 -9.55
+2011-12-27 qs10 -2.05 spy10 +1.84 smh10 +0.66 | fwd10 +2.14 fwd20 +4.26 MAE10 -1.31 MAE20 -1.31
+2012-10-09 qs10 -2.25 spy10 +0.07 smh10 -0.93 | fwd10 -1.93 fwd20 -4.27 MAE10 -1.93 MAE20 -4.27
+2013-01-24 qs10 -2.50 spy10 +2.39 smh10 +2.30 | fwd10 +1.04 fwd20 +1.66 MAE10 +0.09 MAE20 +0.09
+2014-03-28 qs10 -2.27 spy10 +0.45 smh10 +2.24 | fwd10 -2.15 fwd20 +0.75 MAE10 -2.15 MAE20 -2.15
+2016-04-22 qs10 -2.16 spy10 +2.19 smh10 -2.73 | fwd10 -1.56 fwd20 -1.67 MAE10 -1.91 MAE20 -2.28
+2016-11-10 qs10 -3.47 spy10 +1.76 smh10 -3.59 | fwd10 +2.12 fwd20 +4.42 MAE10 -0.23 MAE20 -0.23
+2016-12-02 qs10 -2.06 spy10 +0.32 smh10 -1.97 | fwd10 +2.44 fwd20 +2.53 MAE10 +0.60 MAE20 +0.60
+2017-06-12 qs10 -2.08 spy10 +0.68 smh10 -1.03 | fwd10 -0.03 fwd20 -0.48 MAE10 -0.30 MAE20 -1.15
+2017-12-01 qs10 -2.24 spy10 +2.26 smh10 -7.33 | fwd10 +0.78 fwd20 +1.63 MAE10 -0.48 MAE20 -0.48
+2018-07-30 qs10 -2.48 spy10 +0.22 smh10 +1.15 | fwd10 +0.77 fwd20 +3.51 MAE10 +0.33 MAE20 +0.33
+2020-05-27 qs10 -2.08 spy10 +5.88 smh10 +0.36 | fwd10 +5.10 fwd20 +0.18 MAE10 -0.18 MAE20 -0.96
+2020-07-23 qs10 -4.20 spy10 +2.73 smh10 -2.36 | fwd10 +3.52 fwd20 +4.74 MAE10 -0.64 MAE20 -0.64
+2020-11-10 qs10 -4.21 spy10 +4.68 smh10 +0.52 | fwd10 +2.59 fwd20 +3.62 MAE10 -0.23 MAE20 -0.23
+2021-02-24 qs10 -3.19 spy10 +0.39 smh10 +2.76 | fwd10 -0.56 fwd20 -1.08 MAE10 -3.85 MAE20 -3.85
+2021-03-12 qs10 -3.07 spy10 +3.60 smh10 -7.51 | fwd10 +0.49 fwd20 +4.46 MAE10 -1.66 MAE20 -1.66
+2021-05-04 qs10 -2.68 spy10 +0.84 smh10 -3.08 | fwd10 -0.89 fwd20 +1.13 MAE10 -2.46 MAE20 -2.46
+2021-12-13 qs10 -2.27 spy10 +0.42 smh10 -4.21 | fwd10 +2.21 fwd20 +0.68 MAE10 -2.48 MAE20 -2.48
+2022-01-05 qs10 -2.39 spy10 +1.15 smh10 -0.76 | fwd10 -4.62 fwd20 -4.65 MAE10 -4.62 MAE20 -7.93
+2024-07-17 qs10 -2.48 spy10 +1.44 smh10 -4.94 | fwd10 -1.10 fwd20 -2.37 MAE10 -3.33 MAE20 -7.10
+2026-02-06 qs10 -2.30 spy10 +0.20 smh10 +0.19 | fwd10 -1.19 fwd20 -1.79 MAE10 -1.35 MAE20 -2.64
+2026-07-06 qs10 -2.99 spy10 +0.61 smh10 -8.98 | fwd10 -1.22 fwd20 +0.85 MAE10 -1.22 MAE20 -2.90
+2026-10-14 qs10 -2.36 spy10 +0.91 smh10 -8.11 | fwd10 +0.35 fwd20 -1.27 MAE10 -1.25 MAE20 -4.76
+
+== 5. Overlap with SMH/SPY10<=-6 (P0 leg), calm context, L<=-2 ==
+all        with SMH  n=   70  dip3/10d  24.3%  dip5/20d  22.9%  fwd10 +0.77  fwd20 +0.97 hit 68.6%  fwd60 +0.71  MAE20 -3.04
+           QQQ-only  n=  148  dip3/10d  31.8%  dip5/20d  20.9%  fwd10 +0.10  fwd20 +0.63 hit 61.5%  fwd60 +2.22  MAE20 -2.89
+1999-2009  with SMH  n=   51  dip3/10d  31.4%  dip5/20d  29.4%  fwd10 +0.86  fwd20 +0.25 hit 60.8%  fwd60 -0.40  MAE20 -3.59
+           QQQ-only  n=   72  dip3/10d  40.3%  dip5/20d  25.0%  fwd10 -0.51  fwd20 -0.20 hit 54.2%  fwd60 -0.73  MAE20 -3.49
+2010-17    with SMH  n=    8  dip3/10d   0.0%  dip5/20d   0.0%  fwd10 +0.98  fwd20 +3.08 hit 100.0%  fwd60 +3.23  MAE20 -0.07
+           QQQ-only  n=   36  dip3/10d  13.9%  dip5/20d  16.7%  fwd10 +0.27  fwd20 +0.58 hit 63.9%  fwd60 +4.68  MAE20 -2.24
+2018+      with SMH  n=   11  dip3/10d   9.1%  dip5/20d   9.1%  fwd10 +0.21  fwd20 +2.76 hit 81.8%  fwd60 +4.72  MAE20 -2.64
+           QQQ-only  n=   40  dip3/10d  32.5%  dip5/20d  17.5%  fwd10 +1.05  fwd20 +2.17 hit 72.5%  fwd60 +5.32  MAE20 -2.39
+
+== 6. 'Wait for QQQ/SPY 10d > -1' vs buy the flag close (calm episodes, L<=-2), to t+60 ==
+all        n= 78 lag med 6d  wait-vs-flag ret +0.14 (med -0.76)  MAE +0.66 (med -0.10)  [+MAE = less drawdown]
+1999-2009  n= 46 lag med 6d  wait-vs-flag ret +0.64 (med -0.58)  MAE +0.96 (med +0.11)  [+MAE = less drawdown]
+2010-17    n= 15 lag med 8d  wait-vs-flag ret -0.68 (med -0.87)  MAE -0.01 (med -0.65)  [+MAE = less drawdown]
+2018+      n= 17 lag med 4d  wait-vs-flag ret -0.52 (med -0.86)  MAE +0.43 (med -0.06)  [+MAE = less drawdown]
+
+== 7. STRONG_BUY proxies: kept vs suppressed by a QQQ-lag veto (qs10<=-2, any context) ==
+SBX    all        kept {'n': 842, 'fwd20': 1.31, 'hit': 68.1, 'mae20': -2.85, 'p_mae3': 40.1}  |  supp {'n': 168, 'fwd20': -0.18, 'hit': 60.7, 'mae20': -3.51, 'p_mae3': 40.5}
+SBX    1999-2009  kept {'n': 260, 'fwd20': 0.42, 'hit': 63.5, 'mae20': -3.1, 'p_mae3': 41.5}  |  supp {'n': 74, 'fwd20': -1.04, 'hit': 58.1, 'mae20': -4.03, 'p_mae3': 40.5}
+SBX    2010-17    kept {'n': 333, 'fwd20': 1.99, 'hit': 72.7, 'mae20': -2.51, 'p_mae3': 39.6}  |  supp {'n': 12, 'fwd20': 2.16, 'hit': 75.0, 'mae20': -1.55, 'p_mae3': 33.3}
+SBX    2018+      kept {'n': 249, 'fwd20': 1.34, 'hit': 66.7, 'mae20': -3.04, 'p_mae3': 39.4}  |  supp {'n': 82, 'fwd20': 0.25, 'hit': 61.0, 'mae20': -3.32, 'p_mae3': 41.5}
+SBX40  all        kept {'n': 424, 'fwd20': 1.96, 'hit': 73.1, 'mae20': -2.6, 'p_mae3': 38.0}  |  supp {'n': 86, 'fwd20': 0.2, 'hit': 57.0, 'mae20': -3.09, 'p_mae3': 39.5}
+SBX40  1999-2009  kept {'n': 116, 'fwd20': 0.7, 'hit': 63.8, 'mae20': -3.2, 'p_mae3': 44.8}  |  supp {'n': 33, 'fwd20': -0.03, 'hit': 54.5, 'mae20': -3.14, 'p_mae3': 42.4}
+SBX40  2010-17    kept {'n': 190, 'fwd20': 2.4, 'hit': 75.8, 'mae20': -2.27, 'p_mae3': 35.8}  |  supp {'n': 9, 'fwd20': 2.07, 'hit': 77.8, 'mae20': -1.39, 'p_mae3': 22.2}
+SBX40  2018+      kept {'n': 118, 'fwd20': 2.49, 'hit': 78.0, 'mae20': -2.53, 'p_mae3': 34.7}  |  supp {'n': 44, 'fwd20': -0.01, 'hit': 54.5, 'mae20': -3.4, 'p_mae3': 40.9}
+SB     all        kept {'n': 117, 'fwd20': 1.37, 'hit': 67.5, 'mae20': -2.74, 'p_mae3': 38.5}  |  supp {'n': 26, 'fwd20': 1.19, 'hit': 73.1, 'mae20': -2.3, 'p_mae3': 19.2}
+SB     1999-2009  kept {'n': 0}  |  supp {'n': 0}
+SB     2010-17    kept {'n': 10, 'fwd20': 0.3, 'hit': 60.0, 'mae20': -3.26, 'p_mae3': 60.0}  |  supp {'n': 0}
+SB     2018+      kept {'n': 107, 'fwd20': 1.47, 'hit': 68.2, 'mae20': -2.69, 'p_mae3': 36.4}  |  supp {'n': 26, 'fwd20': 1.19, 'hit': 73.1, 'mae20': -2.3, 'p_mae3': 19.2}
+SB40   all        kept {'n': 48, 'fwd20': 2.94, 'hit': 87.5, 'mae20': -2.1, 'p_mae3': 33.3}  |  supp {'n': 9, 'fwd20': 3.13, 'hit': 77.8, 'mae20': -1.31, 'p_mae3': 22.2}
+SB40   1999-2009  kept {'n': 0}  |  supp {'n': 0}
+SB40   2010-17    kept {'n': 6, 'fwd20': 1.2, 'hit': 66.7, 'mae20': -1.49, 'p_mae3': 33.3}  |  supp {'n': 0}
+SB40   2018+      kept {'n': 42, 'fwd20': 3.19, 'hit': 90.5, 'mae20': -2.18, 'p_mae3': 33.3}  |  supp {'n': 9, 'fwd20': 3.13, 'hit': 77.8, 'mae20': -1.31, 'p_mae3': 22.2}
+
+== 7b. V_QC veto = QQQ/SPY10<=-2 AND HYG/IEF10<=-1 (live separated Jul-2026 wins from Oct-2026 losses) ==
+SBX    2007-09  kept {'n': 152, 'fwd20': -1.5, 'mae20': -4.73} | supp {'n': 24, 'fwd20': -2.88, 'mae20': -5.83}
+SBX    2010-17  kept {'n': 339, 'fwd20': 1.98, 'mae20': -2.5} | supp {'n': 6, 'fwd20': 3.03, 'mae20': -0.7}
+SBX    2018+    kept {'n': 308, 'fwd20': 1.13, 'mae20': -3.09} | supp {'n': 23, 'fwd20': 0.22, 'mae20': -3.33}
+SBX40  2007-09  kept {'n': 72, 'fwd20': -0.58, 'mae20': -4.35} | supp {'n': 19, 'fwd20': -1.76, 'mae20': -4.52}
+SBX40  2010-17  kept {'n': 194, 'fwd20': 2.36, 'mae20': -2.29} | supp {'n': 5, 'fwd20': 3.29, 'mae20': -0.03}
+SBX40  2018+    kept {'n': 150, 'fwd20': 2.04, 'mae20': -2.69} | supp {'n': 12, 'fwd20': -1.03, 'mae20': -3.68}
+SB40   2007-09  kept {'n': 0} | supp {'n': 0}
+SB40   2010-17  kept {'n': 6, 'fwd20': 1.2, 'mae20': -1.49} | supp {'n': 0}
+SB40   2018+    kept {'n': 49, 'fwd20': 3.41, 'mae20': -1.93} | supp {'n': 2, 'fwd20': -2.42, 'mae20': -4.38}
+SBX40 V_QC suppressed fires by month (cluster check):
+          n  fwd20  mae20
+ym                       
+2007-11   5   1.31  -2.30
+2008-01  11  -1.71  -4.42
+2008-07   1  -0.12  -4.21
+2008-09   2 -10.57 -10.76
+2011-03   2   3.13   0.56
+2011-06   3   3.40  -0.42
+2018-04   1   2.73   0.87
+2018-10   1   3.06  -3.05
+2018-11   2 -10.08 -10.08
+2019-05   1   2.86  -2.24
+2019-06   1   7.68   2.17
+2022-01   2   0.15  -3.34
+2022-02   1  -3.23  -5.52
+2025-02   1  -3.07  -5.75
+2026-02   2  -1.27  -1.89
+
+== 8. Live 2026 (flow_history) ==
+live days 171, with fwd10 161
+live any   L<=-2: n=30 p_dip3_10=33.3%  (context base n=161 14.9%; all-live base 14.0%)  fwd10 -1.04
+live any   L<=-3: n=19 p_dip3_10=42.1%  (context base n=161 14.9%; all-live base 14.0%)  fwd10 -1.66
+live calm  L<=-2: n=7 p_dip3_10=14.3%  (context base n=92 9.8%; all-live base 14.0%)  fwd10 -1.02
+live calm  L<=-3: n=3 p_dip3_10=33.3%  (context base n=92 9.8%; all-live base 14.0%)  fwd10 -1.50
+live near  L<=-2: n=7 p_dip3_10=14.3%  (context base n=89 10.1%; all-live base 14.0%)  fwd10 -1.02
+live near  L<=-3: n=3 p_dip3_10=33.3%  (context base n=89 10.1%; all-live base 14.0%)  fwd10 -1.50
+live L<=-2 fire days:
+  2026-07-06 qs10 -2.99 spy10 +0.61 ddh -1.09 fwd10 -1.22 MAE10 -1.22
+  2026-07-07 qs10 -4.29 spy10 +0.45 ddh -1.56 fwd10 +0.08 MAE10 -0.75
+  2026-07-14 qs10 -2.04 spy10 +1.46 ddh -1.02 fwd10 -1.46 MAE10 -1.82
+  2026-07-15 qs10 -3.57 spy10 +1.08 ddh -0.63 fwd10 -3.36 MAE10 -3.36
+  2026-07-16 qs10 -3.29 spy10 +0.67 ddh -1.17 fwd10 -1.20 MAE10 -2.83
+  2026-07-17 qs10 -2.23 spy10 -0.20 ddh -2.14 fwd10 +0.50 MAE10 -1.86
+  2026-07-20 qs10 -2.51 spy10 -1.22 ddh -2.30 fwd10 +2.10 MAE10 -1.70
+  2026-07-23 qs10 -2.58 spy10 -1.80 ddh -2.82 fwd10 +4.12 MAE10 -1.18
+  2026-07-24 qs10 -3.65 spy10 -2.12 ddh -2.72 fwd10 +4.65 MAE10 -1.28
+  2026-07-27 qs10 -2.85 spy10 -1.35 ddh -2.70 fwd10 +4.59 MAE10 -1.30
+  2026-07-28 qs10 -4.75 spy10 -1.46 ddh -2.46 fwd10 +4.01 MAE10 -1.54
+  2026-07-29 qs10 -4.60 spy10 -3.36 ddh -3.96 fwd10 +5.90 MAE10 +1.68
+  2026-10-14 qs10 -2.36 spy10 +0.91 ddh -1.22 fwd10 +0.35 MAE10 -1.25
+  2026-10-15 qs10 -2.88 spy10 +1.02 ddh -0.94 fwd10 -0.31 MAE10 -1.53
+  2026-10-16 qs10 -4.51 spy10 -0.83 ddh -2.03 fwd10 -0.99 MAE10 -0.99
+  2026-10-19 qs10 -3.97 spy10 -1.08 ddh -1.62 fwd10 -1.88 MAE10 -1.88
+  2026-10-20 qs10 -4.30 spy10 -1.29 ddh -1.29 fwd10 -1.91 MAE10 -2.20
+  2026-10-21 qs10 -3.78 spy10 -0.53 ddh -0.77 fwd10 -0.81 MAE10 -2.72
+  2026-10-22 qs10 -4.54 spy10 -1.29 ddh -1.94 fwd10 -4.05 MAE10 -4.05
+  2026-10-23 qs10 -3.94 spy10 -2.39 ddh -2.45 fwd10 -3.25 MAE10 -3.55
+  2026-10-26 qs10 -2.95 spy10 -1.64 ddh -1.76 fwd10 -1.66 MAE10 -4.23
+  2026-11-02 qs10 -3.38 spy10 -1.88 ddh -3.46 fwd10 -1.62 MAE10 -2.54
+  2026-11-03 qs10 -2.65 spy10 -1.91 ddh -3.18 fwd10 -2.90 MAE10 -2.90
+  2026-11-04 qs10 -3.80 spy10 -0.81 ddh -1.58 fwd10 -4.77 MAE10 -4.77
+  2026-11-05 qs10 -4.27 spy10 -4.05 ddh -5.92 fwd10 -2.34 MAE10 -2.34
+  2026-11-06 qs10 -3.73 spy10 -3.25 ddh -5.62 fwd10 -6.19 MAE10 -6.19
+  2026-11-09 qs10 -3.01 spy10 -1.66 ddh -3.39 fwd10 -4.04 MAE10 -8.35
+  2026-11-10 qs10 -3.98 spy10 -2.56 ddh -3.74 fwd10 -4.15 MAE10 -8.02
+  2026-11-11 qs10 -3.29 spy10 -1.62 ddh -2.47 fwd10 -5.67 MAE10 -9.21
+  2026-11-12 qs10 -2.24 spy10 -1.59 ddh -2.82 fwd10 -3.80 MAE10 -8.89
+  2026-11-25 qs10 -2.65 spy10 -5.67 ddh -8.01 (open)

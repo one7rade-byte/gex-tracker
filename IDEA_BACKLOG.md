@@ -67,8 +67,11 @@ P5. [TESTED 2026-11-25 — inconclusive, see WEEKLY_RESEARCH_LOG.md] Early vs co
     (23 events 1997-2025). Confirmation's better mean is carried by 2008-09/2020-02. Ex-crash every rule costs return. First
     contango = no confirmation (median -1.0% ret, no DD help). Credit holding worse both sides. VIX<22 / F(contango+VIX<22+
     HYG5d>=0) = insurance: ~+6-9pp less MAE for ~2-4.5% return, fires ~half the time. RSI<30-after-shock: DD better in all cuts.
-P6. QQQ lagging SPY >= 2-3% over 10d as an early heads-up (2.5x base rate live, 2026 only). Needs QQQ history
-    (Yahoo, 1999+). If the sandbox can't fetch it, add a fetch step to a workflow_dispatch workflow and say so.
+P6. [TESTED 2026-12-02 — REJECTED, see WEEKLY_RESEARCH_LOG.md] QQQ/SPY 10d <= -2 as a heads-up. Live 2.4x reproduces
+    (2 clusters), but 1999+ it is mostly coincident (71% of fires on SPY-down days), below base in 2010-17 (9.6% vs 15.6%
+    dip3/10d), near-high first fires 11.6% vs 13.9% base, and 2018+ calm fires have HIGHER fwd20 (+2.30 vs +0.83). Waiting
+    for QQQ to stop lagging: -0.76 median return, no MAE help. As a STRONG_BUY veto the suppressed fires were winners in
+    12/18 2018+ months (mean dragged by 2022-04/2018-11). QQQ+credit variant (V_QC) moved into P8e.
 P7. 2-day GEX confirmation: a 1-day GEX flip positive after >=3 negative days (Nov 4) preceded a >=3% dip 3/15 times
     live. Test whether requiring 2 consecutive positive days before GREEN reduces false all-clears.
 P8. [TESTED 2026-11-28 — (c) PASS, PR claude/pr-strongbuy-rsi40; (a) REJECTED; (b) rejected/untestable; (d) inconclusive;
@@ -81,6 +84,10 @@ P8e. (new 2026-11-28, from P8) Whale-flow veto, live-only hypothesis. V_RC (SMH/
     caught live 10-16/10-22/10-26 (-4.19% avg 20d, n=3) but fires on 0 deep-history SB days, so it can't be backtested.
     V_OR (SMH/SPY10<=-6 or def/cyc10>=+3) on top of RSI<40 helps SBX 2018+ (+3.02 vs +0.66) and pre-2010 but reverses
     2010-17. Re-test V_OR as a filter on RSI<40 fires once the deep log is re-run through Nov 2026; log V_RC live.
+    (2026-12-02, from P6) V_QC = QQQ/SPY10<=-2 AND HYG/IEF10<=-1 is the testable cousin of V_RC: it split live Jul-2026
+    STRONG_BUY winners (5/5) from Oct/Nov losers (caught 4 of 5). Deep: SBX40 2018+ supp -1.03 vs kept +2.04 (n=12), 2007-09
+    -1.76 vs -0.58, but 2010-17 reverses (+3.29 vs +2.36, n=5); clusters 8 win / 7 lose; SB40 (SKEW-gated) 2 days ever.
+    Log V_QC on every live STRONG_BUY; re-test with the deep log re-run through Nov 2026.
 P10. (new 2026-11-25, from P5) DEFENSIVE vs "first RSI<30 after a shock". Live 11-20: regime_signal DEFENSIVE on the same
     close (690.43) where the RSI<30 ledger entry fired (+3.8% by 11-25). P5: first RSI14<30 close at/after a <= -3.5% shock
     had less drawdown than the trigger close in every era/definition (+0.9 to +2.6pp MAE). Test on the deep log: shock-window
