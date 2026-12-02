@@ -1,10 +1,10 @@
 {
  "date": "2026-12-02",
  "score": -0.77,
- "percentile": 13.1,
- "score_20d_change": -0.25,
+ "percentile": 13.0,
+ "score_20d_change": -0.26,
  "state": "RISK-OFF FLOWS",
- "spy_vs_high_pct": -5.0,
+ "spy_vs_high_pct": -5.2,
  "risk_on_trigger_today": false,
  "last_risk_on_trigger": null,
  "pairs": [
@@ -13,8 +13,8 @@
    "name": "Dollar",
    "toward": "the dollar",
    "risk_on": false,
-   "rel_60d_pct": -6.59,
-   "detail": "dollar +7.1% over 60 days",
+   "rel_60d_pct": -6.58,
+   "detail": "dollar +7.0% over 60 days",
    "z": -1.96
   },
   {
@@ -22,7 +22,7 @@
    "name": "EM vs US",
    "toward": "US stocks",
    "risk_on": false,
-   "rel_60d_pct": -9.68,
+   "rel_60d_pct": -9.69,
    "detail": "emerging markets lagged US stocks by 9.7% over 60 days",
    "z": -1.82
   },
@@ -31,8 +31,8 @@
    "name": "Cyclicals vs defensives",
    "toward": "defensive sectors",
    "risk_on": false,
-   "rel_60d_pct": -11.39,
-   "detail": "cyclicals/tech lagged defensive sectors by 11.4% over 60 days",
+   "rel_60d_pct": -11.48,
+   "detail": "cyclicals/tech lagged defensive sectors by 11.5% over 60 days",
    "z": -1.38
   },
   {
@@ -49,36 +49,36 @@
    "name": "Stocks vs bonds",
    "toward": "bonds",
    "risk_on": false,
-   "rel_60d_pct": -0.44,
-   "detail": "stocks lagged bonds by 0.4% over 60 days",
-   "z": -0.78
+   "rel_60d_pct": -0.64,
+   "detail": "stocks lagged bonds by 0.6% over 60 days",
+   "z": -0.81
   },
   {
    "key": "small_vs_large",
    "name": "Small vs large caps",
    "toward": "large caps",
    "risk_on": false,
-   "rel_60d_pct": -2.73,
-   "detail": "small caps lagged large caps by 2.7% over 60 days",
-   "z": -0.49
+   "rel_60d_pct": -2.56,
+   "detail": "small caps lagged large caps by 2.6% over 60 days",
+   "z": -0.45
   },
   {
    "key": "copper_vs_gold",
    "name": "Copper vs gold",
    "toward": "copper",
    "risk_on": true,
-   "rel_60d_pct": 1.25,
-   "detail": "copper beat gold by 1.3% over 60 days",
-   "z": 0.14
+   "rel_60d_pct": 1.13,
+   "detail": "copper beat gold by 1.1% over 60 days",
+   "z": 0.13
   },
   {
    "key": "stocks_vs_gold",
    "name": "Stocks vs gold",
    "toward": "stocks",
    "risk_on": true,
-   "rel_60d_pct": 15.23,
-   "detail": "stocks beat gold by 15.2% over 60 days",
-   "z": 1.14
+   "rel_60d_pct": 14.96,
+   "detail": "stocks beat gold by 15.0% over 60 days",
+   "z": 1.12
   }
  ],
  "history_for_this_quintile": {
