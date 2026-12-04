@@ -50,17 +50,17 @@
   },
   {
    "label": "Fear",
-   "text": "VIX 21.1, contango",
+   "text": "VIX 21.7, contango",
    "tone": "green"
   },
   {
    "label": "RSI",
-   "text": "RSI(14) 45.0; first oversold 2026-11-20 at 689.81 (low since 689.81; typical retest zone ~659)",
+   "text": "RSI(14) 44.7; first oversold 2026-11-20 at 689.81 (low since 689.81; typical retest zone ~659)",
    "tone": "gray"
   },
   {
    "label": "Money flow",
-   "text": "Risk-Off Flows: risk appetite at the 12th percentile (rising over 20 days). Biggest moves: into the dollar; US over EM; defensives over cyclicals; Treasuries over junk; bonds over stocks. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
+   "text": "Risk-Off Flows: risk appetite at the 11th percentile (rising over 20 days). Biggest moves: into the dollar; defensives over cyclicals; US over EM; Treasuries over junk; bonds over stocks. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
    "tone": "amber"
   },
   {
@@ -78,7 +78,7 @@
  "ladder": {
   "ath": 779.09,
   "ath_date": "2026-10-06",
-  "last": 728.62,
+  "last": 728.08,
   "drawdown_pct": -6.5,
   "tiers": [
    {
@@ -106,7 +106,7 @@
    "date": "2026-11-20",
    "close": 689.81
   },
-  "ma50": 753.9,
+  "ma50": 753.89,
   "study": {
    "n_completed": 17,
    "single_buy": {
@@ -304,7 +304,7 @@
   }
  },
  "rsi_oversold": {
-  "rsi": 45.0,
+  "rsi": 44.7,
   "first_oversold_date": "2026-11-20",
   "first_oversold_close": 689.81,
   "vix_over_30": true,
@@ -319,8 +319,8 @@
  "tqqq": {
   "qqq_ath": 759.66,
   "qqq_ath_date": "2026-10-06",
-  "qqq_last": 655.9,
-  "qqq_dd_pct": -13.7,
+  "qqq_last": 654.41,
+  "qqq_dd_pct": -13.9,
   "trigger_level": 607.73,
   "entry_date": "2026-11-20",
   "status": "ZONE OPEN",
@@ -372,13 +372,13 @@
   "caution_why": [
    "bear flattener (Fed tightening)"
   ],
-  "hyg_ief_20d_pct": 0.04
+  "hyg_ief_20d_pct": -0.02
  },
  "money_flow": {
   "date": "2026-12-04",
-  "score": -0.81,
-  "percentile": 12.1,
-  "score_20d_change": 0.08,
+  "score": -0.84,
+  "percentile": 11.4,
+  "score_20d_change": 0.06,
   "state": "RISK-OFF FLOWS",
   "spy_vs_high_pct": -6.5,
   "risk_on_trigger_today": false,
@@ -389,26 +389,26 @@
     "name": "Dollar",
     "toward": "the dollar",
     "risk_on": false,
-    "rel_60d_pct": -6.54,
-    "detail": "dollar +7.0% over 60 days",
-    "z": -1.94
-   },
-   {
-    "key": "em_vs_us",
-    "name": "EM vs US",
-    "toward": "US stocks",
-    "risk_on": false,
-    "rel_60d_pct": -8.29,
-    "detail": "emerging markets lagged US stocks by 8.3% over 60 days",
-    "z": -1.56
+    "rel_60d_pct": -6.6,
+    "detail": "dollar +7.1% over 60 days",
+    "z": -1.96
    },
    {
     "key": "cyclical_vs_defens",
     "name": "Cyclicals vs defensives",
     "toward": "defensive sectors",
     "risk_on": false,
-    "rel_60d_pct": -13.1,
-    "detail": "cyclicals/tech lagged defensive sectors by 13.1% over 60 days",
+    "rel_60d_pct": -13.4,
+    "detail": "cyclicals/tech lagged defensive sectors by 13.4% over 60 days",
+    "z": -1.57
+   },
+   {
+    "key": "em_vs_us",
+    "name": "EM vs US",
+    "toward": "US stocks",
+    "risk_on": false,
+    "rel_60d_pct": -8.14,
+    "detail": "emerging markets lagged US stocks by 8.1% over 60 days",
     "z": -1.54
    },
    {
@@ -416,17 +416,17 @@
     "name": "Junk vs Treasuries",
     "toward": "Treasuries",
     "risk_on": false,
-    "rel_60d_pct": -2.51,
-    "detail": "junk bonds lagged Treasuries by 2.5% over 60 days",
-    "z": -1.4
+    "rel_60d_pct": -2.57,
+    "detail": "junk bonds lagged Treasuries by 2.6% over 60 days",
+    "z": -1.42
    },
    {
     "key": "stocks_vs_bonds",
     "name": "Stocks vs bonds",
     "toward": "bonds",
     "risk_on": false,
-    "rel_60d_pct": -3.54,
-    "detail": "stocks lagged bonds by 3.5% over 60 days",
+    "rel_60d_pct": -3.6,
+    "detail": "stocks lagged bonds by 3.6% over 60 days",
     "z": -1.21
    },
    {
@@ -434,27 +434,27 @@
     "name": "Small vs large caps",
     "toward": "large caps",
     "risk_on": false,
-    "rel_60d_pct": -0.11,
-    "detail": "small caps lagged large caps by 0.1% over 60 days",
-    "z": 0.11
+    "rel_60d_pct": -0.22,
+    "detail": "small caps lagged large caps by 0.2% over 60 days",
+    "z": 0.09
    },
    {
     "key": "copper_vs_gold",
     "name": "Copper vs gold",
     "toward": "copper",
     "risk_on": true,
-    "rel_60d_pct": 1.89,
-    "detail": "copper beat gold by 1.9% over 60 days",
-    "z": 0.19
+    "rel_60d_pct": 1.27,
+    "detail": "copper beat gold by 1.3% over 60 days",
+    "z": 0.14
    },
    {
     "key": "stocks_vs_gold",
     "name": "Stocks vs gold",
     "toward": "stocks",
     "risk_on": true,
-    "rel_60d_pct": 10.39,
-    "detail": "stocks beat gold by 10.4% over 60 days",
-    "z": 0.83
+    "rel_60d_pct": 9.77,
+    "detail": "stocks beat gold by 9.8% over 60 days",
+    "z": 0.79
    }
   ],
   "history_for_this_quintile": {
@@ -489,9 +489,9 @@
   ]
  },
  "flow_10d_pct": {
-  "smh_spy": -2.36,
-  "rsp_spy": 2.09,
-  "defensive_cyclical": 1.24,
-  "hyg_ief": -0.25
+  "smh_spy": -3.15,
+  "rsp_spy": 2.11,
+  "defensive_cyclical": 1.59,
+  "hyg_ief": -0.3
  }
 }
