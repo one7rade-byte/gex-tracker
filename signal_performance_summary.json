@@ -1,6 +1,6 @@
 {
-  "generated_from_rows": 478,
-  "unique_signal_days": 166,
+  "generated_from_rows": 484,
+  "unique_signal_days": 168,
   "note": "Directional only while sample sizes are small (this regime_signal system's history starts 2026-03-30) \u2014 treat hit_rate/avg_return_pct as exploratory until each bucket has a meaningful n, not statistical proof. Each bucket below carries its own 'confidence' tag for the same reason \u2014 read it before acting on a bucket's numbers.",
   "never_fired_live": [
     "CRISIS"
@@ -17,20 +17,20 @@
         "confidence": "reasonably sampled \u2014 still not a guarantee, but n supports the read"
       },
       "10": {
-        "n": 32,
-        "avg_return_pct": 0.04,
-        "hit_rate_pct": 62.5,
+        "n": 33,
+        "avg_return_pct": 0.07,
+        "hit_rate_pct": 63.6,
         "best_pct": 2.41,
         "worst_pct": -5.27,
         "confidence": "reasonably sampled \u2014 still not a guarantee, but n supports the read"
       },
       "20": {
-        "n": 29,
+        "n": 30,
         "avg_return_pct": 0.39,
-        "hit_rate_pct": 69.0,
+        "hit_rate_pct": 70.0,
         "best_pct": 4.08,
         "worst_pct": -10.05,
-        "confidence": "developing \u2014 directional, treat cautiously"
+        "confidence": "reasonably sampled \u2014 still not a guarantee, but n supports the read"
       }
     },
     "CAUTION": {
@@ -71,25 +71,25 @@
     },
     "HOLD": {
       "5": {
-        "n": 17,
-        "avg_return_pct": 0.21,
-        "hit_rate_pct": 35.3,
+        "n": 19,
+        "avg_return_pct": 0.5,
+        "hit_rate_pct": 42.1,
         "best_pct": 10.1,
         "worst_pct": -4.5,
         "confidence": "developing \u2014 directional, treat cautiously"
       },
       "10": {
-        "n": 14,
-        "avg_return_pct": -0.02,
-        "hit_rate_pct": 28.6,
+        "n": 15,
+        "avg_return_pct": 0.18,
+        "hit_rate_pct": 33.3,
         "best_pct": 13.87,
         "worst_pct": -5.58,
         "confidence": "developing \u2014 directional, treat cautiously"
       },
       "20": {
-        "n": 11,
-        "avg_return_pct": -0.58,
-        "hit_rate_pct": 27.3,
+        "n": 12,
+        "avg_return_pct": -0.83,
+        "hit_rate_pct": 25.0,
         "best_pct": 15.44,
         "worst_pct": -6.87,
         "confidence": "developing \u2014 directional, treat cautiously"
