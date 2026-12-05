@@ -1,476 +1,143 @@
 {
-  "date": "2026-10-13",
-  "generated_at": "2026-10-13T14:54:23.519948-04:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T10:36:44.225955-05:00",
   "method": "Per-strike GEX from CBOE delayed chain (expirations <= 30d, strikes within \u00b16.0% of spot), heaviest 6 call and put strikes, merged into zones; named levels from InsiderFinance.",
   "how_to_read": "Resistance = heavy call gamma above spot; support = heavy put gamma below spot. Zones hold best above zero gamma (positive-gamma regime) and break more easily below it.",
   "tickers": {
     "SPY": {
       "ticker": "SPY",
-      "spot": 777.56,
-      "cboe_data_timestamp": "2026-10-13 18:53:29",
-      "contracts_used": 13172,
-      "gamma_regime": "above zero gamma \u2014 positive-gamma regime: dealers dampen moves, zones tend to hold / pin",
+      "spot": 735.75,
+      "cboe_data_timestamp": null,
+      "contracts_used": 0,
+      "gamma_regime": "below zero gamma \u2014 negative-gamma regime: dealers amplify moves, zones more likely to break and run",
       "insiderfinance_levels": {
-        "call_wall": 785.0,
-        "put_wall": 777.0,
-        "zero_gamma": 776.47,
-        "peak_gex_strike": 785.0,
-        "max_pain": 766.0
+        "call_wall": 775.0,
+        "put_wall": 700.0,
+        "zero_gamma": 738.85,
+        "peak_gex_strike": 700.0,
+        "max_pain": 738.0
       },
       "resistance_zones": [
         {
-          "low": 785.0,
-          "high": 785.0,
-          "mid_pct_from_spot": 0.96,
+          "low": 775.0,
+          "high": 775.0,
+          "mid_pct_from_spot": 5.33,
           "role": "resistance",
-          "call_gex_m": 1874.5,
-          "put_gex_m": 0,
-          "total_abs_gex_m": 1874.5,
+          "call_gex_m": 0.0,
+          "put_gex_m": 0.0,
+          "total_abs_gex_m": 0.0,
           "strikes": [
-            785.0
+            775.0
           ],
           "insiderfinance_tags": [
             "call_wall",
-            "peak_gex_strike"
-          ],
-          "strength_rank": 3
-        }
-      ],
-      "support_zones": [
-        {
-          "low": 770.0,
-          "high": 772.0,
-          "mid_pct_from_spot": -0.84,
-          "role": "support",
-          "call_gex_m": 0,
-          "put_gex_m": -2250.3,
-          "total_abs_gex_m": 2250.3,
-          "strikes": [
-            770.0,
-            772.0
-          ],
-          "insiderfinance_tags": [],
-          "strength_rank": 2
-        }
-      ],
-      "pivot_zones": [
-        {
-          "low": 775.0,
-          "high": 780.0,
-          "mid_pct_from_spot": -0.01,
-          "role": "pivot (price inside zone)",
-          "call_gex_m": 10422.3,
-          "put_gex_m": -7081.1,
-          "total_abs_gex_m": 17503.4,
-          "strikes": [
-            775.0,
-            775.0,
-            777.0,
-            777.0,
-            778.0,
-            778.0,
-            779.0,
-            779.0,
-            780.0
-          ],
-          "insiderfinance_tags": [
-            "put_wall",
-            "zero_gamma"
+            "insiderfinance_only (not a top gamma strike)"
           ],
           "strength_rank": 1
         }
       ],
-      "heavy_call_strikes": [
+      "support_zones": [
         {
-          "rank": 1,
-          "strike": 778.0,
-          "gex_m": 3421.6,
-          "odte_gex_m": 2738.6,
-          "open_interest": 37156,
-          "pct_from_spot": 0.06,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 2,
-          "strike": 780.0,
-          "gex_m": 2220.3,
-          "odte_gex_m": 762.2,
-          "open_interest": 72046,
-          "pct_from_spot": 0.31,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 3,
-          "strike": 779.0,
-          "gex_m": 1934.6,
-          "odte_gex_m": 1380.5,
-          "open_interest": 30706,
-          "pct_from_spot": 0.19,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 4,
-          "strike": 785.0,
-          "gex_m": 1874.5,
-          "odte_gex_m": 59.1,
-          "open_interest": 103155,
-          "pct_from_spot": 0.96,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 5,
-          "strike": 777.0,
-          "gex_m": 1785.5,
-          "odte_gex_m": 1354.5,
-          "open_interest": 23776,
-          "pct_from_spot": -0.07,
-          "role": "support (flipped call strike)",
-          "side": "call"
-        },
-        {
-          "rank": 6,
-          "strike": 775.0,
-          "gex_m": 1060.3,
-          "odte_gex_m": 209.7,
-          "open_interest": 43600,
-          "pct_from_spot": -0.33,
-          "role": "support (flipped call strike)",
-          "side": "call"
+          "low": 700.0,
+          "high": 700.0,
+          "mid_pct_from_spot": -4.86,
+          "role": "support",
+          "call_gex_m": 0.0,
+          "put_gex_m": 0.0,
+          "total_abs_gex_m": 0.0,
+          "strikes": [
+            700.0
+          ],
+          "insiderfinance_tags": [
+            "put_wall",
+            "insiderfinance_only (not a top gamma strike)"
+          ],
+          "strength_rank": 2
         }
       ],
-      "heavy_put_strikes": [
-        {
-          "rank": 1,
-          "strike": 777.0,
-          "gex_m": -2833.9,
-          "odte_gex_m": -2249.6,
-          "open_interest": 34725,
-          "pct_from_spot": -0.07,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 2,
-          "strike": 778.0,
-          "gex_m": -2420.1,
-          "odte_gex_m": -1865.1,
-          "open_interest": 27110,
-          "pct_from_spot": 0.06,
-          "role": "resistance (flipped put strike)",
-          "side": "put"
-        },
-        {
-          "rank": 3,
-          "strike": 772.0,
-          "gex_m": -1311.1,
-          "odte_gex_m": -59.8,
-          "open_interest": 68005,
-          "pct_from_spot": -0.72,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 4,
-          "strike": 775.0,
-          "gex_m": -947.0,
-          "odte_gex_m": -212.3,
-          "open_interest": 37115,
-          "pct_from_spot": -0.33,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 5,
-          "strike": 770.0,
-          "gex_m": -939.2,
-          "odte_gex_m": -34.5,
-          "open_interest": 65286,
-          "pct_from_spot": -0.97,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 6,
-          "strike": 779.0,
-          "gex_m": -880.1,
-          "odte_gex_m": -437.2,
-          "open_interest": 19349,
-          "pct_from_spot": 0.19,
-          "role": "resistance (flipped put strike)",
-          "side": "put"
-        }
-      ],
+      "pivot_zones": [],
+      "heavy_call_strikes": [],
+      "heavy_put_strikes": [],
       "cross_check": {
-        "cboe_top_call_strike": 778.0,
-        "insiderfinance_call_wall": 785.0,
-        "call_wall_agrees": false,
-        "cboe_top_put_strike": 777.0,
-        "insiderfinance_put_wall": 777.0,
-        "put_wall_agrees": true,
+        "cboe_top_call_strike": null,
+        "insiderfinance_call_wall": 775.0,
+        "call_wall_agrees": null,
+        "cboe_top_put_strike": null,
+        "insiderfinance_put_wall": 700.0,
+        "put_wall_agrees": null,
         "note": "Disagreement is normal-ish: CBOE here is limited to expirations within 30 days, InsiderFinance uses its own expiration set. Large persistent gaps are worth a look."
       },
-      "data_ok": true
+      "data_ok": false
     },
     "QQQ": {
       "ticker": "QQQ",
-      "spot": 742.15,
-      "cboe_data_timestamp": "2026-10-13 18:53:32",
-      "contracts_used": 11108,
+      "spot": 666.99,
+      "cboe_data_timestamp": null,
+      "contracts_used": 0,
       "gamma_regime": "below zero gamma \u2014 negative-gamma regime: dealers amplify moves, zones more likely to break and run",
       "insiderfinance_levels": {
-        "call_wall": 760.0,
-        "put_wall": 740.0,
-        "zero_gamma": 744.94,
-        "peak_gex_strike": 740.0,
-        "max_pain": 730.0
+        "call_wall": 715.0,
+        "put_wall": 650.0,
+        "zero_gamma": 668.79,
+        "peak_gex_strike": 650.0,
+        "max_pain": 679.0
       },
       "resistance_zones": [
         {
-          "low": 750.0,
-          "high": 750.0,
-          "mid_pct_from_spot": 1.06,
+          "low": 715.0,
+          "high": 715.0,
+          "mid_pct_from_spot": 7.2,
           "role": "resistance",
-          "call_gex_m": 818.4,
-          "put_gex_m": 0,
-          "total_abs_gex_m": 818.4,
+          "call_gex_m": 0.0,
+          "put_gex_m": 0.0,
+          "total_abs_gex_m": 0.0,
           "strikes": [
-            750.0
-          ],
-          "insiderfinance_tags": [],
-          "strength_rank": 2
-        },
-        {
-          "low": 755.0,
-          "high": 755.0,
-          "mid_pct_from_spot": 1.73,
-          "role": "resistance",
-          "call_gex_m": 445.6,
-          "put_gex_m": 0,
-          "total_abs_gex_m": 445.6,
-          "strikes": [
-            755.0
-          ],
-          "insiderfinance_tags": [],
-          "strength_rank": 6
-        },
-        {
-          "low": 760.0,
-          "high": 760.0,
-          "mid_pct_from_spot": 2.41,
-          "role": "resistance",
-          "call_gex_m": 671.8,
-          "put_gex_m": 0,
-          "total_abs_gex_m": 671.8,
-          "strikes": [
-            760.0
+            715.0
           ],
           "insiderfinance_tags": [
-            "call_wall"
-          ],
-          "strength_rank": 4
-        }
-      ],
-      "support_zones": [
-        {
-          "low": 730.0,
-          "high": 730.0,
-          "mid_pct_from_spot": -1.64,
-          "role": "support",
-          "call_gex_m": 0,
-          "put_gex_m": -686.7,
-          "total_abs_gex_m": 686.7,
-          "strikes": [
-            730.0
-          ],
-          "insiderfinance_tags": [
-            "max_pain"
-          ],
-          "strength_rank": 3
-        },
-        {
-          "low": 725.0,
-          "high": 725.0,
-          "mid_pct_from_spot": -2.31,
-          "role": "support",
-          "call_gex_m": 0,
-          "put_gex_m": -615.4,
-          "total_abs_gex_m": 615.4,
-          "strikes": [
-            725.0
-          ],
-          "insiderfinance_tags": [],
-          "strength_rank": 5
-        }
-      ],
-      "pivot_zones": [
-        {
-          "low": 740.0,
-          "high": 746.0,
-          "mid_pct_from_spot": 0.11,
-          "role": "pivot (price inside zone)",
-          "call_gex_m": 1301.5,
-          "put_gex_m": -3757.7,
-          "total_abs_gex_m": 5059.2,
-          "strikes": [
-            740.0,
-            740.0,
-            742.0,
-            743.0,
-            745.0,
-            745.0,
-            746.0
-          ],
-          "insiderfinance_tags": [
-            "put_wall",
-            "zero_gamma",
-            "peak_gex_strike"
+            "call_wall",
+            "insiderfinance_only (not a top gamma strike)"
           ],
           "strength_rank": 1
         }
       ],
-      "heavy_call_strikes": [
+      "support_zones": [
         {
-          "rank": 1,
-          "strike": 750.0,
-          "gex_m": 818.4,
-          "odte_gex_m": 45.6,
-          "open_interest": 68694,
-          "pct_from_spot": 1.06,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 2,
-          "strike": 760.0,
-          "gex_m": 671.8,
-          "odte_gex_m": 4.3,
-          "open_interest": 104388,
-          "pct_from_spot": 2.41,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 3,
-          "strike": 740.0,
-          "gex_m": 516.6,
-          "odte_gex_m": 31.7,
-          "open_interest": 34787,
-          "pct_from_spot": -0.29,
-          "role": "support (flipped call strike)",
-          "side": "call"
-        },
-        {
-          "rank": 4,
-          "strike": 745.0,
-          "gex_m": 452.0,
-          "odte_gex_m": 135.9,
-          "open_interest": 23601,
-          "pct_from_spot": 0.38,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 5,
-          "strike": 755.0,
-          "gex_m": 445.6,
-          "odte_gex_m": 10.1,
-          "open_interest": 49738,
-          "pct_from_spot": 1.73,
-          "role": "resistance",
-          "side": "call"
-        },
-        {
-          "rank": 6,
-          "strike": 746.0,
-          "gex_m": 332.9,
-          "odte_gex_m": 140.2,
-          "open_interest": 18013,
-          "pct_from_spot": 0.52,
-          "role": "resistance",
-          "side": "call"
+          "low": 650.0,
+          "high": 650.0,
+          "mid_pct_from_spot": -2.55,
+          "role": "support",
+          "call_gex_m": 0.0,
+          "put_gex_m": 0.0,
+          "total_abs_gex_m": 0.0,
+          "strikes": [
+            650.0
+          ],
+          "insiderfinance_tags": [
+            "put_wall",
+            "insiderfinance_only (not a top gamma strike)"
+          ],
+          "strength_rank": 2
         }
       ],
-      "heavy_put_strikes": [
-        {
-          "rank": 1,
-          "strike": 740.0,
-          "gex_m": -1736.8,
-          "odte_gex_m": -890.9,
-          "open_interest": 79142,
-          "pct_from_spot": -0.29,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 2,
-          "strike": 745.0,
-          "gex_m": -811.6,
-          "odte_gex_m": -261.6,
-          "open_interest": 43955,
-          "pct_from_spot": 0.38,
-          "role": "resistance (flipped put strike)",
-          "side": "put"
-        },
-        {
-          "rank": 3,
-          "strike": 730.0,
-          "gex_m": -686.7,
-          "odte_gex_m": -10.1,
-          "open_interest": 82102,
-          "pct_from_spot": -1.64,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 4,
-          "strike": 742.0,
-          "gex_m": -651.0,
-          "odte_gex_m": -471.5,
-          "open_interest": 14160,
-          "pct_from_spot": -0.02,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 5,
-          "strike": 725.0,
-          "gex_m": -615.4,
-          "odte_gex_m": -4.8,
-          "open_interest": 105021,
-          "pct_from_spot": -2.31,
-          "role": "support",
-          "side": "put"
-        },
-        {
-          "rank": 6,
-          "strike": 743.0,
-          "gex_m": -558.3,
-          "odte_gex_m": -443.8,
-          "open_interest": 9836,
-          "pct_from_spot": 0.11,
-          "role": "resistance (flipped put strike)",
-          "side": "put"
-        }
-      ],
+      "pivot_zones": [],
+      "heavy_call_strikes": [],
+      "heavy_put_strikes": [],
       "cross_check": {
-        "cboe_top_call_strike": 750.0,
-        "insiderfinance_call_wall": 760.0,
-        "call_wall_agrees": false,
-        "cboe_top_put_strike": 740.0,
-        "insiderfinance_put_wall": 740.0,
-        "put_wall_agrees": true,
+        "cboe_top_call_strike": null,
+        "insiderfinance_call_wall": 715.0,
+        "call_wall_agrees": null,
+        "cboe_top_put_strike": null,
+        "insiderfinance_put_wall": 650.0,
+        "put_wall_agrees": null,
         "note": "Disagreement is normal-ish: CBOE here is limited to expirations within 30 days, InsiderFinance uses its own expiration set. Large persistent gaps are worth a look."
       },
-      "data_ok": true
+      "data_ok": false
     }
   },
   "summary": [
-    "SPY @ 777.56: resistance 785 [call_wall, peak_gex_strike] | support 770-772",
-    "QQQ @ 742.15: resistance 750, 755, 760 [call_wall] | support 730 [max_pain], 725"
+    "SPY @ 735.75: resistance 775 [call_wall, insiderfinance_only (not a top gamma strike)] | support 700 [put_wall, insiderfinance_only (not a top gamma strike)]",
+    "QQQ @ 666.99: resistance 715 [call_wall, insiderfinance_only (not a top gamma strike)] | support 650 [put_wall, insiderfinance_only (not a top gamma strike)]"
   ],
-  "telegram_sent_date": "2026-10-13"
+  "telegram_sent_date": "2026-12-03"
 }
