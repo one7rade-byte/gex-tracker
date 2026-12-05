@@ -752,7 +752,7 @@ def generate_brief(macro, mag7_data, macro_news_class, today, fear_greed=None, r
         vix_needed = max(0, 22 - vix)
         watch_lines.append(f"VIX pushing above 22-25 (currently {vix:.1f}, needs +{vix_needed:.1f} pts) with GEX remaining negative would trigger a high-conviction buy zone.")
     if gex < 0:
-        watch_lines.append(f"GEX flipping positive would confirm dealer stabilization — that's the technical all-clear for loading.")
+        watch_lines.append(f"A one-day GEX flip positive is not an all-clear: since 2026-03-30 about half of first flips reversed the next day, and first-flip days had worse 10-20d odds than an average day. Treat 2+ consecutive positive days as dealer stabilization, and as a hold signal, not a loading signal.")
     if skew > 135:
         watch_lines.append(f"SKEW dropping back below 130 would signal institutional tail hedging is unwinding — a sign the fear peak is passing.")
     if not watch_lines:
