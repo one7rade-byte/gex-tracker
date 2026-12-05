@@ -72,8 +72,11 @@ P6. [TESTED 2026-12-02 — REJECTED, see WEEKLY_RESEARCH_LOG.md] QQQ/SPY 10d <= 
     dip3/10d), near-high first fires 11.6% vs 13.9% base, and 2018+ calm fires have HIGHER fwd20 (+2.30 vs +0.83). Waiting
     for QQQ to stop lagging: -0.76 median return, no MAE help. As a STRONG_BUY veto the suppressed fires were winners in
     12/18 2018+ months (mean dragged by 2022-04/2018-11). QQQ+credit variant (V_QC) moved into P8e.
-P7. 2-day GEX confirmation: a 1-day GEX flip positive after >=3 negative days (Nov 4) preceded a >=3% dip 3/15 times
-    live. Test whether requiring 2 consecutive positive days before GREEN reduces false all-clears.
+P7. [TESTED 2026-12-05 — inconclusive (live-only); wording PR #10 claude/pr-gex-flip-wording; see WEEKLY_RESEARCH_LOG.md]
+    K>=3 first GEX flips (n=16): dip3/10d 26.7% vs 16.9% base, fwd20 +0.06 vs +0.92. From the day-2 close, failed flips
+    25.0% dip / MAE10 -3.30 vs held 0.0% / -0.99 (8 vs 8; holds in Apr-Sep and Oct-Nov), but 20d both below base; waiting
+    cost +0.67 on held flips. No 2-day rule in compute_signal yet. Re-run research/p7_gex_flip_confirm.py ~Mar 2027;
+    pass bar >= 25 flips, failed dip3 >= 2x held in both a rising and falling stretch.
 P8. [TESTED 2026-11-28 — (c) PASS, PR claude/pr-strongbuy-rsi40; (a) REJECTED; (b) rejected/untestable; (d) inconclusive;
     see WEEKLY_RESEARCH_LOG.md] STRONG_BUY RSI leg <40: SB 2018+ 88.2%/+3.18 vs 40-50 fires 57.3%/+0.32 (below base);
     RSI<40 beats 40-50 within the same episode 10/11 (SB), 18/22, 18/22, 22/26 (SBX by era). Cost: 13/29 2018+ episodes

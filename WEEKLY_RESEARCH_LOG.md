@@ -1,5 +1,54 @@
 # Weekly Research Log
 
+## 2026-12-05 — P7: 2-day GEX confirmation before GREEN
+
+**VERDICT: INCONCLUSIVE as a signal rule (live-only, n=16 flips); wording fix opened as PR #10 (`claude/pr-gex-flip-wording`, text only).** Requiring a second positive-GEX day does separate the flips that turn into a dip from the ones that don't, at the 10-day horizon, in both halves of the live sample. But even the confirmed flips are below base at 20 days, and GEX history starts 2026-03-30, so there is no era check. The firmer finding is the other half of the question: **a first GEX flip positive is not an all-clear for loading.** In the live data it is a below-base moment on every measure, and the Nov-5 event's "first GEX > 0" entry was the worst rule in the ledger. The dashboard and the intelligence brief said the opposite ("that's the technical all-clear for loading"), so PR #10 rewords those two strings. No change to `compute_signal()`.
+
+**Data and method** (`research/p7_gex_flip_confirm.py`; output `research/p7_gex_flip_confirm_output.txt`, `p7_gex_flip_confirm_results.json`):
+- gex_log.csv SPY net_gex_b / VIX, 2026-03-30..2026-12-04 (170 days that match a flow_history.csv trading day). Outcomes use flow_history.csv SPY closes (through 12-04): fwd5/10/20, dip3/10d = worst close t+1..t+10 ≤ −3%, MAE10/MAE20.
+- **Flip** = first GEX > 0 day after ≥ K consecutive GEX ≤ 0 days, K ∈ {1, 2, **3**, 5} (3 = the backlog's pre-registered value). **Held** = day 2 also GEX > 0. **GREEN rule** = GEX > 0 and VIX < 19, as `compute_signal()` defines it. The logged `signal` text was not used: until 2026-11-19 regime_analyzer mapped regime HOLD to "GREEN Hold - pos GEX, vol controlled" whatever GEX was, so that label is contaminated in the log.
+- The no-look-ahead comparison measures held vs failed flips **from the day-2 close**, i.e. the day the 2-day rule would decide. Measuring from the flip close would give failed flips their own day-2 drop and flatter the rule (dip3 50% vs 0%).
+
+**1. Base rates (day level; overlapping windows):**
+
+| Set | n | dip3/10d | fwd10 | fwd20 (hit) | MAE10 | MAE20 |
+|---|---|---|---|---|---|---|
+| all live days | 170 | 16.9% | +0.51 | +0.92 (58.0%) | −1.52 | −2.07 |
+| GEX ≤ 0 days | 103 | 16.7% | +0.81 | +1.23 (67.8%) | −1.54 | −1.99 |
+| GEX > 0 days | 67 | 17.2% | +0.06 | +0.49 (44.4%) | −1.50 | −2.18 |
+| GREEN rule days | 61 | 18.3% | −0.25 | −0.03 (40.7%) | −1.64 | −2.37 |
+| GREEN on 1st positive day | 25 | 20.0% | −0.33 | −0.07 (45.8%) | −1.84 | −2.69 |
+| GREEN on 2nd+ positive day | 36 | 17.1% | −0.19 | 0.00 (37.1%) | −1.51 | −2.15 |
+
+In this window positive GEX was the *worse* time to own SPY, which is the GEX system's own premise (buy negative GEX). GREEN is a hold label, not an add signal.
+
+**2. Flips from the flip close (K ≥ 3, n=16):** dip3/10d **26.7%** (4/15) vs 16.9% base, fwd10 −0.13, fwd20 +0.06 (42.9% hit), MAE10 −2.10, MAE20 −2.78. K ≥ 1: 19.2% / +0.28; K ≥ 2: 21.1% / +0.52; K ≥ 5: 22.2% / +0.27. GEX was negative again within 5 sessions after 86.7% of K ≥ 3 flips (88.5% K ≥ 1, 77.8% K ≥ 5): the sign of GEX is noisy day to day. Backlog's "3/15" is now 4/15 with 11-11 added.
+
+**3. The 2-day rule, no look-ahead (from the day-2 close):**
+
+| | n | dip3/10d | fwd5 | fwd10 | fwd20 | MAE10 | MAE20 |
+|---|---|---|---|---|---|---|---|
+| K≥3 held (GREEN confirmed) | 8 | **0.0%** (n10=7) | +0.35 | **+1.00** | −0.01 | **−0.99** | −2.00 |
+| K≥3 failed (no GREEN under 2-day rule) | 8 | **25.0%** | −0.87 | **−0.92** | −0.51 | **−3.30** | −3.88 |
+| K≥1 held | 16 | 6.7% | +0.07 | +0.13 | +0.18 | −1.32 | −2.27 |
+| K≥1 failed | 11 | 18.2% | −0.38 | −0.32 | +0.25 | −2.68 | −3.31 |
+
+**By period (K ≥ 3, fwd10 from the day-2 close):** Apr–Sep (bull run): held +1.78 (n=5) vs failed +0.08 (n=5). Oct–Nov (drawdown): held −0.95 (n=2) vs failed −2.59 (n=3). The split holds in both halves (~1.6–1.7 pp at 10d). At 20d it narrows to 0.5 pp and both groups are below base.
+
+**4. Upside missed by waiting (both sides):** on the 8 flips that held, the day-2 close was +0.67% above the flip close (median +0.62). To a common t+20 endpoint (n=7): flip-close entry +0.96% / MAE −1.08 vs day-2 entry +0.32% / MAE −1.71. So for the flips that held, waiting a day cost on both sides. The rule's value is only in not calling the 8 failed flips GREEN, and the failed flips' damage mostly came after day 2 (MAE10 −3.30 from the day-2 close), so the 2-day rule would have avoided it.
+
+**Failure cases.** 2-day rule still showed GREEN before a loss: 10-05 (flip 10-02, day-2 entry to t+20 −2.47) and 10-21 (flip 10-20, −5.26). It correctly withheld GREEN on 10-27 (from day-2 close MAE20 −10.68), 11-04 (MAE20 −5.89) and 11-11 (MAE10 −8.89). It withheld GREEN on two flips that then rallied: 07-21 (+2.99 fwd10) and 09-11 (+2.26 fwd20). Event 11-05 final report: entry D "first GEX > 0" (11-11, 759.62) was the worst rule (−9.11% worst, −4.05% at the window end); 11-11 was a failed flip.
+
+**Caveats:** 8 months, one bull run and one drawdown, 16 flips (8 vs 8). Overlapping day-level windows. GEX is the 6 pm pull snapshot, outcomes use closes. No deep history exists for GEX, so no era check is possible and this stays a hypothesis. 4 K values × 2 measurement points were printed; K ≥ 3 was pre-registered, and the K ≥ 1 split points the same way.
+
+**Next:** re-run `research/p7_gex_flip_confirm.py` in ~3 months. Pass bar for wiring a 2-day GREEN into `compute_signal()`: ≥ 25 K ≥ 3 flips, failed-flip dip3/10d at least 2x held, in both a rising and a falling stretch.
+
+**Live check (signal_performance_log.csv through 12-04; event tracking_log / FINAL_REPORT through 12-04):**
+- STRONG_BUY: 5d n=23, 69.6% hit, +0.75%, worst −8.43; 10d n=23, 56.5%, +0.61, worst −6.12; 20d n=20, 65.0%, +0.79, worst −6.22. The 11-06 fire resolved 20d at −0.89% on 12-04. Every STRONG_BUY from 10-16 to 11-06 has resolved 20d negative (−0.89 to −6.22, n=7). BUY_WATCH 20d n=30, 70.0%, +0.39, worst −10.05; 10d n=33, 63.6%, +0.07.
+- **New STRONG_BUY on 12-04** (728.86, composite 2.5, GEX −11.5, RSI 40.38, VIX 21.67). Under PR #9 (RSI < 40) it would be BUY_WATCH (RSI 40.38 is 0.38 above the line). V_QC off (QQQ/SPY 10d −0.25, HYG/IEF 10d −0.30), V_RC off (SMH/SPY 10d −3.15). Logged for P8 / P8e follow-up.
+- Live GEX flip 11-30 (GEX +0.29, VIX 21.96, so not GREEN) held on 12-01 (+3.6) and 12-02 (+0.59), then turned negative 12-03 and −11.5 on 12-04. SPY 732.92 → 728.08 (−0.66%) since the flip. Consistent with §2 (86.7% revert within 5 sessions).
+- Event 2026-11-05 window closed 12-04 **UNRESOLVED**: SPY 728.08, −0.9% vs the trigger. Ledger ranking H = I (+5.57%, 0 DD) > A = G (−0.75%) > B/C/F (−3.21%) > D/E (first GEX > 0 / above zero gamma, −4.05%, worst −9.11%). The fast "all clear" rules were the worst add rules: consistent with P5, P8(c) and this entry. Nothing in the live data contradicts a current rule.
+
 ## 2026-12-02 — P6: QQQ lagging SPY (10d) as an early heads-up
 
 **VERDICT: REJECTED as a heads-up, a wait rule, or a STRONG_BUY veto. No PR.** The live "≈2.5x base rate" reproduces (2.4x in 2026), but in 27 years of history the flag is mostly coincident with an SPY selloff (QQQ has beta > 1, so it lags whenever SPY falls), is *below* base in 2010–17, and in the case it was meant for (QQQ lagging while SPY is flat/up near its high) it does not raise first-episode dip odds and comes with *higher* forward returns. Waiting for QQQ to stop lagging costs return without cutting drawdown. As a veto on STRONG_BUY proxies the suppressed fires are bad on average only because of the 2008 and 2022 bear markets; at the cluster level most suppressed fires were winners. The one live split it makes (Jul-2026 winners vs Oct-2026 losers) comes from adding a credit leg, which is a P8e question, not a QQQ one.
