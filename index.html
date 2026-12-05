@@ -665,7 +665,7 @@ function computeSignal(g,v,prev,rsi,termSpread,yield10y,vix9dRatio){
   if(g<-2&&lowSpread&&rsiVal<60&&v>16)
     return{cls:'sig-a',bc:'ba',label:'🟡 Dip — low term spread signal',
       body:'VIX term spread '+termSpread.toFixed(2)+(backwardation?' (backwardation)':' (compressed)')+'. GEX '+g.toFixed(1)+'B. RSI '+rsiVal.toFixed(0)+'. Near-term risk being priced in.',
-      port:'Consider partial entry. Low spread precedes bounces. Watch for GEX flip positive as confirmation.'};
+      port:'Consider partial entry. Low spread precedes bounces. A one-day GEX flip positive is not confirmation; wait for 2+ positive days.'};
 
   // TRUE EXIT: backwardation OR extreme GEX+VIX, RSI not overbought (rare)
   if(g<-5&&v>21&&(backwardation||(g<-15&&v>20.5))&&rsiVal<65)
