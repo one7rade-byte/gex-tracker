@@ -1,9 +1,9 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-07",
  "action": "BUY ZONE: SINGLE BUY",
  "tone": "green",
- "headline": "SPY is 6.5% below its 2026-10-06 high. Normal-correction plan: one buy. The buy zone opened at -8% (716.76) on 2026-11-19. History: one buy at -8% returned a median +15.6% over 12 months (12/17 positive), usually after about -9% more first. Switch to the 3-buy deep-drop plan only if SPY closes below 655.32 (5% under the 2026-11-20 first-oversold close of 689.81): that second leg came in 5/5 drops of 20%+ since 1995 and 0/9 mild corrections.",
- "confirmations": 2,
+ "headline": "SPY is 7.4% below its 2026-10-06 high. Normal-correction plan: one buy. The buy zone opened at -8% (716.76) on 2026-11-19. History: one buy at -8% returned a median +15.6% over 12 months (12/17 positive), usually after about -9% more first. Switch to the 3-buy deep-drop plan only if SPY closes below 655.32 (5% under the 2026-11-20 first-oversold close of 689.81): that second leg came in 5/5 drops of 20%+ since 1995 and 0/9 mild corrections.",
+ "confirmations": 1,
  "confirmations_total": 5,
  "checks": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "label": "VIX below 22",
-   "ok": true
+   "ok": false
   },
   {
    "label": "Dealers supportive: GEX positive 2 days",
@@ -35,7 +35,7 @@
   },
   {
    "label": "From high",
-   "text": "SPY -6.5% vs 779.09 (2026-10-06)",
+   "text": "SPY -7.4% vs 779.09 (2026-10-06)",
    "tone": "green"
   },
   {
@@ -45,27 +45,27 @@
   },
   {
    "label": "Credit",
-   "text": "calm (HYG -0.3% in 5 days)",
+   "text": "calm (HYG -0.6% in 5 days)",
    "tone": "green"
   },
   {
    "label": "Fear",
-   "text": "VIX 21.7, contango",
-   "tone": "green"
+   "text": "VIX 23.3, contango",
+   "tone": "amber"
   },
   {
    "label": "RSI",
-   "text": "RSI(14) 44.7; first oversold 2026-11-20 at 689.81 (low since 689.81; typical retest zone ~659)",
+   "text": "RSI(14) 42.0; first oversold 2026-11-20 at 689.81 (low since 689.81; typical retest zone ~659)",
    "tone": "gray"
   },
   {
    "label": "Money flow",
-   "text": "Risk-Off Flows: risk appetite at the 11th percentile (rising over 20 days). Biggest moves: into the dollar; defensives over cyclicals; US over EM; Treasuries over junk; bonds over stocks. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
+   "text": "Risk-Off Flows: risk appetite at the 9th percentile (falling over 20 days). Biggest moves: into the dollar; defensives over cyclicals; US over EM; Treasuries over junk; bonds over stocks. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
    "tone": "amber"
   },
   {
    "label": "Yield curve",
-   "text": "Bear Flattener (yields rising, 2y faster: the Fed is tightening). 2y 4.86%, 10y 5.08%, spread +0.22; 20d change 2y +0.25, 10y +0.13. Since 2010, SPY in this regime: median +3.3% over 120d with a 10%+ drop 32% of the time (all days: +6.7%, 21%). CURVE CAUTION ON (bear flattener (Fed tightening)): use half size for new adds, especially TQQQ. Not a sell signal",
+   "text": "Bear Flattener (yields rising, 2y faster: the Fed is tightening). 2y 4.79%, 10y 5.01%, spread +0.22; 20d change 2y +0.33, 10y +0.17. Since 2010, SPY in this regime: median +3.3% over 120d with a 10%+ drop 32% of the time (all days: +6.7%, 21%). CURVE CAUTION ON (bear flattener (Fed tightening)): use half size for new adds, especially TQQQ. Not a sell signal",
    "tone": "amber"
   },
   {
@@ -74,12 +74,12 @@
    "tone": "green"
   }
  ],
- "flow_date": "2026-12-04",
+ "flow_date": "2026-12-07",
  "ladder": {
   "ath": 779.09,
   "ath_date": "2026-10-06",
-  "last": 728.08,
-  "drawdown_pct": -6.5,
+  "last": 721.14,
+  "drawdown_pct": -7.4,
   "tiers": [
    {
     "tier": -8,
@@ -106,7 +106,7 @@
    "date": "2026-11-20",
    "close": 689.81
   },
-  "ma50": 753.89,
+  "ma50": 752.89,
   "study": {
    "n_completed": 17,
    "single_buy": {
@@ -304,7 +304,7 @@
   }
  },
  "rsi_oversold": {
-  "rsi": 44.7,
+  "rsi": 42.0,
   "first_oversold_date": "2026-11-20",
   "first_oversold_close": 689.81,
   "vix_over_30": true,
@@ -319,8 +319,8 @@
  "tqqq": {
   "qqq_ath": 759.66,
   "qqq_ath_date": "2026-10-06",
-  "qqq_last": 654.41,
-  "qqq_dd_pct": -13.9,
+  "qqq_last": 644.16,
+  "qqq_dd_pct": -15.2,
   "trigger_level": 607.73,
   "entry_date": "2026-11-20",
   "status": "ZONE OPEN",
@@ -337,12 +337,12 @@
   "guard_hit": null
  },
  "yield_curve": {
-  "date": "2026-12-03",
-  "y2": 4.86,
-  "y10": 5.08,
+  "date": "2026-12-07",
+  "y2": 4.79,
+  "y10": 5.01,
   "spread": 0.22,
-  "chg2": 0.25,
-  "chg10": 0.13,
+  "chg2": 0.33,
+  "chg10": 0.17,
   "regime": "BEAR FLATTENER",
   "meaning": "yields rising, 2y faster: the Fed is tightening",
   "inverted": false,
@@ -372,15 +372,15 @@
   "caution_why": [
    "bear flattener (Fed tightening)"
   ],
-  "hyg_ief_20d_pct": -0.02
+  "hyg_ief_20d_pct": -0.42
  },
  "money_flow": {
-  "date": "2026-12-04",
-  "score": -0.84,
-  "percentile": 11.4,
-  "score_20d_change": 0.06,
+  "date": "2026-12-07",
+  "score": -0.97,
+  "percentile": 8.6,
+  "score_20d_change": -0.15,
   "state": "RISK-OFF FLOWS",
-  "spy_vs_high_pct": -6.5,
+  "spy_vs_high_pct": -7.4,
   "risk_on_trigger_today": false,
   "last_risk_on_trigger": null,
   "pairs": [
@@ -389,72 +389,72 @@
     "name": "Dollar",
     "toward": "the dollar",
     "risk_on": false,
-    "rel_60d_pct": -6.6,
-    "detail": "dollar +7.1% over 60 days",
-    "z": -1.96
+    "rel_60d_pct": -6.21,
+    "detail": "dollar +6.6% over 60 days",
+    "z": -1.84
    },
    {
     "key": "cyclical_vs_defens",
     "name": "Cyclicals vs defensives",
     "toward": "defensive sectors",
     "risk_on": false,
-    "rel_60d_pct": -13.4,
-    "detail": "cyclicals/tech lagged defensive sectors by 13.4% over 60 days",
-    "z": -1.57
+    "rel_60d_pct": -15.92,
+    "detail": "cyclicals/tech lagged defensive sectors by 15.9% over 60 days",
+    "z": -1.82
    },
    {
     "key": "em_vs_us",
     "name": "EM vs US",
     "toward": "US stocks",
     "risk_on": false,
-    "rel_60d_pct": -8.14,
-    "detail": "emerging markets lagged US stocks by 8.1% over 60 days",
-    "z": -1.54
+    "rel_60d_pct": -9.34,
+    "detail": "emerging markets lagged US stocks by 9.3% over 60 days",
+    "z": -1.75
    },
    {
     "key": "credit_vs_treasury",
     "name": "Junk vs Treasuries",
     "toward": "Treasuries",
     "risk_on": false,
-    "rel_60d_pct": -2.57,
-    "detail": "junk bonds lagged Treasuries by 2.6% over 60 days",
-    "z": -1.42
+    "rel_60d_pct": -3.06,
+    "detail": "junk bonds lagged Treasuries by 3.1% over 60 days",
+    "z": -1.67
    },
    {
     "key": "stocks_vs_bonds",
     "name": "Stocks vs bonds",
     "toward": "bonds",
     "risk_on": false,
-    "rel_60d_pct": -3.6,
-    "detail": "stocks lagged bonds by 3.6% over 60 days",
-    "z": -1.21
+    "rel_60d_pct": -5.36,
+    "detail": "stocks lagged bonds by 5.4% over 60 days",
+    "z": -1.46
+   },
+   {
+    "key": "copper_vs_gold",
+    "name": "Copper vs gold",
+    "toward": "gold",
+    "risk_on": false,
+    "rel_60d_pct": -0.14,
+    "detail": "copper lagged gold by 0.1% over 60 days",
+    "z": 0.02
    },
    {
     "key": "small_vs_large",
     "name": "Small vs large caps",
     "toward": "large caps",
     "risk_on": false,
-    "rel_60d_pct": -0.22,
-    "detail": "small caps lagged large caps by 0.2% over 60 days",
-    "z": 0.09
-   },
-   {
-    "key": "copper_vs_gold",
-    "name": "Copper vs gold",
-    "toward": "copper",
-    "risk_on": true,
-    "rel_60d_pct": 1.27,
-    "detail": "copper beat gold by 1.3% over 60 days",
-    "z": 0.14
+    "rel_60d_pct": -0.42,
+    "detail": "small caps lagged large caps by 0.4% over 60 days",
+    "z": 0.05
    },
    {
     "key": "stocks_vs_gold",
     "name": "Stocks vs gold",
     "toward": "stocks",
     "risk_on": true,
-    "rel_60d_pct": 9.77,
-    "detail": "stocks beat gold by 9.8% over 60 days",
-    "z": 0.79
+    "rel_60d_pct": 8.63,
+    "detail": "stocks beat gold by 8.6% over 60 days",
+    "z": 0.71
    }
   ],
   "history_for_this_quintile": {
@@ -489,9 +489,9 @@
   ]
  },
  "flow_10d_pct": {
-  "smh_spy": -3.15,
-  "rsp_spy": 2.11,
-  "defensive_cyclical": 1.59,
-  "hyg_ief": -0.3
+  "smh_spy": 1.22,
+  "rsp_spy": 0.42,
+  "defensive_cyclical": -2.29,
+  "hyg_ief": 0.52
  }
 }
