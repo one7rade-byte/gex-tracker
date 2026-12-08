@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T19:03:18+00:00",
+ "generated_at": "2026-12-08T23:03:46+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -9,15 +9,15 @@
    "ticker": "AAPL",
    "status": "no_shock",
    "date": "2026-12-08",
-   "day_pct": 0.9,
-   "five_day_pct": 0.4
+   "day_pct": 1.3,
+   "five_day_pct": 0.8
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
    "date": "2026-12-08",
-   "day_pct": 3.2,
-   "five_day_pct": -0.5
+   "day_pct": 4.0,
+   "five_day_pct": 0.3
   },
   "NVDA": {
    "ticker": "NVDA",
@@ -26,7 +26,7 @@
    "date": "2026-12-08",
    "drop_pct": -7.8,
    "excess_pct": -6.3,
-   "since_shock_pct": -5.7,
+   "since_shock_pct": -6.4,
    "score": 58,
    "band": 4,
    "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
@@ -62,22 +62,22 @@
    "ticker": "AMZN",
    "status": "no_shock",
    "date": "2026-12-08",
-   "day_pct": 1.8,
-   "five_day_pct": -1.0
+   "day_pct": 1.6,
+   "five_day_pct": -1.2
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
    "date": "2026-12-08",
-   "day_pct": -0.4,
-   "five_day_pct": -4.4
+   "day_pct": -1.1,
+   "five_day_pct": -5.1
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
    "date": "2026-12-08",
-   "day_pct": 2.2,
-   "five_day_pct": 2.7
+   "day_pct": 1.5,
+   "five_day_pct": 2.0
   },
   "TSLA": {
    "ticker": "TSLA",
@@ -86,7 +86,7 @@
    "date": "2026-12-08",
    "drop_pct": -10.4,
    "excess_pct": -9.4,
-   "since_shock_pct": -2.3,
+   "since_shock_pct": -0.9,
    "score": 59,
    "band": 4,
    "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
@@ -103,7 +103,7 @@
     "drop_pct": -10.357,
     "excess_pct": -9.404,
     "spy_day_pct": -0.953,
-    "vol_ratio": 2.031,
+    "vol_ratio": 2.036,
     "gap_pct": -9.702,
     "close_loc": 0.75,
     "pre60_pct": 12.952,
@@ -117,11 +117,50 @@
  },
  "sp500_shocks": [
   {
+   "ticker": "AZO",
+   "status": "shock",
+   "shock_date": "2026-12-08",
+   "date": "2026-12-08",
+   "drop_pct": -6.7,
+   "excess_pct": -7.2,
+   "since_shock_pct": 0.0,
+   "score": 66,
+   "band": 5,
+   "verdict": "BUYABLE NEWS DIP",
+   "tone": "green",
+   "hist_beat_spy_pct": 54.8,
+   "hist_median_excess_pct": 2.07,
+   "reasons": [
+    {
+     "sign": "+",
+     "text": "Market was also weak, so part of the drop isn't about the company"
+    },
+    {
+     "sign": "+",
+     "text": "Most of the drop happened during the day, not as an overnight gap"
+    }
+   ],
+   "features": {
+    "drop_pct": -6.738,
+    "excess_pct": -7.184,
+    "spy_day_pct": 0.447,
+    "vol_ratio": 2.16,
+    "gap_pct": 3.111,
+    "close_loc": 0.003,
+    "pre60_pct": 12.525,
+    "above_200ma": 1,
+    "off_52w_high_pct": -16.624,
+    "spy_20d_pct": -3.764,
+    "spy_above_200ma": 0,
+    "vix": 21.83
+   }
+  },
+  {
    "ticker": "JKHY",
    "status": "shock",
    "shock_date": "2026-12-08",
    "date": "2026-12-08",
-   "drop_pct": -6.6,
+   "drop_pct": -6.5,
    "excess_pct": -6.9,
    "since_shock_pct": 0.0,
    "score": 63,
@@ -141,18 +180,18 @@
     }
    ],
    "features": {
-    "drop_pct": -6.566,
-    "excess_pct": -6.932,
-    "spy_day_pct": 0.366,
-    "vol_ratio": 1.866,
+    "drop_pct": -6.474,
+    "excess_pct": -6.92,
+    "spy_day_pct": 0.447,
+    "vol_ratio": 3.078,
     "gap_pct": -0.651,
-    "close_loc": 0.42,
+    "close_loc": 0.429,
     "pre60_pct": 7.764,
     "above_200ma": 1,
     "off_52w_high_pct": -9.849,
-    "spy_20d_pct": -3.841,
+    "spy_20d_pct": -3.764,
     "spy_above_200ma": 0,
-    "vix": 21.81
+    "vix": 21.83
    }
   },
   {
@@ -162,7 +201,7 @@
    "date": "2026-12-08",
    "drop_pct": -9.4,
    "excess_pct": -7.9,
-   "since_shock_pct": -1.1,
+   "since_shock_pct": -0.3,
    "score": 61,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -201,7 +240,7 @@
    "date": "2026-12-08",
    "drop_pct": -8.6,
    "excess_pct": -8.6,
-   "since_shock_pct": -1.7,
+   "since_shock_pct": -2.4,
    "score": 58,
    "band": 4,
    "verdict": "LEANS BUYABLE",
@@ -279,7 +318,7 @@
    "date": "2026-12-08",
    "drop_pct": -11.6,
    "excess_pct": -11.6,
-   "since_shock_pct": 0.5,
+   "since_shock_pct": -0.6,
    "score": 55,
    "band": 4,
    "verdict": "LEANS BUYABLE",
@@ -349,7 +388,7 @@
    "date": "2026-12-08",
    "drop_pct": -6.8,
    "excess_pct": -6.8,
-   "since_shock_pct": 5.0,
+   "since_shock_pct": 5.2,
    "score": 49,
    "band": 2,
    "verdict": "LEANS WEAK",
@@ -384,7 +423,7 @@
    "date": "2026-12-08",
    "drop_pct": -15.9,
    "excess_pct": -16.0,
-   "since_shock_pct": 8.7,
+   "since_shock_pct": 9.1,
    "score": 48,
    "band": 1,
    "verdict": "WEAK SETUP: WAIT",
