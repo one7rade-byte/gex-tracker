@@ -91,11 +91,10 @@ P8e. (new 2026-11-28, from P8) Whale-flow veto, live-only hypothesis. V_RC (SMH/
     STRONG_BUY winners (5/5) from Oct/Nov losers (caught 4 of 5). Deep: SBX40 2018+ supp -1.03 vs kept +2.04 (n=12), 2007-09
     -1.76 vs -0.58, but 2010-17 reverses (+3.29 vs +2.36, n=5); clusters 8 win / 7 lose; SB40 (SKEW-gated) 2 days ever.
     Log V_QC on every live STRONG_BUY; re-test with the deep log re-run through Nov 2026.
-P10. (new 2026-11-25, from P5) DEFENSIVE vs "first RSI<30 after a shock". Live 11-20: regime_signal DEFENSIVE on the same
-    close (690.43) where the RSI<30 ledger entry fired (+3.8% by 11-25). P5: first RSI14<30 close at/after a <= -3.5% shock
-    had less drawdown than the trigger close in every era/definition (+0.9 to +2.6pp MAE). Test on the deep log: shock-window
-    days (<= 20d after a <= -3.5% drop) with RSI<30, split by regime_signal DEFENSIVE/CRISIS vs not; fwd20/60 + MAE, by era.
-    Question: should DEFENSIVE suppress "add" language when it lands on a post-shock RSI<30 day?
+P10. [TESTED 2026-12-09 — inconclusive, no code change; see WEEKLY_RESEARCH_LOG.md] DEFENSIVE on the first post-shock
+    RSI<30 close: MAE20 -8.36 vs -3.55, P(MAE20<=-5) 75% vs 31% (n=8 vs 13; DEF worse MAE in 4/4 definitions) but fwd60 still
+    +4.56 (75% hit); all the extra risk is pre-2010 (2018+ DEF 2/2 winners, live 11-20 +5.57% 10d). Waiting for DEF to clear
+    costs ~3% with no median MAE help. Current "don't add in size / retest likely" wording is supported; keep it.
 P9. (new 2026-11-14) Backwardation >=3d (T2) was the most cost-efficient DEFEND trigger 2007+ (CAGR 8.83->8.66,
     max DD -56.5->-47.3, 4 switches/yr) while credit5d (T1) cost 2.6pp CAGR for ~no DD help. Test tiering DEFEND by
     trigger (T2/T4 = de-risk; T1/T3 alone = no-adds only) and whether T1 needs a level filter (HYG below 50d MA).

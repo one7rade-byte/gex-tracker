@@ -1,5 +1,62 @@
 # Weekly Research Log
 
+## 2026-12-09 — P10: DEFENSIVE on the first post-shock RSI<30 day
+
+**VERDICT: inconclusive → no code change. Don't make DEFENSIVE block the buy, and don't override it either.** DEFENSIVE/CRISIS on the first post-shock RSI<30 close does mark a much rougher next month: MAE20 −8.36% vs −3.55%, P(MAE20 ≤ −5) 75% vs 31%, fwd20 −0.81% vs +2.43% (n=8 vs 13). The drawdown gap holds in all 4 definitions I tried. But the 60-day result is still positive (+4.56%, 75% hit), all of the extra risk comes from the 2001-02 and 2008-09 bear markets, and no waiting rule improves both return and drawdown. The 2018+ DEFENSIVE cases (2022-09-27, 2025-04-04, n=2) were both clean winners, and so was the live 11-20 case (+5.57% at 10d). Today's quick_action text for DEFENSIVE is "hold, but don't add in size yet", plus "a retest is likely" when the drawdown ladder is active. That fits the data, so it stays as it is. No PR.
+
+**Data and method** (`research/p10_defensive_rsi30.py`; output `research/p10_defensive_rsi30_output*.txt`, `p10_defensive_rsi30_results*.json`):
+- regime_signal comes from deep_history_backtest_log.csv (1995-10-17..2026-08-21). It is computed with gex=None, but DEFENSIVE/CRISIS doesn't use GEX: DEFENSIVE = composite ≤ −3 or HYG < 74, CRISIS = HYG < 68. SPY closes come from the deep log before 1999 and flow_history.csv from 1999 through 2026-12-09, so outcomes resolve. RSI14 is the simple-average version from deep_history_backtest.py.
+- **Shock** = SPY close-to-close ≤ −3.5%. **Window** = 0–20 trading days after a shock. **S** = window days with RSI14 < 30. **DEF** = DEFENSIVE or CRISIS. **FIRST** = the first S day in each shock cluster (shocks ≤ 20d apart are chained), which gives event-level results without overlap. These were fixed before running. Robustness: shock ≤ −3.0% and ≤ −4.0%, and window 10 and 30 days.
+- Outcomes: fwd5/20/60, hit, MAE20/MAE60 (worst close t+1..t+h vs the entry close). Wait rules from the FIRST day are measured to a common endpoint T+60, with cash if the rule never fires: **W1** first later non-DEF close, **W2** first close with RSI ≥ 40, **W3** first RSI < 30 close after RSI went back above 30 (the retest).
+
+**1. Day level (main definition; overlapping windows):**
+
+| Set | n | fwd20 (hit) | fwd60 (hit) | MAE20 | P(MAE20 ≤ −5) | MAE60 |
+|---|---|---|---|---|---|---|
+| all days | 7762 | +0.77 (63.7%) | +2.27 (69.3%) | −2.74 | 18.1% | −5.00 |
+| all DEF days | 430 | +2.93 (70.7%) | +5.53 (74.9%) | −4.34 | 33.7% | −6.68 |
+| RSI<30 outside shock window | 314 | +0.71 (57.6%) | +3.60 (71.0%) | −3.34 | 22.0% | −5.90 |
+| S (window & RSI<30) | 104 | +3.97 (75.0%) | +9.34 (91.3%) | −4.93 | 41.3% | −6.31 |
+| S & DEF | 54 | +7.08 (85.2%) | +12.00 (94.4%) | −3.91 | 42.6% | −5.39 |
+| S & not DEF | 50 | +0.61 (64.0%) | +6.47 (88.0%) | −6.02 | 40.0% | −7.31 |
+
+At the day level, DEFENSIVE post-shock RSI<30 days look like the best days to buy. That's misleading. The DEF days pile up deep inside bear-market clusters (2001-09 9/9 DEF, 2009-01 13/13, 2002-09 7/7), where the later, lower RSI<30 days did well. The non-DEF side is dragged down by 2020-02 (8 S days, composite +0.9, not flagged; MAE20 −22% avg).
+
+**2. Event level, FIRST S day per cluster (the live 11-20 situation):**
+
+| Definition | FIRST & DEF: n / fwd20 (hit) / fwd60 (hit) / MAE20 / P(MAE20 ≤ −5) | FIRST & not DEF: same |
+|---|---|---|
+| main (≤ −3.5%, 20d) | 8 / −0.81 (37.5%) / +4.56 (75.0%) / −8.36 / 75.0% | 13 / +2.43 (84.6%) / +6.07 (76.9%) / −3.55 / 30.8% |
+| ≤ −3.0%, 20d | 7 / −1.54 (28.6%) / +4.16 (71.4%) / −8.64 / 85.7% | 21 / +1.90 (76.2%) / +5.68 (71.4%) / −3.74 / 42.9% |
+| ≤ −3.5%, 10d | 11 / +0.74 (54.5%) / +7.31 (81.8%) / −7.19 / 63.6% | 12 / +2.62 (83.3%) / +5.82 (75.0%) / −3.69 / 33.3% |
+| ≤ −4.0%, 20d | 7 / +2.43 (57.1%) / +9.69 (85.7%) / −5.59 / 57.1% | 7 / +1.53 (71.4%) / +6.45 (85.7%) / −4.83 / 42.9% |
+
+DEF has the worse MAE20 in 4/4 definitions. On return it's mixed: DEF is worse at 20d in 3/4, and at 60d it is worse in 2/4 and better in 2/4.
+
+**3. By era (main definition, FIRST):** pre-2010 DEF n=6: fwd20 −3.99 (16.7% hit), MAE20 −10.54, P(MAE20 ≤ −5) 100%, fwd60 +1.24; not DEF n=5: +2.38 / −1.80. 2010-17: no DEF first days (5 not DEF: +4.57, 100% hit, MAE20 −1.62). 2018+ DEF n=2 (2022-09-27 +5.93, 2025-04-04 +11.52; MAE20 −1.81) vs not DEF n=3 (−1.06, MAE20 −9.68, including 2020-02-27). After 2010 the sign reverses, but on 2–3 cases.
+
+**4. Wait rules from the FIRST day (main definition, to T+60, policy vs entering at A):**
+
+| | FIRST & DEF (n=8): Δret mean (med) / ΔMAE mean (med) | FIRST & not DEF (n=13) |
+|---|---|---|
+| W1 wait for DEF to clear | −3.07 (−3.38) / +2.92 (−1.10) | −1.42 (−1.35) / −0.84 (−1.00) |
+| W2 wait for RSI ≥ 40 | −0.37 (−0.91) / +1.79 (+2.10) | −2.32 (−3.70) / −0.53 (−2.76) |
+| W3 wait for the RSI<30 retest | −1.83 (+2.40) / +3.67 (+3.36) | −3.44 (−0.17) / +1.46 (+0.74) |
+
+(ΔMAE > 0 = less drawdown.) Waiting for DEFENSIVE to clear is the worst choice: it costs 3% and the median case gets no drawdown help. Under DEF, the retest (W3) is the best drawdown buy: +2.4 return / +3.4 MAE in the median case. But its mean is negative because 2 of 8 never retested (2001-09 and 2025-04, the latter +22.8% missed). That's the "one buy now, second only on a real second leg" logic quick_action's ladder already uses, so nothing new to wire in. In the other definitions W3 under DEF also helps MAE (+3.0 to +4.8) with a mean return change of −0.4 to −3.3.
+
+**Through Simon's rule.** A post-shock RSI<30 close is already "not first": the shock day has passed. Under DEFENSIVE, history says expect a retest more often than not (75% saw another −5%), but the 60d payoff was still positive in 6 of 8. So a measured first buy plus "no adds in size until the retest or the second leg" is what the data supports. Suppressing the buy entirely (W1) costs about 3% and doesn't protect the median case. Upgrading DEF days to "add" isn't supported either, since the day-level edge is a cluster artifact.
+
+**Failure cases.** FIRST & DEF that lost: 2002-07-10 (fwd60 −10.65, MAE60 −13.2), 2008-10-08 (−4.78 / −22.6), 2009-01-23 (+2.35 but MAE60 −18.1), 2002-09-12 (MAE20 −12.7). FIRST & not DEF that lost (the regime missed): 2020-02-27 (composite +0.9, HOLD; MAE20 −25.1), 2022-04-29 (CAUTION; −2.66 / MAE60 −11.2), 1998-08-04 (CAUTION; MAE −10.3).
+
+**Caveats:** 21 first-day events (8 DEF), 13 of them pre-2010, and only 2 DEF cases after 2010. The pre-2007 DEF label is composite-only (no HYG). HYG < 74 is a raw price level, so it isn't comparable across eras (it drove 21 of 54 S&DEF days, mostly 2009/2022). The deep-log composite isn't identical to the live one (no live flow legs). Closes only. 4 definitions × 3 wait rules were printed; only the result that held in every definition (DEF = more 20d drawdown) is treated as a finding.
+
+**Live check (signal_performance_log.csv / summary through 12-09; gex_log 12-09; event tracking_log / DAILY_NOTES through 12-08):**
+- **11-20 itself:** first S day (d+0, −3.62% shock, RSI 29.36, composite −3.1 DEFENSIVE). DEFENSIVE 5d +5.34%, 10d +5.57% (n=1). It resolved like the 2018+ DEF analogs, not the pre-2010 ones. The H/I ledger entries (690.43) are +4.99% at 12-08 with zero drawdown, still the best rules in the event.
+- STRONG_BUY: 5d n=23, 69.6% hit, +0.75, worst −8.43; 10d n=23, 56.5%, +0.61, worst −6.12; **20d n=21, 61.9%, +0.60, worst −6.22**. The 11-10 fire resolved 20d at −3.34% on 12-08, so 8/8 STRONG_BUYs from 10-16 to 11-10 resolved 20d negative. BUY_WATCH 20d n=30, 70.0%, +0.39, worst −10.05.
+- New STRONG_BUYs on 12-04 (728.86, RSI 40.38) and 12-07 (720.28, RSI 42.72, composite 1.5). Under PR #9 (RSI < 40) both would have been BUY_WATCH. At the 12-09 pull (723.47) they're −0.74% and +0.44%. regime_signal has been BUY_WATCH since 12-08 (GEX −9.7, composite 1.5).
+- Event (past its window): UNRESOLVED on 12-08, SPY −1.30% vs trigger, no new low since 11-20. Nothing in the live data contradicts a current rule. The 11-20 DEFENSIVE day was a winner, but it was a single case and matches the 2018+ history.
+
 ## 2026-12-05 — P7: 2-day GEX confirmation before GREEN
 
 **VERDICT: INCONCLUSIVE as a signal rule (live-only, n=16 flips); wording fix opened as PR #10 (`claude/pr-gex-flip-wording`, text only).** Requiring a second positive-GEX day does separate the flips that turn into a dip from the ones that don't, at the 10-day horizon, in both halves of the live sample. But even the confirmed flips are below base at 20 days, and GEX history starts 2026-03-30, so there is no era check. The firmer finding is the other half of the question: **a first GEX flip positive is not an all-clear for loading.** In the live data it is a below-base moment on every measure, and the Nov-5 event's "first GEX > 0" entry was the worst rule in the ledger. The dashboard and the intelligence brief said the opposite ("that's the technical all-clear for loading"), so PR #10 rewords those two strings. No change to `compute_signal()`.
