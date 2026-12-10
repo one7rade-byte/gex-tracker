@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T23:02:58+00:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T19:02:26+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -8,25 +8,25 @@
   "AAPL": {
    "ticker": "AAPL",
    "status": "no_shock",
-   "date": "2026-12-09",
-   "day_pct": -0.5,
-   "five_day_pct": 0.4
+   "date": "2026-12-10",
+   "day_pct": -2.6,
+   "five_day_pct": -1.0
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
-   "date": "2026-12-09",
-   "day_pct": -4.0,
-   "five_day_pct": -3.9
+   "date": "2026-12-10",
+   "day_pct": -3.1,
+   "five_day_pct": -5.0
   },
   "NVDA": {
    "ticker": "NVDA",
    "status": "shock",
    "shock_date": "2026-12-04",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "drop_pct": -7.8,
    "excess_pct": -6.3,
-   "since_shock_pct": -4.3,
+   "since_shock_pct": -8.9,
    "score": 58,
    "band": 4,
    "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
@@ -61,32 +61,32 @@
   "AMZN": {
    "ticker": "AMZN",
    "status": "no_shock",
-   "date": "2026-12-09",
-   "day_pct": -0.7,
-   "five_day_pct": -1.9
+   "date": "2026-12-10",
+   "day_pct": -2.8,
+   "five_day_pct": -3.3
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
-   "date": "2026-12-09",
-   "day_pct": -0.7,
-   "five_day_pct": -3.1
+   "date": "2026-12-10",
+   "day_pct": -3.6,
+   "five_day_pct": -6.6
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
-   "date": "2026-12-09",
-   "day_pct": -1.4,
-   "five_day_pct": 0.8
+   "date": "2026-12-10",
+   "day_pct": -0.9,
+   "five_day_pct": 2.9
   },
   "TSLA": {
    "ticker": "TSLA",
    "status": "shock",
    "shock_date": "2026-12-07",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "drop_pct": -10.4,
    "excess_pct": -9.4,
-   "since_shock_pct": -5.2,
+   "since_shock_pct": -5.8,
    "score": 59,
    "band": 4,
    "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
@@ -120,10 +120,10 @@
    "ticker": "AZO",
    "status": "shock",
    "shock_date": "2026-12-08",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "drop_pct": -6.7,
    "excess_pct": -7.2,
-   "since_shock_pct": 2.0,
+   "since_shock_pct": 3.9,
    "score": 67,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -159,10 +159,10 @@
    "ticker": "JKHY",
    "status": "shock",
    "shock_date": "2026-12-08",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "drop_pct": -6.5,
    "excess_pct": -6.9,
-   "since_shock_pct": -0.2,
+   "since_shock_pct": -0.8,
    "score": 63,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -198,10 +198,10 @@
    "ticker": "ORCL",
    "status": "shock",
    "shock_date": "2026-12-04",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "drop_pct": -9.4,
    "excess_pct": -7.9,
-   "since_shock_pct": 1.9,
+   "since_shock_pct": -0.8,
    "score": 61,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -237,10 +237,10 @@
    "ticker": "NTRS",
    "status": "shock",
    "shock_date": "2026-12-09",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "drop_pct": -6.5,
    "excess_pct": -6.5,
-   "since_shock_pct": 0.0,
+   "since_shock_pct": -1.4,
    "score": 59,
    "band": 4,
    "verdict": "LEANS BUYABLE",
@@ -262,7 +262,7 @@
     "excess_pct": -6.541,
     "spy_day_pct": 0.054,
     "vol_ratio": 1.511,
-    "gap_pct": -0.75,
+    "gap_pct": -0.756,
     "close_loc": 0.067,
     "pre60_pct": -6.846,
     "above_200ma": 1,
@@ -270,111 +270,6 @@
     "spy_20d_pct": -3.356,
     "spy_above_200ma": 0,
     "vix": 20.73
-   }
-  },
-  {
-   "ticker": "HRL",
-   "status": "shock",
-   "shock_date": "2026-12-03",
-   "date": "2026-12-09",
-   "drop_pct": -11.6,
-   "excess_pct": -11.6,
-   "since_shock_pct": -0.5,
-   "score": 55,
-   "band": 4,
-   "verdict": "LEANS BUYABLE",
-   "tone": "green",
-   "hist_beat_spy_pct": 48.3,
-   "hist_median_excess_pct": -0.64,
-   "reasons": [
-    {
-     "sign": "\u2212",
-     "text": "Overnight gap of -10% on company news in a calm market near highs: the pattern where bad news kept drifting lower"
-    }
-   ],
-   "features": {
-    "drop_pct": -11.599,
-    "excess_pct": -11.643,
-    "spy_day_pct": 0.043,
-    "vol_ratio": 4.159,
-    "gap_pct": -9.515,
-    "close_loc": 0.623,
-    "pre60_pct": 4.055,
-    "above_200ma": 0,
-    "off_52w_high_pct": -16.748,
-    "spy_20d_pct": -3.603,
-    "spy_above_200ma": 1,
-    "vix": 18.46
-   }
-  },
-  {
-   "ticker": "COIN",
-   "status": "shock",
-   "shock_date": "2026-12-03",
-   "date": "2026-12-09",
-   "drop_pct": -9.9,
-   "excess_pct": -10.0,
-   "since_shock_pct": 10.3,
-   "score": 53,
-   "band": 3,
-   "verdict": "NEUTRAL",
-   "tone": "gray",
-   "hist_beat_spy_pct": 46.1,
-   "hist_median_excess_pct": -1.81,
-   "reasons": [
-    {
-     "sign": "+",
-     "text": "Stock was already beaten down before the news (-40% over 60 days, -61% off its high)"
-    }
-   ],
-   "features": {
-    "drop_pct": -9.917,
-    "excess_pct": -9.96,
-    "spy_day_pct": 0.043,
-    "vol_ratio": 2.988,
-    "gap_pct": -9.389,
-    "close_loc": 0.312,
-    "pre60_pct": -39.589,
-    "above_200ma": 0,
-    "off_52w_high_pct": -61.025,
-    "spy_20d_pct": -3.603,
-    "spy_above_200ma": 1,
-    "vix": 18.46
-   }
-  },
-  {
-   "ticker": "DXCM",
-   "status": "shock",
-   "shock_date": "2026-12-03",
-   "date": "2026-12-09",
-   "drop_pct": -15.9,
-   "excess_pct": -16.0,
-   "since_shock_pct": 8.8,
-   "score": 48,
-   "band": 1,
-   "verdict": "WEAK SETUP: WAIT",
-   "tone": "red",
-   "hist_beat_spy_pct": 39.4,
-   "hist_median_excess_pct": -2.74,
-   "reasons": [
-    {
-     "sign": "\u2212",
-     "text": "Overnight gap of -14% on company news in a calm market near highs: the pattern where bad news kept drifting lower"
-    }
-   ],
-   "features": {
-    "drop_pct": -15.924,
-    "excess_pct": -15.968,
-    "spy_day_pct": 0.043,
-    "vol_ratio": 4.34,
-    "gap_pct": -13.832,
-    "close_loc": 0.248,
-    "pre60_pct": 0.662,
-    "above_200ma": 1,
-    "off_52w_high_pct": -7.851,
-    "spy_20d_pct": -3.603,
-    "spy_above_200ma": 1,
-    "vix": 18.46
    }
   }
  ],
