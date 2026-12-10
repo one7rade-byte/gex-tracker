@@ -38227,3 +38227,506 @@ date,ticker,spot_price,rsi_14,ma_200,above_200ma,rsi_pct,iv_pct,pc_pct,iv_curren
 2026-12-08,ZBRA,325.8399963378906,58.44,290.04,True,76.3,72,,48.03,,,not_scanned,,,,,,,-2.42,HOLD / NEUTRAL,0.0
 2026-12-08,ZBH,107.31999969482422,61.12,93.57,True,75.0,84,,35.32,,,not_scanned,,,,,,,-3.04,REDUCE / AVOID NEW,0.0
 2026-12-08,ZTS,83.9800033569336,51.11,87.88,False,43.4,61,,34.67,,,not_scanned,,,,,,,-1.13,HOLD / NEUTRAL,0.0
+2026-12-10,RKT,15.430000305175781,67.77,13.96,True,0.0,4,,50.81,0.23,0.017,positive,,16.0,12.0,7,"BUY — oversold, good loading zone",RSI extremely oversold (bottom 0% of own history) | Options cheap (IV bottom 4% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,9.75,STRONG BUY,1.5
+2026-12-10,WSM,189.39999389648438,7.82,216.86,False,0.0,28,,41.3,0.64,-0.001,negative,213.69,230.0,185.0,5,"WATCH — setup building, not quite ready","RSI extremely oversold (bottom 0% of own history) | Options moderately priced (IV 28th pct) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",2.32,HOLD / NEUTRAL,0.0
+2026-12-10,EBAY,106.58000183105469,22.32,107.68,False,0.0,70,,36.94,1.26,-0.007,negative,112.66,115.0,105.0,4,"WATCH — setup building, not quite ready","RSI extremely oversold (bottom 0% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",-0.2,HOLD / NEUTRAL,0.0
+2026-12-10,ROST,194.99000549316406,23.07,226.35,False,0.0,53,,29.66,2.04,-0.027,negative,,230.0,190.0,4,"WATCH — setup building, not quite ready","RSI extremely oversold (bottom 0% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",0.82,HOLD / NEUTRAL,0.0
+2026-12-10,SN,248.92999267578125,60.84,157.25,True,0.0,58,,50.47,1.54,,unknown,252.37,260.0,230.0,4,"WATCH — setup building, not quite ready",RSI extremely oversold (bottom 0% of own history) | Above 200MA — uptrend intact,4.52,BUY,1.0
+2026-12-10,UBER,61.56999969482422,24.49,71.96,False,6.6,23,,36.35,0.82,-0.026,negative,63.64,64.0,60.0,5,"WATCH — setup building, not quite ready","RSI extremely oversold (bottom 7% of own history) | Options moderately priced (IV 23th pct) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",2.09,HOLD / NEUTRAL,0.0
+2026-12-10,WST,360.3900146484375,25.88,333.22,True,6.6,24,,36.19,1.16,-0.002,negative,388.4,400.0,350.0,6,"BUY — oversold, good loading zone","RSI extremely oversold (bottom 7% of own history) | Options moderately priced (IV 24th pct) | GEX negative — unstable, watch for stabilization | Above 200MA — uptrend intact",4.03,BUY,1.0
+2026-12-10,VTRS,20.190000534057617,48.71,16.65,True,11.8,14,,30.32,0.6,0.001,positive,,21.0,10.0,6,"BUY — oversold, good loading zone",RSI very oversold (bottom 12% of own history) | Options cheap (IV bottom 14% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,8.21,STRONG BUY,1.5
+2026-12-10,ACGL,103.63999938964844,30.73,98.38,True,3.9,56,,28.13,0.83,,unknown,101.35,105.0,100.0,4,"WATCH — setup building, not quite ready",RSI extremely oversold (bottom 4% of own history) | Above 200MA — uptrend intact,4.33,BUY,1.0
+2026-12-10,TSLA,349.0199890136719,41.46,380.46,False,6.6,34,,47.92,0.78,-0.247,negative,356.27,400.0,340.0,5,"WATCH — setup building, not quite ready","RSI extremely oversold (bottom 7% of own history) | Options moderately priced (IV 34th pct) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",1.43,HOLD / NEUTRAL,0.0
+2026-12-10,UHS,175.6699981689453,41.29,173.12,True,13.2,20,,33.55,0.68,,unknown,157.08,180.0,170.0,5,"WATCH — setup building, not quite ready",RSI very oversold (bottom 13% of own history) | Options cheap (IV bottom 20% of own history) | Above 200MA — uptrend intact,5.74,BUY,1.0
+2026-12-10,TSCO,35.09000015258789,30.71,35.92,False,9.2,80,,39.28,0.39,0.003,positive,,40.0,32.0,4,"WATCH — setup building, not quite ready","RSI extremely oversold (bottom 9% of own history) | GEX positive — dealers providing support | Below 200MA — downtrend, scale in slowly",2.47,HOLD / NEUTRAL,0.0
+2026-12-10,AAPL,352.2699890136719,49.81,308.29,True,15.8,17,,22.96,0.92,1.2,positive,335.97,360.0,340.0,6,"BUY — oversold, good loading zone",RSI very oversold (bottom 16% of own history) | Options cheap (IV bottom 17% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,7.71,STRONG BUY,1.5
+2026-12-10,AZO,3080.5,36.28,3199.45,False,10.5,100,,32.88,1.01,-0.017,negative,3291.56,3450.0,3050.0,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 10% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",-2.83,HOLD / NEUTRAL,0.0
+2026-12-10,MSFT,457.8900146484375,31.39,448.23,True,10.5,88,,34.72,0.55,0.162,positive,447.73,495.0,450.0,4,"WATCH — setup building, not quite ready",RSI very oversold (bottom 10% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,3.88,BUY,0.5
+2026-12-10,EG,412.7900085449219,41.82,365.74,True,11.8,70,,29.14,0.72,,unknown,375.06,420.0,400.0,3,"NEUTRAL — no edge, wait",RSI very oversold (bottom 12% of own history) | Above 200MA — uptrend intact,2.86,HOLD / NEUTRAL,0.0
+2026-12-10,KDP,34.18000030517578,43.05,30.97,True,13.2,54,,25.46,0.34,0.004,positive,,37.0,31.0,4,"WATCH — setup building, not quite ready",RSI very oversold (bottom 13% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,5.7,BUY,1.0
+2026-12-10,KR,68.12000274658203,47.07,64.04,True,13.2,62,,29.08,0.89,0.011,positive,65.29,69.0,65.0,4,"WATCH — setup building, not quite ready",RSI very oversold (bottom 13% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,5.23,BUY,0.75
+2026-12-10,LYB,53.0,27.36,64.52,False,13.2,44,,36.98,1.62,-0.003,negative,,70.0,45.0,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 13% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",0.3,HOLD / NEUTRAL,0.0
+2026-12-10,MDT,93.0,23.34,87.96,True,13.2,87,,28.9,0.61,0.011,positive,91.07,99.0,88.0,4,"WATCH — setup building, not quite ready",RSI very oversold (bottom 13% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,3.73,BUY,0.5
+2026-12-10,AIZ,313.2200012207031,42.4,265.96,True,27.6,2,,21.6,0.47,,unknown,270.51,330.0,260.0,4,"WATCH — setup building, not quite ready",RSI oversold (bottom 28% of own history) | Options cheap (IV bottom 2% of own history) | Above 200MA — uptrend intact,5.67,BUY,1.0
+2026-12-10,BF-B,28.950000762939453,38.98,27.22,True,14.5,,,,,,unknown,,,,3,"NEUTRAL — no edge, wait",RSI very oversold (bottom 14% of own history) | Above 200MA — uptrend intact,3.84,BUY,1.0
+2026-12-10,CAH,267.4599914550781,38.53,229.58,True,14.5,30,,26.18,0.79,0.009,positive,246.21,270.0,250.0,5,"WATCH — setup building, not quite ready",RSI very oversold (bottom 14% of own history) | Options moderately priced (IV 30th pct) | GEX positive — dealers providing support | Above 200MA — uptrend intact,7.04,STRONG BUY,1.5
+2026-12-10,CI,268.19000244140625,29.67,281.99,False,14.5,43,,29.77,0.57,-0.007,negative,273.31,280.0,260.0,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 14% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",0.26,HOLD / NEUTRAL,0.0
+2026-12-10,FISV,51.58000183105469,29.32,54.2,False,14.5,70,,45.41,0.53,-0.003,negative,57.06,70.0,50.0,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 14% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",-1.36,HOLD / NEUTRAL,0.0
+2026-12-10,OTIS,73.76000213623047,36.14,74.65,False,14.5,51,,23.22,0.19,0.003,positive,,82.5,62.5,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 14% of own history) | GEX positive — dealers providing support | Below 200MA — downtrend, scale in slowly",3.78,BUY,1.0
+2026-12-10,TROW,101.43000030517578,31.28,104.55,False,14.5,35,,23.91,0.88,,unknown,100.8,115.0,90.0,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 14% of own history) | Options moderately priced (IV 35th pct) | Below 200MA — downtrend, scale in slowly",2.74,HOLD / NEUTRAL,0.0
+2026-12-10,EVRG,85.45999908447266,39.04,83.29,True,23.7,13,,16.65,0.96,,unknown,77.3,90.0,77.5,4,"WATCH — setup building, not quite ready",RSI oversold (bottom 24% of own history) | Options cheap (IV bottom 13% of own history) | Above 200MA — uptrend intact,5.32,BUY,1.0
+2026-12-10,FE,46.41999816894531,33.07,47.4,False,17.1,41,,18.53,0.57,0.003,positive,,47.0,45.0,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 17% of own history) | GEX positive — dealers providing support | Below 200MA — downtrend, scale in slowly",4.17,BUY,1.0
+2026-12-10,HRL,19.40999984741211,22.01,22.47,False,17.1,72,,29.61,0.34,,unknown,19.38,25.0,19.0,2,"NEUTRAL — no edge, wait","RSI very oversold (bottom 17% of own history) | Below 200MA — downtrend, scale in slowly",0.31,HOLD / NEUTRAL,0.0
+2026-12-10,MCK,1073.4100341796875,46.7,887.22,True,17.1,72,,29.73,0.7,0.02,positive,,1100.0,940.0,4,"WATCH — setup building, not quite ready",RSI very oversold (bottom 17% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,4.31,BUY,0.75
+2026-12-10,LUV,42.84000015258789,32.98,43.05,False,17.1,39,,38.61,0.85,,unknown,42.27,50.0,40.0,3,"NEUTRAL — no edge, wait","RSI very oversold (bottom 17% of own history) | Options moderately priced (IV 39th pct) | Below 200MA — downtrend, scale in slowly",2.29,HOLD / NEUTRAL,0.0
+2026-12-10,BDX,211.50999450683594,43.67,172.18,True,18.4,57,,28.47,0.46,0.004,positive,,220.0,210.0,4,"WATCH — setup building, not quite ready",RSI very oversold (bottom 18% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,5.11,BUY,1.0
+2026-12-10,DOW,28.209999084472656,31.63,32.71,False,18.4,38,,37.59,1.11,-0.003,negative,30.73,35.0,27.5,4,"WATCH — setup building, not quite ready","RSI very oversold (bottom 18% of own history) | Options moderately priced (IV 38th pct) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",0.25,HOLD / NEUTRAL,0.0
+2026-12-10,SYF,65.72000122070312,27.58,73.06,False,18.4,66,,35.96,0.9,,unknown,67.45,67.5,65.0,2,"NEUTRAL — no edge, wait","RSI very oversold (bottom 18% of own history) | Below 200MA — downtrend, scale in slowly",0.57,HOLD / NEUTRAL,0.0
+2026-12-10,PRU,117.6500015258789,35.9,110.58,True,19.7,85,,27.63,1.03,0.005,positive,110.22,125.0,100.0,4,"WATCH — setup building, not quite ready",RSI very oversold (bottom 20% of own history) | GEX positive — dealers providing support | Above 200MA — uptrend intact,3.33,BUY,0.5
+2026-12-10,AMD,437.8500061035156,37.49,443.74,False,21.1,90,,74.48,1.15,0.026,positive,441.16,600.0,400.0,2,"NEUTRAL — no edge, wait","RSI oversold (bottom 21% of own history) | GEX positive — dealers providing support | Below 200MA — downtrend, scale in slowly",0.92,HOLD / NEUTRAL,0.0
+2026-12-10,COF,173.66000366210938,28.86,197.29,False,21.1,52,,32.85,0.98,-0.019,negative,191.51,210.0,170.0,2,"NEUTRAL — no edge, wait","RSI oversold (bottom 21% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",-0.81,HOLD / NEUTRAL,0.0
+2026-12-10,HBAN,14.020000457763672,31.15,16.31,False,21.1,67,,28.42,0.65,,unknown,14.7,17.0,14.0,1,AVOID — not oversold or fear is company-specific,"RSI oversold (bottom 21% of own history) | Below 200MA — downtrend, scale in slowly",0.29,HOLD / NEUTRAL,0.0
+2026-12-10,RF,25.780000686645508,29.25,28.48,False,21.1,85,,32.2,1.26,-0.001,negative,27.4,30.0,25.0,2,"NEUTRAL — no edge, wait","RSI oversold (bottom 21% of own history) | GEX negative — unstable, watch for stabilization | Below 200MA — downtrend, scale in slowly",-2.78,HOLD / NEUTRAL,0.0
+2026-12-10,MMM,192.72999572753906,74.33,164.16,True,97.4,35,,26.19,,,not_scanned,,,,,,,-1.89,HOLD / NEUTRAL,0.0
+2026-12-10,AOS,65.47000122070312,53.89,62.01,True,60.5,77,,30.87,,,not_scanned,,,,,,,-1.46,HOLD / NEUTRAL,0.0
+2026-12-10,ABT,105.08000183105469,51.3,101.02,True,55.3,74,,27.73,,,not_scanned,,,,,,,-0.86,HOLD / NEUTRAL,0.0
+2026-12-10,ABBV,291.5400085449219,56.44,246.28,True,27.6,65,,27.46,,,not_scanned,,,,,,,1.89,HOLD / NEUTRAL,0.0
+2026-12-10,ACN,243.6999969482422,58.42,190.98,True,50.0,96,,56.15,,,not_scanned,,,,,,,-1.75,HOLD / NEUTRAL,0.0
+2026-12-10,ADBE,208.10000610351562,36.12,244.11,False,32.9,97,,64.86,,,not_scanned,,,,,,,-2.45,HOLD / NEUTRAL,0.0
+2026-12-10,AFL,124.52999877929688,46.57,117.68,True,42.1,43,,20.99,,,not_scanned,,,,,,,2.05,HOLD / NEUTRAL,0.0
+2026-12-10,A,182.74000549316406,56.57,142.32,True,52.6,55,,33.58,,,not_scanned,,,,,,,0.49,HOLD / NEUTRAL,0.0
+2026-12-10,APD,309.0199890136719,50.75,295.2,True,46.1,18,,23.58,,,not_scanned,,,,,,,3.23,BUY,1.0
+2026-12-10,ABNB,189.5800018310547,60.91,153.89,True,73.7,60,,39.08,,,not_scanned,,,,,,,-1.49,HOLD / NEUTRAL,0.0
+2026-12-10,AKAM,113.80000305175781,75.77,111.66,True,98.7,84,,63.53,,,not_scanned,,,,,,,-4.93,REDUCE / AVOID NEW,0.0
+2026-12-10,ALB,81.83999633789062,42.11,138.39,False,73.7,3,,47.75,,,not_scanned,,,,,,,-0.08,HOLD / NEUTRAL,0.0
+2026-12-10,ARE,38.13999938964844,35.52,47.81,False,30.3,58,,38.35,,,not_scanned,,,,,,,0.1,HOLD / NEUTRAL,0.0
+2026-12-10,ALGN,153.8699951171875,35.29,166.84,False,31.6,42,,43.29,,,not_scanned,,,,,,,0.95,HOLD / NEUTRAL,0.0
+2026-12-10,ALLE,188.6300048828125,51.76,153.41,True,51.3,32,,27.61,,,not_scanned,,,,,,,1.97,HOLD / NEUTRAL,0.0
+2026-12-10,LNT,72.48999786376953,53.52,71.2,True,56.6,98,,36.71,,,not_scanned,,,,,,,-2.4,HOLD / NEUTRAL,0.0
+2026-12-10,ALL,265.1400146484375,47.94,236.95,True,42.1,64,,27.2,,,not_scanned,,,,,,,0.79,HOLD / NEUTRAL,0.0
+2026-12-10,GOOGL,282.5400085449219,50.05,335.43,False,71.1,81,,37.28,,,not_scanned,,,,,,,-4.54,REDUCE / AVOID NEW,0.0
+2026-12-10,GOOG,278.5899963378906,49.65,333.07,False,69.7,82,,37.2,,,not_scanned,,,,,,,-4.49,REDUCE / AVOID NEW,0.0
+2026-12-10,MO,78.55999755859375,59.62,70.58,True,55.3,72,,23.05,,,not_scanned,,,,,,,-0.74,HOLD / NEUTRAL,0.0
+2026-12-10,AMZN,257.54998779296875,43.04,248.21,True,34.2,75,,37.03,,,not_scanned,,,,,,,0.77,HOLD / NEUTRAL,0.0
+2026-12-10,AMCR,43.86000061035156,51.01,42.75,True,65.8,62,,29.36,,,not_scanned,,,,,,,-0.98,HOLD / NEUTRAL,0.0
+2026-12-10,AEE,110.55000305175781,39.16,109.39,True,34.2,9,,16.94,,,not_scanned,,,,,,,4.72,BUY,1.0
+2026-12-10,AEP,127.66999816894531,54.25,128.85,False,68.4,50,,20.36,,,not_scanned,,,,,,,-2.47,HOLD / NEUTRAL,0.0
+2026-12-10,AXP,311.7200012207031,46.43,321.32,False,61.8,55,,28.61,,,not_scanned,,,,,,,-2.24,HOLD / NEUTRAL,0.0
+2026-12-10,AIG,78.79000091552734,41.76,77.5,True,22.4,46,,25.3,,,not_scanned,,,,,,,3.45,BUY,1.0
+2026-12-10,AMT,190.64999389648438,58.36,178.21,True,65.8,43,,25.03,,,not_scanned,,,,,,,0.16,HOLD / NEUTRAL,0.0
+2026-12-10,AWK,157.1699981689453,64.32,135.38,True,65.8,93,,26.53,,,not_scanned,,,,,,,-2.84,HOLD / NEUTRAL,0.0
+2026-12-10,AMP,490.1000061035156,41.86,493.16,False,34.2,73,,28.65,,,not_scanned,,,,,,,-1.11,HOLD / NEUTRAL,0.0
+2026-12-10,AME,236.94000244140625,51.32,235.42,True,63.2,89,,33.53,,,not_scanned,,,,,,,-2.39,HOLD / NEUTRAL,0.0
+2026-12-10,AMGN,481.9200134277344,69.55,389.39,True,78.9,86,,33.43,,,not_scanned,,,,,,,-3.47,REDUCE / AVOID NEW,0.0
+2026-12-10,APH,77.31999969482422,51.28,75.94,True,59.2,72,,46.44,,,not_scanned,,,,,,,-1.05,HOLD / NEUTRAL,0.0
+2026-12-10,ADI,345.510009765625,42.92,378.68,False,40.8,87,,49.31,,,not_scanned,,,,,,,-2.48,HOLD / NEUTRAL,0.0
+2026-12-10,AON,332.9599914550781,50.55,326.46,True,53.9,80,,31.21,,,not_scanned,,,,,,,-1.11,HOLD / NEUTRAL,0.0
+2026-12-10,APA,44.88999938964844,47.06,40.28,True,35.5,45,,44.39,,,not_scanned,,,,,,,2.46,HOLD / NEUTRAL,0.0
+2026-12-10,APO,119.11000061035156,53.27,121.99,False,71.1,75,,40.69,,,not_scanned,,,,,,,-4.19,REDUCE / AVOID NEW,0.0
+2026-12-10,AMAT,325.9800109863281,44.45,445.66,False,69.7,89,,69.81,,,not_scanned,,,,,,,-4.91,REDUCE / AVOID NEW,0.0
+2026-12-10,APP,437.0,60.65,404.06,True,77.6,44,,68.1,,,not_scanned,,,,,,,-0.85,HOLD / NEUTRAL,0.0
+2026-12-10,APTV,36.79999923706055,42.61,54.12,False,53.9,60,,42.36,,,not_scanned,,,,,,,-1.91,HOLD / NEUTRAL,0.0
+2026-12-10,ADM,63.7599983215332,34.07,76.63,False,31.6,67,,31.41,,,not_scanned,,,,,,,-0.55,HOLD / NEUTRAL,0.0
+2026-12-10,ARES,134.47000122070312,59.59,123.64,True,78.9,66,,42.56,,,not_scanned,,,,,,,-2.27,HOLD / NEUTRAL,0.0
+2026-12-10,ANET,195.0,50.52,171.53,True,52.6,76,,59.71,,,not_scanned,,,,,,,-0.76,HOLD / NEUTRAL,0.0
+2026-12-10,AJG,283.75,51.36,238.78,True,32.9,98,,40.7,,,not_scanned,,,,,,,-0.51,HOLD / NEUTRAL,0.0
+2026-12-10,T,22.329999923706055,56.13,24.46,False,56.6,77,,26.49,,,not_scanned,,,,,,,-3.14,REDUCE / AVOID NEW,0.0
+2026-12-10,ATO,169.6199951171875,43.55,174.36,False,48.7,73,,24.55,,,not_scanned,,,,,,,-2.27,HOLD / NEUTRAL,0.0
+2026-12-10,ADSK,237.44000244140625,39.83,234.85,True,31.6,57,,37.9,,,not_scanned,,,,,,,2.05,HOLD / NEUTRAL,0.0
+2026-12-10,ADP,321.8900146484375,68.98,250.43,True,81.6,54,,25.26,,,not_scanned,,,,,,,-1.77,HOLD / NEUTRAL,0.0
+2026-12-10,AVY,184.67999267578125,44.49,171.53,True,31.6,95,,35.31,,,not_scanned,,,,,,,-0.22,HOLD / NEUTRAL,0.0
+2026-12-10,AXON,409.8999938964844,81.95,458.38,False,100.0,75,,62.83,,,not_scanned,,,,,,,-6.5,REDUCE / AVOID NEW,0.0
+2026-12-10,BKR,48.720001220703125,56.57,58.93,False,98.7,69,,36.09,,,not_scanned,,,,,,,-6.03,REDUCE / AVOID NEW,0.0
+2026-12-10,BALL,65.54000091552734,53.77,61.43,True,53.9,27,,27.78,,,not_scanned,,,,,,,2.07,HOLD / NEUTRAL,0.0
+2026-12-10,BAC,46.439998626708984,31.54,54.38,False,40.8,85,,30.0,,,not_scanned,,,,,,,-2.36,HOLD / NEUTRAL,0.0
+2026-12-10,BAX,25.90999984741211,48.03,22.09,True,44.7,50,,40.79,,,not_scanned,,,,,,,1.42,HOLD / NEUTRAL,0.0
+2026-12-10,BRK-B,571.489990234375,46.62,507.19,True,27.6,,,,,,not_scanned,,,,,,,2.79,HOLD / NEUTRAL,0.0
+2026-12-10,BBY,100.91999816894531,51.57,79.99,True,28.9,48,,37.71,,,not_scanned,,,,,,,2.81,HOLD / NEUTRAL,0.0
+2026-12-10,BIIB,302.1499938964844,71.43,211.88,True,90.8,65,,40.53,,,not_scanned,,,,,,,-3.16,REDUCE / AVOID NEW,0.0
+2026-12-10,BLK,1139.510009765625,42.06,1073.3,True,27.6,52,,25.19,,,not_scanned,,,,,,,2.67,HOLD / NEUTRAL,0.0
+2026-12-10,BX,118.93000030517578,55.69,121.62,False,72.4,65,,37.24,,,not_scanned,,,,,,,-3.69,REDUCE / AVOID NEW,0.0
+2026-12-10,XYZ,77.5199966430664,47.01,74.03,True,40.8,44,,47.47,,,not_scanned,,,,,,,2.1,HOLD / NEUTRAL,0.0
+2026-12-10,BE,193.58999633789062,55.95,226.34,False,78.2,49,,93.23,,,not_scanned,,,,,,,-3.2,REDUCE / AVOID NEW,0.0
+2026-12-10,BNY,142.42999267578125,42.48,143.18,False,39.5,50,,26.29,,,not_scanned,,,,,,,-0.16,HOLD / NEUTRAL,0.0
+2026-12-10,BA,162.39999389648438,49.31,207.25,False,88.2,45,,34.38,,,not_scanned,,,,,,,-3.76,REDUCE / AVOID NEW,0.0
+2026-12-10,BKNG,155.4199981689453,53.52,172.66,False,84.2,16,,37.35,,,not_scanned,,,,,,,-1.7,HOLD / NEUTRAL,0.0
+2026-12-10,BSX,43.869998931884766,51.43,51.23,False,69.7,69,,38.55,,,not_scanned,,,,,,,-3.71,REDUCE / AVOID NEW,0.0
+2026-12-10,BMY,62.349998474121094,60.26,60.53,True,86.8,88,,35.71,,,not_scanned,,,,,,,-4.22,REDUCE / AVOID NEW,0.0
+2026-12-10,AVGO,316.3699951171875,38.05,366.96,False,27.6,97,,70.08,,,not_scanned,,,,,,,-2.02,HOLD / NEUTRAL,0.0
+2026-12-10,BR,196.14999389648438,64.65,165.45,True,60.5,57,,33.12,,,not_scanned,,,,,,,-0.26,HOLD / NEUTRAL,0.0
+2026-12-10,BRO,74.80000305175781,55.24,66.76,True,46.1,84,,37.44,,,not_scanned,,,,,,,-0.72,HOLD / NEUTRAL,0.0
+2026-12-10,BG,88.12000274658203,41.11,114.08,False,51.3,79,,35.27,,,not_scanned,,,,,,,-2.84,HOLD / NEUTRAL,0.0
+2026-12-10,BXP,63.2599983215332,47.43,62.03,True,55.3,37,,29.16,,,not_scanned,,,,,,,1.35,HOLD / NEUTRAL,0.0
+2026-12-10,CHRW,146.50999450683594,64.35,163.09,False,82.9,86,,41.8,,,not_scanned,,,,,,,-5.79,REDUCE / AVOID NEW,0.0
+2026-12-10,CDNS,311.8699951171875,52.59,329.26,False,75.0,85,,49.84,,,not_scanned,,,,,,,-5.1,REDUCE / AVOID NEW,0.0
+2026-12-10,CPT,96.91999816894531,46.48,104.7,False,67.1,10,,20.78,,,not_scanned,,,,,,,0.03,HOLD / NEUTRAL,0.0
+2026-12-10,CCL,29.799999237060547,54.27,26.83,True,53.9,62,,48.03,,,not_scanned,,,,,,,-0.03,HOLD / NEUTRAL,0.0
+2026-12-10,CARR,54.16999816894531,57.31,60.77,False,92.1,64,,35.79,,,not_scanned,,,,,,,-5.21,REDUCE / AVOID NEW,0.0
+2026-12-10,CVNA,75.94000244140625,56.79,68.05,True,71.1,34,,57.44,,,not_scanned,,,,,,,0.27,HOLD / NEUTRAL,0.0
+2026-12-10,CASY,737.9099731445312,64.04,749.6,False,77.6,74,,35.28,,,not_scanned,,,,,,,-4.65,REDUCE / AVOID NEW,0.0
+2026-12-10,CAT,574.8699951171875,54.05,792.8,False,88.2,90,,44.98,,,not_scanned,,,,,,,-6.45,REDUCE / AVOID NEW,0.0
+2026-12-10,CBOE,383.82000732421875,67.82,304.42,True,72.4,85,,37.97,,,not_scanned,,,,,,,-2.89,HOLD / NEUTRAL,0.0
+2026-12-10,CBRE,140.47000122070312,68.81,138.19,True,100.0,86,,39.83,,,not_scanned,,,,,,,-5.16,REDUCE / AVOID NEW,0.0
+2026-12-10,CDW,183.6699981689453,62.22,138.58,True,67.1,86,,48.11,,,not_scanned,,,,,,,-2.52,HOLD / NEUTRAL,0.0
+2026-12-10,COR,359.6400146484375,59.26,316.06,True,64.5,73,,31.04,,,not_scanned,,,,,,,-1.54,HOLD / NEUTRAL,0.0
+2026-12-10,CNC,64.36000061035156,41.46,58.7,True,22.4,47,,44.54,,,not_scanned,,,,,,,3.39,BUY,1.0
+2026-12-10,CNP,41.72999954223633,69.39,41.6,True,78.9,51,,21.75,,,not_scanned,,,,,,,-1.37,HOLD / NEUTRAL,0.0
+2026-12-10,CF,117.16000366210938,61.32,119.82,False,72.4,51,,36.23,,,not_scanned,,,,,,,-2.85,HOLD / NEUTRAL,0.0
+2026-12-10,CRL,341.3399963378906,53.6,241.51,True,39.5,69,,52.93,,,not_scanned,,,,,,,0.7,HOLD / NEUTRAL,0.0
+2026-12-10,SCHW,93.41000366210938,52.59,96.49,False,68.4,60,,29.23,,,not_scanned,,,,,,,-3.07,REDUCE / AVOID NEW,0.0
+2026-12-10,CHTR,182.07000732421875,75.69,154.72,True,93.4,68,,53.78,,,not_scanned,,,,,,,-3.55,REDUCE / AVOID NEW,0.0
+2026-12-10,CVX,212.3699951171875,66.84,198.32,True,63.2,73,,27.47,,,not_scanned,,,,,,,-1.43,HOLD / NEUTRAL,0.0
+2026-12-10,CMG,40.79999923706055,72.2,33.76,True,78.9,31,,34.75,,,not_scanned,,,,,,,-0.17,HOLD / NEUTRAL,0.0
+2026-12-10,CB,372.1199951171875,51.28,341.53,True,46.1,70,,23.71,,,not_scanned,,,,,,,0.11,HOLD / NEUTRAL,0.0
+2026-12-10,CHD,112.02999877929688,50.62,99.68,True,40.8,81,,29.01,,,not_scanned,,,,,,,-0.12,HOLD / NEUTRAL,0.0
+2026-12-10,CIEN,264.25,49.36,404.2,False,65.8,84,,87.6,,,not_scanned,,,,,,,-4.3,REDUCE / AVOID NEW,0.0
+2026-12-10,CINF,185.52999877929688,43.04,171.59,True,35.5,74,,28.55,,,not_scanned,,,,,,,0.72,HOLD / NEUTRAL,0.0
+2026-12-10,CTAS,224.02000427246094,53.06,194.22,True,53.9,97,,38.2,,,not_scanned,,,,,,,-2.13,HOLD / NEUTRAL,0.0
+2026-12-10,CSCO,120.56999969482422,77.47,104.11,True,100.0,81,,37.2,,,not_scanned,,,,,,,-4.86,REDUCE / AVOID NEW,0.0
+2026-12-10,C,112.55000305175781,39.99,126.94,False,43.4,66,,31.7,,,not_scanned,,,,,,,-1.43,HOLD / NEUTRAL,0.0
+2026-12-10,CFG,57.88999938964844,33.03,65.32,False,27.6,46,,29.63,,,not_scanned,,,,,,,1.03,HOLD / NEUTRAL,0.0
+2026-12-10,CLX,114.94000244140625,65.48,98.34,True,67.1,78,,33.46,,,not_scanned,,,,,,,-2.04,HOLD / NEUTRAL,0.0
+2026-12-10,CME,323.3599853515625,66.25,282.65,True,69.7,68,,24.23,,,not_scanned,,,,,,,-1.65,HOLD / NEUTRAL,0.0
+2026-12-10,CMS,70.41999816894531,55.18,72.21,False,53.9,87,,25.49,,,not_scanned,,,,,,,-3.53,REDUCE / AVOID NEW,0.0
+2026-12-10,KO,96.08000183105469,42.52,84.9,True,22.4,88,,21.64,,,not_scanned,,,,,,,0.93,HOLD / NEUTRAL,0.0
+2026-12-10,CTSH,63.59000015258789,67.56,57.21,True,75.0,72,,41.39,,,not_scanned,,,,,,,-2.32,HOLD / NEUTRAL,0.0
+2026-12-10,COHR,240.75999450683594,56.58,296.75,False,82.9,82,,93.23,,,not_scanned,,,,,,,-5.55,REDUCE / AVOID NEW,0.0
+2026-12-10,COIN,107.38999938964844,47.76,168.92,False,61.8,97,,94.2,,,not_scanned,,,,,,,-4.76,REDUCE / AVOID NEW,0.0
+2026-12-10,CL,99.47000122070312,52.5,90.66,True,51.3,59,,22.88,,,not_scanned,,,,,,,0.36,HOLD / NEUTRAL,0.0
+2026-12-10,CMCSA,27.170000076293945,64.64,25.38,True,69.7,92,,37.06,,,not_scanned,,,,,,,-3.09,REDUCE / AVOID NEW,0.0
+2026-12-10,FIX,1159.8800048828125,51.71,1592.07,False,68.4,97,,63.21,,,not_scanned,,,,,,,-5.29,REDUCE / AVOID NEW,0.0
+2026-12-10,COP,136.1199951171875,54.26,125.75,True,50.0,53,,30.62,,,not_scanned,,,,,,,0.82,HOLD / NEUTRAL,0.0
+2026-12-10,ED,118.88999938964844,48.44,110.62,True,42.1,64,,20.35,,,not_scanned,,,,,,,0.79,HOLD / NEUTRAL,0.0
+2026-12-10,STZ,145.14999389648438,53.4,139.6,True,55.3,55,,31.97,,,not_scanned,,,,,,,0.28,HOLD / NEUTRAL,0.0
+2026-12-10,CEG,242.32000732421875,40.71,275.93,False,28.9,36,,48.29,,,not_scanned,,,,,,,1.53,HOLD / NEUTRAL,0.0
+2026-12-10,COO,61.130001068115234,51.03,66.14,False,51.3,37,,32.97,,,not_scanned,,,,,,,-0.33,HOLD / NEUTRAL,0.0
+2026-12-10,CPRT,30.579999923706055,46.06,31.27,False,42.1,75,,37.01,,,not_scanned,,,,,,,-1.87,HOLD / NEUTRAL,0.0
+2026-12-10,GLW,108.51000213623047,50.24,154.98,False,76.3,79,,68.37,,,not_scanned,,,,,,,-4.84,REDUCE / AVOID NEW,0.0
+2026-12-10,CPAY,460.92999267578125,53.38,371.77,True,47.4,13,,26.7,,,not_scanned,,,,,,,3.42,BUY,1.0
+2026-12-10,CSGP,33.68000030517578,63.5,33.43,True,85.5,77,,54.14,,,not_scanned,,,,,,,-3.46,REDUCE / AVOID NEW,0.0
+2026-12-10,COST,1081.25,43.01,984.77,True,22.4,82,,27.74,,,not_scanned,,,,,,,1.29,HOLD / NEUTRAL,0.0
+2026-12-10,CRH,95.80999755859375,55.7,100.16,False,71.1,60,,36.49,,,not_scanned,,,,,,,-3.29,REDUCE / AVOID NEW,0.0
+2026-12-10,CRWD,246.3699951171875,52.92,184.38,True,61.8,93,,67.39,,,not_scanned,,,,,,,-2.52,HOLD / NEUTRAL,0.0
+2026-12-10,CCI,87.26000213623047,60.57,82.22,True,61.8,60,,26.81,,,not_scanned,,,,,,,-0.54,HOLD / NEUTRAL,0.0
+2026-12-10,CSX,49.70000076293945,40.97,47.22,True,36.8,34,,24.66,,,not_scanned,,,,,,,3.01,BUY,1.0
+2026-12-10,CMI,441.9700012207031,54.97,584.14,False,92.1,83,,39.13,,,not_scanned,,,,,,,-6.34,REDUCE / AVOID NEW,0.0
+2026-12-10,CVS,83.76000213623047,57.48,89.71,False,78.9,39,,31.43,,,not_scanned,,,,,,,-2.65,HOLD / NEUTRAL,0.0
+2026-12-10,DHR,230.64999389648438,52.53,202.18,True,43.4,49,,30.13,,,not_scanned,,,,,,,1.59,HOLD / NEUTRAL,0.0
+2026-12-10,DRI,233.88999938964844,44.44,209.05,True,34.2,99,,43.27,,,not_scanned,,,,,,,-0.67,HOLD / NEUTRAL,0.0
+2026-12-10,DDOG,184.8300018310547,58.98,206.04,False,77.6,83,,67.57,,,not_scanned,,,,,,,-5.18,REDUCE / AVOID NEW,0.0
+2026-12-10,DVA,161.0800018310547,49.05,182.74,False,52.6,44,,37.48,,,not_scanned,,,,,,,-0.85,HOLD / NEUTRAL,0.0
+2026-12-10,DECK,78.41999816894531,40.92,95.63,False,39.5,64,,46.32,,,not_scanned,,,,,,,-1.0,HOLD / NEUTRAL,0.0
+2026-12-10,DE,663.8800048828125,55.02,617.04,True,50.0,51,,30.6,,,not_scanned,,,,,,,0.94,HOLD / NEUTRAL,0.0
+2026-12-10,DELL,354.010009765625,57.45,361.24,False,80.3,83,,76.17,,,not_scanned,,,,,,,-5.4,REDUCE / AVOID NEW,0.0
+2026-12-10,DAL,82.13999938964844,44.16,78.77,True,47.4,27,,39.59,,,not_scanned,,,,,,,2.59,HOLD / NEUTRAL,0.0
+2026-12-10,DVN,43.45000076293945,60.75,46.28,False,67.1,26,,33.41,,,not_scanned,,,,,,,-0.93,HOLD / NEUTRAL,0.0
+2026-12-10,DXCM,77.86000061035156,43.25,75.91,True,38.2,69,,49.2,,,not_scanned,,,,,,,0.81,HOLD / NEUTRAL,0.0
+2026-12-10,FANG,182.25,62.39,192.08,False,71.1,33,,33.08,,,not_scanned,,,,,,,-1.67,HOLD / NEUTRAL,0.0
+2026-12-10,DLR,170.55999755859375,41.2,183.94,False,40.8,60,,32.09,,,not_scanned,,,,,,,-0.86,HOLD / NEUTRAL,0.0
+2026-12-10,DG,134.6699981689453,51.39,124.1,True,39.5,19,,33.71,,,not_scanned,,,,,,,3.7,BUY,1.0
+2026-12-10,DLTR,145.83999633789062,53.37,118.93,True,35.5,20,,38.68,,,not_scanned,,,,,,,3.96,BUY,1.0
+2026-12-10,D,67.25,49.07,65.55,True,52.6,21,,18.87,,,not_scanned,,,,,,,2.53,HOLD / NEUTRAL,0.0
+2026-12-10,DPZ,369.9200134277344,66.26,335.86,True,72.4,49,,30.26,,,not_scanned,,,,,,,-0.73,HOLD / NEUTRAL,0.0
+2026-12-10,DASH,172.5050048828125,54.65,180.35,False,82.9,61,,51.93,,,not_scanned,,,,,,,-4.29,REDUCE / AVOID NEW,0.0
+2026-12-10,DOV,207.6199951171875,56.66,208.35,False,67.1,75,,31.05,,,not_scanned,,,,,,,-3.87,REDUCE / AVOID NEW,0.0
+2026-12-10,DHI,148.30999755859375,55.41,146.42,True,80.3,74,,39.95,,,not_scanned,,,,,,,-2.86,HOLD / NEUTRAL,0.0
+2026-12-10,DTE,137.0,50.84,140.86,False,52.6,27,,19.15,,,not_scanned,,,,,,,0.17,HOLD / NEUTRAL,0.0
+2026-12-10,DUK,129.77999877929688,48.71,125.36,True,46.1,36,,17.52,,,not_scanned,,,,,,,2.15,HOLD / NEUTRAL,0.0
+2026-12-10,DD,159.38999938964844,62.72,140.16,True,69.7,72,,34.92,,,not_scanned,,,,,,,-1.89,HOLD / NEUTRAL,0.0
+2026-12-10,ETN,336.55999755859375,49.39,394.42,False,77.6,84,,45.68,,,not_scanned,,,,,,,-5.24,REDUCE / AVOID NEW,0.0
+2026-12-10,ECHO,96.43000030517578,49.37,103.85,False,50.0,6,,49.43,,,not_scanned,,,,,,,1.63,HOLD / NEUTRAL,0.0
+2026-12-10,ECL,309.80999755859375,62.36,278.22,True,67.1,35,,23.55,,,not_scanned,,,,,,,0.53,HOLD / NEUTRAL,0.0
+2026-12-10,EIX,63.72999954223633,55.5,67.36,False,43.4,56,,31.02,,,not_scanned,,,,,,,-0.83,HOLD / NEUTRAL,0.0
+2026-12-10,EW,106.30999755859375,53.49,88.56,True,52.6,6,,25.16,,,not_scanned,,,,,,,3.43,BUY,1.0
+2026-12-10,ELV,387.7300109863281,42.38,380.27,True,28.9,54,,34.58,,,not_scanned,,,,,,,2.45,HOLD / NEUTRAL,0.0
+2026-12-10,EME,667.0499877929688,54.44,768.87,False,77.6,67,,41.56,,,not_scanned,,,,,,,-4.23,REDUCE / AVOID NEW,0.0
+2026-12-10,EMR,161.4600067138672,49.4,148.78,True,43.4,78,,34.81,,,not_scanned,,,,,,,-0.15,HOLD / NEUTRAL,0.0
+2026-12-10,ETR,107.0199966430664,47.06,108.91,False,44.7,13,,19.64,,,not_scanned,,,,,,,1.64,HOLD / NEUTRAL,0.0
+2026-12-10,EOG,150.11000061035156,51.23,142.07,True,52.6,46,,29.22,,,not_scanned,,,,,,,1.03,HOLD / NEUTRAL,0.0
+2026-12-10,EQT,51.11000061035156,52.06,54.92,False,48.7,8,,32.35,,,not_scanned,,,,,,,1.62,HOLD / NEUTRAL,0.0
+2026-12-10,EFX,180.27000427246094,50.77,174.79,True,51.3,74,,42.52,,,not_scanned,,,,,,,-0.54,HOLD / NEUTRAL,0.0
+2026-12-10,EQIX,1015.5800170898438,44.96,1032.92,False,44.7,82,,31.76,,,not_scanned,,,,,,,-2.49,HOLD / NEUTRAL,0.0
+2026-12-10,ERIE,274.45001220703125,48.21,243.89,True,38.2,65,,39.78,,,not_scanned,,,,,,,1.05,HOLD / NEUTRAL,0.0
+2026-12-10,ESS,269.07000732421875,43.15,272.33,False,32.9,29,,24.03,,,not_scanned,,,,,,,1.63,HOLD / NEUTRAL,0.0
+2026-12-10,EL,112.41999816894531,63.25,91.3,True,60.5,44,,43.54,,,not_scanned,,,,,,,0.52,HOLD / NEUTRAL,0.0
+2026-12-10,P,113.27999877929688,57.91,90.16,True,67.3,90,,77.11,,,not_scanned,,,,,,,-2.78,HOLD / NEUTRAL,0.0
+2026-12-10,ES,71.18000030517578,47.69,70.14,True,48.7,12,,18.87,,,not_scanned,,,,,,,3.38,BUY,1.0
+2026-12-10,EXC,45.15999984741211,40.05,45.67,False,40.8,95,,23.58,,,not_scanned,,,,,,,-2.96,HOLD / NEUTRAL,0.0
+2026-12-10,EXE,84.79000091552734,50.92,94.04,False,53.9,75,,33.18,,,not_scanned,,,,,,,-2.81,HOLD / NEUTRAL,0.0
+2026-12-10,EXPE,259.6099853515625,63.33,260.86,False,84.2,51,,45.24,,,not_scanned,,,,,,,-3.8,REDUCE / AVOID NEW,0.0
+2026-12-10,EXPD,203.89999389648438,78.82,172.29,True,100.0,87,,35.96,,,not_scanned,,,,,,,-5.22,REDUCE / AVOID NEW,0.0
+2026-12-10,EXR,159.75999450683594,57.0,144.44,True,63.2,5,,21.29,,,not_scanned,,,,,,,2.64,HOLD / NEUTRAL,0.0
+2026-12-10,XOM,163.30999755859375,58.43,157.5,True,68.4,66,,28.02,,,not_scanned,,,,,,,-1.43,HOLD / NEUTRAL,0.0
+2026-12-10,FFIV,401.30999755859375,76.97,371.42,True,96.1,97,,52.74,,,not_scanned,,,,,,,-5.5,REDUCE / AVOID NEW,0.0
+2026-12-10,FDS,330.4599914550781,59.54,262.75,True,53.9,66,,48.08,,,not_scanned,,,,,,,-0.27,HOLD / NEUTRAL,0.0
+2026-12-10,FICO,643.1699829101562,37.95,1024.54,False,51.3,100,,73.43,,,not_scanned,,,,,,,-4.1,REDUCE / AVOID NEW,0.0
+2026-12-10,FAST,53.439998626708984,47.55,48.32,True,30.3,26,,24.64,,,not_scanned,,,,,,,4.01,BUY,1.0
+2026-12-10,FRT,111.9000015258789,47.95,114.22,False,57.9,16,,18.64,,,not_scanned,,,,,,,0.4,HOLD / NEUTRAL,0.0
+2026-12-10,FDX,307.1600036621094,40.35,309.87,False,34.2,51,,32.66,,,not_scanned,,,,,,,0.2,HOLD / NEUTRAL,0.0
+2026-12-10,FDXF,123.12000274658203,42.65,135.58,False,56.6,56,,50.84,,,not_scanned,,,,,,,-1.89,HOLD / NEUTRAL,0.0
+2026-12-10,FERG,259.82000732421875,57.49,237.03,True,68.4,67,,37.11,,,not_scanned,,,,,,,-1.49,HOLD / NEUTRAL,0.0
+2026-12-10,FIS,24.700000762939453,36.84,40.31,False,52.6,65,,36.65,,,not_scanned,,,,,,,-2.11,HOLD / NEUTRAL,0.0
+2026-12-10,FITB,48.86000061035156,32.23,52.03,False,25.0,47,,27.33,,,not_scanned,,,,,,,1.18,HOLD / NEUTRAL,0.0
+2026-12-10,FSLR,146.32000732421875,45.51,206.21,False,71.1,46,,56.08,,,not_scanned,,,,,,,-2.45,HOLD / NEUTRAL,0.0
+2026-12-10,FLEX,71.66000366210938,47.05,104.49,False,60.5,87,,75.29,,,not_scanned,,,,,,,-4.06,REDUCE / AVOID NEW,0.0
+2026-12-10,F,11.520000457763672,53.26,13.1,False,80.3,73,,35.08,,,not_scanned,,,,,,,-4.8,REDUCE / AVOID NEW,0.0
+2026-12-10,FTNT,175.80999755859375,72.98,136.18,True,89.5,89,,60.55,,,not_scanned,,,,,,,-4.5,REDUCE / AVOID NEW,0.0
+2026-12-10,FTV,66.91999816894531,50.96,60.1,True,44.7,38,,28.27,,,not_scanned,,,,,,,2.14,HOLD / NEUTRAL,0.0
+2026-12-10,FOXA,71.02999877929688,69.48,62.38,True,93.4,84,,38.35,,,not_scanned,,,,,,,-4.51,REDUCE / AVOID NEW,0.0
+2026-12-10,FOX,63.720001220703125,69.57,55.95,True,93.4,77,,38.14,,,not_scanned,,,,,,,-4.09,REDUCE / AVOID NEW,0.0
+2026-12-10,BEN,33.83000183105469,45.9,31.25,True,50.0,59,,29.73,,,not_scanned,,,,,,,0.46,HOLD / NEUTRAL,0.0
+2026-12-10,FCX,53.88999938964844,55.96,64.24,False,77.6,72,,49.73,,,not_scanned,,,,,,,-4.53,REDUCE / AVOID NEW,0.0
+2026-12-10,GRMN,286.67999267578125,56.43,263.33,True,81.6,34,,29.72,,,not_scanned,,,,,,,-0.57,HOLD / NEUTRAL,0.0
+2026-12-10,IT,185.69000244140625,56.71,169.56,True,64.5,49,,46.6,,,not_scanned,,,,,,,-0.1,HOLD / NEUTRAL,0.0
+2026-12-10,GE,346.1199951171875,61.64,324.54,True,92.1,58,,33.5,,,not_scanned,,,,,,,-2.85,HOLD / NEUTRAL,0.0
+2026-12-10,GEHC,80.52999877929688,39.75,70.07,True,25.0,46,,31.8,,,not_scanned,,,,,,,3.24,BUY,1.0
+2026-12-10,GEV,741.489990234375,46.33,948.61,False,67.1,85,,58.34,,,not_scanned,,,,,,,-4.46,REDUCE / AVOID NEW,0.0
+2026-12-10,GEN,32.65999984741211,63.91,25.2,True,57.9,86,,42.96,,,not_scanned,,,,,,,-1.79,HOLD / NEUTRAL,0.0
+2026-12-10,GNRC,221.8300018310547,58.27,220.26,True,64.5,79,,57.6,,,not_scanned,,,,,,,-1.9,HOLD / NEUTRAL,0.0
+2026-12-10,GD,379.4200134277344,77.52,355.91,True,92.1,71,,25.16,,,not_scanned,,,,,,,-3.63,REDUCE / AVOID NEW,0.0
+2026-12-10,GIS,32.04999923706055,34.46,35.95,False,34.2,100,,38.96,,,not_scanned,,,,,,,-2.73,HOLD / NEUTRAL,0.0
+2026-12-10,GM,83.08000183105469,52.37,80.98,True,71.1,53,,35.06,,,not_scanned,,,,,,,-0.87,HOLD / NEUTRAL,0.0
+2026-12-10,GPC,126.62000274658203,56.87,118.14,True,84.2,97,,39.94,,,not_scanned,,,,,,,-4.55,REDUCE / AVOID NEW,0.0
+2026-12-10,GILD,171.57000732421875,54.64,143.64,True,28.9,59,,30.55,,,not_scanned,,,,,,,2.15,HOLD / NEUTRAL,0.0
+2026-12-10,GPN,92.43000030517578,63.58,79.64,True,78.9,73,,45.4,,,not_scanned,,,,,,,-2.69,HOLD / NEUTRAL,0.0
+2026-12-10,GL,154.47000122070312,48.21,161.74,False,76.3,46,,31.67,,,not_scanned,,,,,,,-2.86,HOLD / NEUTRAL,0.0
+2026-12-10,GDDY,102.0999984741211,48.01,93.25,True,27.6,62,,46.45,,,not_scanned,,,,,,,2.07,HOLD / NEUTRAL,0.0
+2026-12-10,GS,816.2100219726562,38.52,948.04,False,46.1,85,,35.87,,,not_scanned,,,,,,,-2.78,HOLD / NEUTRAL,0.0
+2026-12-10,HAL,31.469999313354492,50.25,35.58,False,52.6,22,,33.87,,,not_scanned,,,,,,,0.47,HOLD / NEUTRAL,0.0
+2026-12-10,HIG,133.3699951171875,41.44,135.33,False,30.3,96,,30.91,,,not_scanned,,,,,,,-2.18,HOLD / NEUTRAL,0.0
+2026-12-10,HAS,120.19999694824219,52.8,95.38,True,53.9,49,,31.86,,,not_scanned,,,,,,,0.75,HOLD / NEUTRAL,0.0
+2026-12-10,HCA,476.04998779296875,49.89,442.07,True,23.7,48,,31.7,,,not_scanned,,,,,,,3.22,BUY,1.0
+2026-12-10,DOC,20.200000762939453,61.94,19.53,True,86.8,58,,23.84,,,not_scanned,,,,,,,-2.42,HOLD / NEUTRAL,0.0
+2026-12-10,HSIC,86.18000030517578,51.59,82.13,True,60.5,25,,30.66,,,not_scanned,,,,,,,1.66,HOLD / NEUTRAL,0.0
+2026-12-10,HSY,178.27999877929688,53.02,184.32,False,52.6,55,,28.46,,,not_scanned,,,,,,,-1.51,HOLD / NEUTRAL,0.0
+2026-12-10,HPE,47.150001525878906,51.9,44.09,True,63.2,78,,62.81,,,not_scanned,,,,,,,-1.73,HOLD / NEUTRAL,0.0
+2026-12-10,HLT,371.9700012207031,48.97,329.34,True,31.6,52,,30.0,,,not_scanned,,,,,,,2.35,HOLD / NEUTRAL,0.0
+2026-12-10,HD,350.6199951171875,63.44,329.86,True,68.4,56,,26.31,,,not_scanned,,,,,,,-0.83,HOLD / NEUTRAL,0.0
+2026-12-10,HONA,171.38999938964844,61.47,178.87,False,93.4,25,,44.43,,,not_scanned,,,,,,,-2.97,HOLD / NEUTRAL,0.0
+2026-12-10,HON,235.8300018310547,63.68,228.44,True,81.6,69,,28.65,,,not_scanned,,,,,,,-2.67,HOLD / NEUTRAL,0.0
+2026-12-10,HST,25.65999984741211,54.03,22.76,True,47.4,68,,28.91,,,not_scanned,,,,,,,0.13,HOLD / NEUTRAL,0.0
+2026-12-10,HWM,233.1699981689453,60.61,247.52,False,96.1,65,,40.44,,,not_scanned,,,,,,,-5.59,REDUCE / AVOID NEW,0.0
+2026-12-10,HPQ,31.110000610351562,61.55,25.93,True,84.2,59,,42.04,,,not_scanned,,,,,,,-2.27,HOLD / NEUTRAL,0.0
+2026-12-10,HUBB,442.4800109863281,56.07,479.17,False,84.2,74,,37.38,,,not_scanned,,,,,,,-5.17,REDUCE / AVOID NEW,0.0
+2026-12-10,HUM,424.0,70.84,336.73,True,94.7,68,,54.03,,,not_scanned,,,,,,,-3.65,REDUCE / AVOID NEW,0.0
+2026-12-10,HII,307.9800109863281,67.88,319.94,False,92.1,75,,41.21,,,not_scanned,,,,,,,-5.87,REDUCE / AVOID NEW,0.0
+2026-12-10,IBM,283.5899963378906,81.14,244.58,True,89.5,86,,41.82,,,not_scanned,,,,,,,-4.32,REDUCE / AVOID NEW,0.0
+2026-12-10,IEX,234.4199981689453,51.3,220.13,True,59.2,26,,28.29,,,not_scanned,,,,,,,1.7,HOLD / NEUTRAL,0.0
+2026-12-10,IDXX,719.469970703125,58.79,578.15,True,56.6,92,,39.38,,,not_scanned,,,,,,,-2.04,HOLD / NEUTRAL,0.0
+2026-12-10,ITW,285.69000244140625,54.6,271.47,True,64.5,21,,19.68,,,not_scanned,,,,,,,1.58,HOLD / NEUTRAL,0.0
+2026-12-10,ILMN,211.94000244140625,51.27,186.59,True,54.5,84,,59.12,,,not_scanned,,,,,,,-1.4,HOLD / NEUTRAL,0.0
+2026-12-10,INCY,118.80000305175781,51.7,110.34,True,48.7,45,,40.94,,,not_scanned,,,,,,,1.4,HOLD / NEUTRAL,0.0
+2026-12-10,IR,88.0999984741211,66.39,80.1,True,85.5,36,,30.94,,,not_scanned,,,,,,,-1.0,HOLD / NEUTRAL,0.0
+2026-12-10,PODD,137.24000549316406,45.81,163.3,False,46.1,55,,45.09,,,not_scanned,,,,,,,-0.99,HOLD / NEUTRAL,0.0
+2026-12-10,INTC,57.54999923706055,53.46,88.25,False,69.7,81,,76.37,,,not_scanned,,,,,,,-4.43,REDUCE / AVOID NEW,0.0
+2026-12-10,IBKR,79.7300033569336,55.93,83.31,False,89.5,65,,42.12,,,not_scanned,,,,,,,-5.06,REDUCE / AVOID NEW,0.0
+2026-12-10,ICE,184.08999633789062,76.35,155.94,True,89.5,58,,24.29,,,not_scanned,,,,,,,-2.64,HOLD / NEUTRAL,0.0
+2026-12-10,IFF,82.93000030517578,58.29,79.68,True,64.5,52,,32.74,,,not_scanned,,,,,,,-0.28,HOLD / NEUTRAL,0.0
+2026-12-10,IP,31.209999084472656,45.83,35.75,False,67.1,87,,44.65,,,not_scanned,,,,,,,-4.58,REDUCE / AVOID NEW,0.0
+2026-12-10,INTU,284.44000244140625,33.78,339.86,False,34.2,73,,48.71,,,not_scanned,,,,,,,-1.11,HOLD / NEUTRAL,0.0
+2026-12-10,ISRG,412.6300048828125,46.08,423.43,False,32.9,53,,33.51,,,not_scanned,,,,,,,0.19,HOLD / NEUTRAL,0.0
+2026-12-10,IVZ,29.0,52.24,28.16,True,68.4,83,,40.0,,,not_scanned,,,,,,,-2.45,HOLD / NEUTRAL,0.0
+2026-12-10,INVH,27.079999923706055,58.0,27.88,False,85.5,39,,22.54,,,not_scanned,,,,,,,-3.18,REDUCE / AVOID NEW,0.0
+2026-12-10,IQV,260.69000244140625,52.78,217.25,True,48.7,65,,42.49,,,not_scanned,,,,,,,0.21,HOLD / NEUTRAL,0.0
+2026-12-10,IRM,106.69999694824219,39.75,116.72,False,34.2,58,,34.5,,,not_scanned,,,,,,,-0.22,HOLD / NEUTRAL,0.0
+2026-12-10,JBHT,233.0399932861328,56.29,247.73,False,81.6,93,,44.71,,,not_scanned,,,,,,,-6.1,REDUCE / AVOID NEW,0.0
+2026-12-10,JBL,240.19000244140625,46.89,307.12,False,72.4,96,,66.48,,,not_scanned,,,,,,,-5.55,REDUCE / AVOID NEW,0.0
+2026-12-10,JKHY,162.10000610351562,37.37,154.63,True,25.0,81,,37.25,,,not_scanned,,,,,,,1.14,HOLD / NEUTRAL,0.0
+2026-12-10,J,152.10000610351562,44.21,135.86,True,35.5,61,,33.18,,,not_scanned,,,,,,,1.5,HOLD / NEUTRAL,0.0
+2026-12-10,JNJ,266.5799865722656,42.35,252.43,True,27.6,88,,26.42,,,not_scanned,,,,,,,0.52,HOLD / NEUTRAL,0.0
+2026-12-10,JCI,139.27000427246094,51.02,142.6,False,64.5,87,,38.4,,,not_scanned,,,,,,,-4.38,REDUCE / AVOID NEW,0.0
+2026-12-10,JPM,312.69000244140625,37.28,325.77,False,31.6,72,,25.95,,,not_scanned,,,,,,,-0.85,HOLD / NEUTRAL,0.0
+2026-12-10,KEY,18.979999542236328,31.71,21.36,False,25.0,77,,31.59,,,not_scanned,,,,,,,-0.62,HOLD / NEUTRAL,0.0
+2026-12-10,KEYS,300.6700134277344,55.29,324.76,False,72.4,79,,48.24,,,not_scanned,,,,,,,-4.53,REDUCE / AVOID NEW,0.0
+2026-12-10,KMB,106.94000244140625,48.88,103.6,True,47.4,81,,27.17,,,not_scanned,,,,,,,-0.65,HOLD / NEUTRAL,0.0
+2026-12-10,KIM,25.149999618530273,39.92,24.05,True,42.1,14,,20.04,,,not_scanned,,,,,,,3.79,BUY,1.0
+2026-12-10,KMI,32.90999984741211,63.77,32.25,True,81.6,55,,24.4,,,not_scanned,,,,,,,-1.83,HOLD / NEUTRAL,0.0
+2026-12-10,KKR,92.88999938964844,47.85,96.87,False,64.5,71,,42.7,,,not_scanned,,,,,,,-3.42,REDUCE / AVOID NEW,0.0
+2026-12-10,KLAC,143.60000610351562,49.36,181.67,False,69.7,91,,70.18,,,not_scanned,,,,,,,-5.03,REDUCE / AVOID NEW,0.0
+2026-12-10,KHC,24.6299991607666,43.78,24.03,True,34.2,70,,27.56,,,not_scanned,,,,,,,1.07,HOLD / NEUTRAL,0.0
+2026-12-10,LHX,263.5,59.01,293.44,False,73.7,67,,29.52,,,not_scanned,,,,,,,-3.91,REDUCE / AVOID NEW,0.0
+2026-12-10,LH,386.3800048828125,66.65,300.53,True,59.2,72,,30.49,,,not_scanned,,,,,,,-1.05,HOLD / NEUTRAL,0.0
+2026-12-10,LRCX,191.72000122070312,43.18,281.02,False,55.3,92,,74.73,,,not_scanned,,,,,,,-3.94,REDUCE / AVOID NEW,0.0
+2026-12-10,LVS,37.09000015258789,39.36,46.44,False,39.5,50,,36.47,,,not_scanned,,,,,,,-0.16,HOLD / NEUTRAL,0.0
+2026-12-10,LDOS,142.38999938964844,74.73,134.23,True,88.2,73,,37.47,,,not_scanned,,,,,,,-3.43,REDUCE / AVOID NEW,0.0
+2026-12-10,LEN,79.22000122070312,42.53,86.94,False,42.1,98,,53.91,,,not_scanned,,,,,,,-3.24,REDUCE / AVOID NEW,0.0
+2026-12-10,LII,369.3399963378906,66.57,447.77,False,98.7,71,,38.07,,,not_scanned,,,,,,,-6.15,REDUCE / AVOID NEW,0.0
+2026-12-10,LLY,1407.68994140625,55.14,1139.91,True,50.0,45,,34.68,,,not_scanned,,,,,,,1.3,HOLD / NEUTRAL,0.0
+2026-12-10,LIN,519.9600219726562,55.67,500.63,True,50.0,43,,22.37,,,not_scanned,,,,,,,1.42,HOLD / NEUTRAL,0.0
+2026-12-10,LYV,193.5500030517578,68.87,171.25,True,94.7,7,,29.64,,,not_scanned,,,,,,,-0.0,HOLD / NEUTRAL,0.0
+2026-12-10,LMT,621.8099975585938,69.48,565.55,True,85.5,63,,27.63,,,not_scanned,,,,,,,-2.62,HOLD / NEUTRAL,0.0
+2026-12-10,L,109.08000183105469,44.53,109.86,False,53.9,56,,27.38,,,not_scanned,,,,,,,-1.67,HOLD / NEUTRAL,0.0
+2026-12-10,LOW,235.14999389648438,66.09,219.51,True,72.4,64,,30.03,,,not_scanned,,,,,,,-1.63,HOLD / NEUTRAL,0.0
+2026-12-10,LULU,99.63999938964844,33.93,123.47,False,22.4,88,,64.05,,,not_scanned,,,,,,,-1.07,HOLD / NEUTRAL,0.0
+2026-12-10,LITE,582.6199951171875,53.36,812.8,False,63.2,100,,139.89,,,not_scanned,,,,,,,-5.05,REDUCE / AVOID NEW,0.0
+2026-12-10,MTB,200.52999877929688,30.31,223.74,False,25.0,89,,33.03,,,not_scanned,,,,,,,-1.34,HOLD / NEUTRAL,0.0
+2026-12-10,MPC,365.8999938964844,45.24,316.65,True,36.8,83,,44.07,,,not_scanned,,,,,,,0.08,HOLD / NEUTRAL,0.0
+2026-12-10,MAR,426.3299865722656,50.35,368.03,True,32.9,64,,30.86,,,not_scanned,,,,,,,1.53,HOLD / NEUTRAL,0.0
+2026-12-10,MRSH,213.1699981689453,62.58,181.11,True,61.8,84,,29.02,,,not_scanned,,,,,,,-1.98,HOLD / NEUTRAL,0.0
+2026-12-10,MLM,554.1699829101562,63.51,557.39,False,82.9,63,,30.53,,,not_scanned,,,,,,,-4.41,REDUCE / AVOID NEW,0.0
+2026-12-10,MRVL,153.8800048828125,53.72,192.62,False,71.1,79,,79.32,,,not_scanned,,,,,,,-4.42,REDUCE / AVOID NEW,0.0
+2026-12-10,MAS,85.36000061035156,54.22,72.68,True,50.0,74,,35.72,,,not_scanned,,,,,,,-0.44,HOLD / NEUTRAL,0.0
+2026-12-10,MA,676.7000122070312,68.08,552.68,True,67.1,66,,24.66,,,not_scanned,,,,,,,-1.33,HOLD / NEUTRAL,0.0
+2026-12-10,MKC,48.16999816894531,58.66,50.87,False,80.3,78,,32.74,,,not_scanned,,,,,,,-5.1,REDUCE / AVOID NEW,0.0
+2026-12-10,MCD,282.29998779296875,60.42,277.43,True,63.2,68,,22.06,,,not_scanned,,,,,,,-1.13,HOLD / NEUTRAL,0.0
+2026-12-10,MRK,141.91000366210938,58.05,130.46,True,78.9,56,,29.43,,,not_scanned,,,,,,,-1.67,HOLD / NEUTRAL,0.0
+2026-12-10,META,651.1699829101562,57.74,627.3,True,68.4,78,,42.09,,,not_scanned,,,,,,,-2.15,HOLD / NEUTRAL,0.0
+2026-12-10,MET,99.05000305175781,47.14,88.8,True,27.6,97,,33.63,,,not_scanned,,,,,,,-0.02,HOLD / NEUTRAL,0.0
+2026-12-10,MTD,1712.699951171875,45.89,1379.83,True,28.9,,,,,,not_scanned,,,,,,,2.69,HOLD / NEUTRAL,0.0
+2026-12-10,MGM,33.29999923706055,47.34,38.81,False,65.8,58,,40.38,,,not_scanned,,,,,,,-2.74,HOLD / NEUTRAL,0.0
+2026-12-10,MCHP,60.90999984741211,51.51,77.75,False,68.4,81,,58.54,,,not_scanned,,,,,,,-4.33,REDUCE / AVOID NEW,0.0
+2026-12-10,MU,739.0800170898438,52.47,789.57,False,67.1,88,,87.29,,,not_scanned,,,,,,,-4.64,REDUCE / AVOID NEW,0.0
+2026-12-10,MAA,115.33000183105469,49.55,126.79,False,73.7,46,,23.31,,,not_scanned,,,,,,,-2.66,HOLD / NEUTRAL,0.0
+2026-12-10,MRNA,250.36000061035156,73.22,112.17,True,86.8,82,,87.09,,,not_scanned,,,,,,,-3.86,REDUCE / AVOID NEW,0.0
+2026-12-10,MDLZ,66.5,49.47,61.39,True,40.8,4,,18.21,,,not_scanned,,,,,,,4.49,BUY,1.0
+2026-12-10,MPWR,1357.800048828125,52.14,1339.51,True,64.5,75,,54.76,,,not_scanned,,,,,,,-1.66,HOLD / NEUTRAL,0.0
+2026-12-10,MNST,44.099998474121094,44.73,43.62,True,59.2,58,,29.45,,,not_scanned,,,,,,,-0.22,HOLD / NEUTRAL,0.0
+2026-12-10,MCO,498.4599914550781,60.72,469.18,True,64.5,66,,27.67,,,not_scanned,,,,,,,-1.12,HOLD / NEUTRAL,0.0
+2026-12-10,MS,168.44000244140625,35.38,194.24,False,46.1,80,,33.49,,,not_scanned,,,,,,,-2.48,HOLD / NEUTRAL,0.0
+2026-12-10,MOS,21.06999969482422,57.16,22.86,False,63.2,76,,48.26,,,not_scanned,,,,,,,-3.61,REDUCE / AVOID NEW,0.0
+2026-12-10,MSI,550.510009765625,68.91,454.42,True,63.2,33,,25.31,,,not_scanned,,,,,,,0.96,HOLD / NEUTRAL,0.0
+2026-12-10,MSCI,662.5599975585938,61.53,584.2,True,63.2,40,,25.68,,,not_scanned,,,,,,,0.54,HOLD / NEUTRAL,0.0
+2026-12-10,NDAQ,115.95999908447266,76.69,93.18,True,76.3,68,,27.7,,,not_scanned,,,,,,,-2.18,HOLD / NEUTRAL,0.0
+2026-12-10,NTAP,180.82000732421875,54.7,160.11,True,69.7,90,,56.77,,,not_scanned,,,,,,,-2.97,HOLD / NEUTRAL,0.0
+2026-12-10,NFLX,59.939998626708984,50.44,78.81,False,80.3,78,,39.48,,,not_scanned,,,,,,,-5.1,REDUCE / AVOID NEW,0.0
+2026-12-10,NEM,114.58000183105469,62.38,111.03,True,89.5,69,,45.71,,,not_scanned,,,,,,,-3.3,REDUCE / AVOID NEW,0.0
+2026-12-10,NWSA,26.940000534057617,58.86,27.15,False,69.7,92,,37.5,,,not_scanned,,,,,,,-5.09,REDUCE / AVOID NEW,0.0
+2026-12-10,NWS,30.40999984741211,61.31,30.59,False,71.1,54,,35.64,,,not_scanned,,,,,,,-2.93,HOLD / NEUTRAL,0.0
+2026-12-10,NEE,84.91000366210938,50.74,86.89,False,57.9,10,,22.69,,,not_scanned,,,,,,,0.76,HOLD / NEUTRAL,0.0
+2026-12-10,NKE,35.25,46.04,42.42,False,64.5,95,,56.95,,,not_scanned,,,,,,,-4.85,REDUCE / AVOID NEW,0.0
+2026-12-10,NI,44.61000061035156,43.78,44.93,False,31.6,55,,22.21,,,not_scanned,,,,,,,0.17,HOLD / NEUTRAL,0.0
+2026-12-10,NDSN,331.4700012207031,56.59,300.71,True,59.2,90,,35.98,,,not_scanned,,,,,,,-2.13,HOLD / NEUTRAL,0.0
+2026-12-10,NSC,329.7699890136719,56.14,318.81,True,64.5,82,,30.04,,,not_scanned,,,,,,,-2.08,HOLD / NEUTRAL,0.0
+2026-12-10,NTRS,158.2899932861328,34.51,168.6,False,26.3,89,,34.68,,,not_scanned,,,,,,,-1.44,HOLD / NEUTRAL,0.0
+2026-12-10,NOC,572.1300048828125,66.39,572.23,False,77.6,58,,26.97,,,not_scanned,,,,,,,-3.69,REDUCE / AVOID NEW,0.0
+2026-12-10,NCLH,19.06999969482422,57.36,18.08,True,60.5,43,,49.85,,,not_scanned,,,,,,,0.58,HOLD / NEUTRAL,0.0
+2026-12-10,NRG,101.44999694824219,58.62,126.7,False,93.4,89,,55.97,,,not_scanned,,,,,,,-6.81,REDUCE / AVOID NEW,0.0
+2026-12-10,NUE,266.2200012207031,60.04,234.17,True,77.6,86,,40.94,,,not_scanned,,,,,,,-3.36,REDUCE / AVOID NEW,0.0
+2026-12-10,NVDA,132.82000732421875,42.3,200.87,False,47.4,93,,66.66,,,not_scanned,,,,,,,-3.37,REDUCE / AVOID NEW,0.0
+2026-12-10,NVR,5565.14990234375,47.84,6288.43,False,57.9,,,,,,not_scanned,,,,,,,-1.63,HOLD / NEUTRAL,0.0
+2026-12-10,NXPI,262.05999755859375,53.1,249.86,True,59.2,81,,49.96,,,not_scanned,,,,,,,-1.59,HOLD / NEUTRAL,0.0
+2026-12-10,ORLY,91.13999938964844,43.17,90.02,True,30.3,66,,29.06,,,not_scanned,,,,,,,1.62,HOLD / NEUTRAL,0.0
+2026-12-10,OXY,54.400001525878906,55.0,57.39,False,59.2,28,,30.7,,,not_scanned,,,,,,,-0.42,HOLD / NEUTRAL,0.0
+2026-12-10,OKTA,208.55999755859375,54.14,139.49,True,60.9,85,,69.16,,,not_scanned,,,,,,,-1.97,HOLD / NEUTRAL,0.0
+2026-12-10,ODFL,177.13999938964844,52.44,200.07,False,69.7,5,,31.87,,,not_scanned,,,,,,,0.12,HOLD / NEUTRAL,0.0
+2026-12-10,OMC,94.73999786376953,68.34,80.1,True,76.3,36,,27.64,,,not_scanned,,,,,,,-0.27,HOLD / NEUTRAL,0.0
+2026-12-10,ON,64.48999786376953,46.93,82.72,False,61.8,81,,68.09,,,not_scanned,,,,,,,-3.8,REDUCE / AVOID NEW,0.0
+2026-12-10,OKE,93.20999908447266,66.98,89.79,True,89.5,30,,26.44,,,not_scanned,,,,,,,-0.96,HOLD / NEUTRAL,0.0
+2026-12-10,ORCL,99.3499984741211,38.41,150.21,False,23.7,98,,89.38,,,not_scanned,,,,,,,-1.77,HOLD / NEUTRAL,0.0
+2026-12-10,PCAR,110.87000274658203,63.99,117.68,False,100.0,99,,42.74,,,not_scanned,,,,,,,-7.93,STRONG AVOID / EXIT,0.0
+2026-12-10,PKG,245.3000030517578,52.7,231.83,True,68.4,51,,30.29,,,not_scanned,,,,,,,-0.53,HOLD / NEUTRAL,0.0
+2026-12-10,PLTR,188.41000366210938,70.29,156.4,True,84.2,39,,53.64,,,not_scanned,,,,,,,-1.08,HOLD / NEUTRAL,0.0
+2026-12-10,PANW,455.8699951171875,76.37,296.68,True,94.7,95,,65.46,,,not_scanned,,,,,,,-5.27,REDUCE / AVOID NEW,0.0
+2026-12-10,PH,965.9000244140625,60.77,944.44,True,94.7,88,,32.26,,,not_scanned,,,,,,,-4.85,REDUCE / AVOID NEW,0.0
+2026-12-10,PAYX,115.41000366210938,54.83,105.58,True,51.3,85,,34.77,,,not_scanned,,,,,,,-1.2,HOLD / NEUTRAL,0.0
+2026-12-10,PYPL,56.810001373291016,46.26,51.39,True,31.6,23,,32.58,,,not_scanned,,,,,,,4.09,BUY,1.0
+2026-12-10,PNR,70.52999877929688,58.64,71.77,False,67.1,92,,40.15,,,not_scanned,,,,,,,-4.88,REDUCE / AVOID NEW,0.0
+2026-12-10,PEP,136.4600067138672,34.5,143.7,False,28.9,72,,23.94,,,not_scanned,,,,,,,-0.63,HOLD / NEUTRAL,0.0
+2026-12-10,PFE,28.3700008392334,53.92,27.1,True,50.0,92,,28.42,,,not_scanned,,,,,,,-1.51,HOLD / NEUTRAL,0.0
+2026-12-10,PCG,14.329999923706055,66.85,15.9,False,81.6,70,,39.73,,,not_scanned,,,,,,,-4.73,REDUCE / AVOID NEW,0.0
+2026-12-10,PM,187.47000122070312,43.01,183.57,True,23.7,52,,26.09,,,not_scanned,,,,,,,2.98,HOLD / NEUTRAL,0.0
+2026-12-10,PSX,249.6699981689453,56.93,212.65,True,52.6,79,,38.35,,,not_scanned,,,,,,,-0.94,HOLD / NEUTRAL,0.0
+2026-12-10,PNW,101.55999755859375,38.25,101.65,False,36.8,84,,25.63,,,not_scanned,,,,,,,-1.98,HOLD / NEUTRAL,0.0
+2026-12-10,PNC,207.9499969482422,31.23,228.17,False,26.3,93,,32.51,,,not_scanned,,,,,,,-1.68,HOLD / NEUTRAL,0.0
+2026-12-10,PPG,123.13999938964844,50.93,112.76,True,56.6,63,,30.21,,,not_scanned,,,,,,,-0.31,HOLD / NEUTRAL,0.0
+2026-12-10,PPL,34.7400016784668,44.51,35.94,False,47.4,18,,17.83,,,not_scanned,,,,,,,1.12,HOLD / NEUTRAL,0.0
+2026-12-10,PFG,107.47000122070312,42.49,105.96,True,47.4,95,,37.77,,,not_scanned,,,,,,,-1.49,HOLD / NEUTRAL,0.0
+2026-12-10,PG,176.52999877929688,71.02,151.09,True,85.5,68,,20.82,,,not_scanned,,,,,,,-2.92,HOLD / NEUTRAL,0.0
+2026-12-10,PGR,230.86000061035156,53.62,212.9,True,40.8,50,,27.84,,,not_scanned,,,,,,,1.74,HOLD / NEUTRAL,0.0
+2026-12-10,PLD,127.30000305175781,58.5,136.93,False,92.1,16,,22.76,,,not_scanned,,,,,,,-2.33,HOLD / NEUTRAL,0.0
+2026-12-10,PTC,196.85000610351562,59.77,152.24,True,43.4,99,,52.25,,,not_scanned,,,,,,,-1.41,HOLD / NEUTRAL,0.0
+2026-12-10,PEG,75.66000366210938,59.97,77.08,False,61.8,5,,19.05,,,not_scanned,,,,,,,0.75,HOLD / NEUTRAL,0.0
+2026-12-10,PSA,335.92999267578125,56.19,308.98,True,63.2,49,,24.65,,,not_scanned,,,,,,,0.0,HOLD / NEUTRAL,0.0
+2026-12-10,PHM,128.0500030517578,54.48,123.46,True,73.7,86,,41.75,,,not_scanned,,,,,,,-3.05,REDUCE / AVOID NEW,0.0
+2026-12-10,Q,111.05000305175781,46.12,130.95,False,48.7,19,,52.43,,,not_scanned,,,,,,,0.96,HOLD / NEUTRAL,0.0
+2026-12-10,QCOM,160.97000122070312,50.75,172.05,False,53.9,83,,54.03,,,not_scanned,,,,,,,-3.29,REDUCE / AVOID NEW,0.0
+2026-12-10,PWR,640.3099975585938,55.71,640.6,False,68.4,95,,54.32,,,not_scanned,,,,,,,-5.17,REDUCE / AVOID NEW,0.0
+2026-12-10,DGX,269.9100036621094,66.21,221.28,True,63.2,74,,28.23,,,not_scanned,,,,,,,-1.49,HOLD / NEUTRAL,0.0
+2026-12-10,RL,391.9200134277344,54.45,371.12,True,50.0,35,,36.68,,,not_scanned,,,,,,,1.9,HOLD / NEUTRAL,0.0
+2026-12-10,RJF,158.5399932861328,42.64,159.87,False,42.1,79,,31.82,,,not_scanned,,,,,,,-2.1,HOLD / NEUTRAL,0.0
+2026-12-10,RDDT,96.29000091552734,54.27,148.97,False,86.8,29,,66.37,,,not_scanned,,,,,,,-2.69,HOLD / NEUTRAL,0.0
+2026-12-10,O,59.29999923706055,56.62,61.11,False,67.1,72,,17.83,,,not_scanned,,,,,,,-3.69,REDUCE / AVOID NEW,0.0
+2026-12-10,REG,75.30000305175781,50.67,76.87,False,68.4,19,,19.13,,,not_scanned,,,,,,,-0.62,HOLD / NEUTRAL,0.0
+2026-12-10,REGN,1052.010009765625,73.29,764.53,True,86.8,56,,36.44,,,not_scanned,,,,,,,-2.3,HOLD / NEUTRAL,0.0
+2026-12-10,RSG,249.4499969482422,50.55,221.01,True,26.3,44,,22.5,,,not_scanned,,,,,,,3.26,BUY,1.0
+2026-12-10,RMD,238.1699981689453,44.05,222.16,True,35.5,22,,31.69,,,not_scanned,,,,,,,3.84,BUY,1.0
+2026-12-10,RVTY,151.5399932861328,48.75,118.44,True,21.1,73,,48.13,,,not_scanned,,,,,,,1.93,HOLD / NEUTRAL,0.0
+2026-12-10,HOOD,74.3499984741211,57.33,90.53,False,73.7,82,,76.28,,,not_scanned,,,,,,,-4.81,REDUCE / AVOID NEW,0.0
+2026-12-10,ROK,399.30999755859375,51.45,425.31,False,72.4,68,,36.43,,,not_scanned,,,,,,,-3.87,REDUCE / AVOID NEW,0.0
+2026-12-10,ROL,37.369998931884766,46.98,43.59,False,48.7,99,,42.34,,,not_scanned,,,,,,,-3.83,REDUCE / AVOID NEW,0.0
+2026-12-10,ROP,483.7300109863281,59.65,380.64,True,48.7,60,,31.98,,,not_scanned,,,,,,,0.51,HOLD / NEUTRAL,0.0
+2026-12-10,RCL,336.3299865722656,58.7,287.72,True,59.2,48,,41.04,,,not_scanned,,,,,,,0.38,HOLD / NEUTRAL,0.0
+2026-12-10,RTX,205.6199951171875,64.12,195.2,True,89.5,51,,25.63,,,not_scanned,,,,,,,-2.22,HOLD / NEUTRAL,0.0
+2026-12-10,SPGI,474.9700012207031,71.49,419.54,True,76.3,58,,25.83,,,not_scanned,,,,,,,-1.58,HOLD / NEUTRAL,0.0
+2026-12-10,CRM,174.77000427246094,36.76,197.81,False,44.7,66,,43.99,,,not_scanned,,,,,,,-1.53,HOLD / NEUTRAL,0.0
+2026-12-10,SNDK,93.41999816894531,48.07,161.51,False,57.3,85,,109.9,,,not_scanned,,,,,,,-3.68,REDUCE / AVOID NEW,0.0
+2026-12-10,SBAC,185.38999938964844,65.04,189.15,False,82.9,77,,34.41,,,not_scanned,,,,,,,-5.25,REDUCE / AVOID NEW,0.0
+2026-12-10,SLB,48.599998474121094,50.88,51.41,False,59.2,80,,37.85,,,not_scanned,,,,,,,-3.53,REDUCE / AVOID NEW,0.0
+2026-12-10,STX,537.9199829101562,52.6,710.12,False,73.7,96,,87.69,,,not_scanned,,,,,,,-5.65,REDUCE / AVOID NEW,0.0
+2026-12-10,SRE,82.18000030517578,73.87,88.17,False,90.8,29,,22.57,,,not_scanned,,,,,,,-3.01,REDUCE / AVOID NEW,0.0
+2026-12-10,NOW,83.9800033569336,35.21,112.32,False,35.5,81,,56.92,,,not_scanned,,,,,,,-1.7,HOLD / NEUTRAL,0.0
+2026-12-10,SHW,359.1400146484375,61.07,331.97,True,92.1,89,,31.71,,,not_scanned,,,,,,,-4.7,REDUCE / AVOID NEW,0.0
+2026-12-10,SPG,231.85000610351562,50.85,211.03,True,59.2,25,,20.74,,,not_scanned,,,,,,,1.76,HOLD / NEUTRAL,0.0
+2026-12-10,SKYD,6.449999809265137,43.38,9.53,False,78.6,60,,59.11,,,not_scanned,,,,,,,-3.89,REDUCE / AVOID NEW,0.0
+2026-12-10,SWKS,78.31999969482422,45.27,70.76,True,30.3,77,,55.25,,,not_scanned,,,,,,,0.96,HOLD / NEUTRAL,0.0
+2026-12-10,SJM,132.44000244140625,47.7,114.65,True,38.2,83,,29.32,,,not_scanned,,,,,,,-0.03,HOLD / NEUTRAL,0.0
+2026-12-10,SW,41.15999984741211,52.92,43.04,False,73.7,64,,40.98,,,not_scanned,,,,,,,-3.73,REDUCE / AVOID NEW,0.0
+2026-12-10,SNA,354.739990234375,42.75,378.58,False,63.2,85,,29.66,,,not_scanned,,,,,,,-4.15,REDUCE / AVOID NEW,0.0
+2026-12-10,SOLV,86.80999755859375,51.2,79.72,True,59.2,72,,36.81,,,not_scanned,,,,,,,-1.05,HOLD / NEUTRAL,0.0
+2026-12-10,SO,94.54000091552734,50.83,92.91,True,50.0,59,,19.54,,,not_scanned,,,,,,,0.46,HOLD / NEUTRAL,0.0
+2026-12-10,SWK,106.9800033569336,40.43,88.98,True,36.8,55,,36.96,,,not_scanned,,,,,,,1.76,HOLD / NEUTRAL,0.0
+2026-12-10,SBUX,108.08000183105469,46.52,101.48,True,40.8,34,,29.32,,,not_scanned,,,,,,,2.69,HOLD / NEUTRAL,0.0
+2026-12-10,STT,158.6199951171875,40.81,163.86,False,53.9,78,,32.68,,,not_scanned,,,,,,,-2.99,HOLD / NEUTRAL,0.0
+2026-12-10,STLD,225.1699981689453,51.64,229.09,False,69.7,83,,45.04,,,not_scanned,,,,,,,-4.55,REDUCE / AVOID NEW,0.0
+2026-12-10,STE,257.0400085449219,46.09,224.77,True,35.5,43,,31.95,,,not_scanned,,,,,,,2.58,HOLD / NEUTRAL,0.0
+2026-12-10,SYK,305.8500061035156,40.84,317.59,False,32.9,83,,32.4,,,not_scanned,,,,,,,-1.61,HOLD / NEUTRAL,0.0
+2026-12-10,SMCI,23.8700008392334,48.44,31.91,False,57.9,54,,84.74,,,not_scanned,,,,,,,-1.87,HOLD / NEUTRAL,0.0
+2026-12-10,SNPS,457.3299865722656,55.43,440.21,True,71.1,100,,70.55,,,not_scanned,,,,,,,-3.68,REDUCE / AVOID NEW,0.0
+2026-12-10,SYY,80.13999938964844,57.1,79.79,True,67.1,61,,22.77,,,not_scanned,,,,,,,-1.03,HOLD / NEUTRAL,0.0
+2026-12-10,TMUS,163.14999389648438,48.49,182.43,False,50.0,83,,33.91,,,not_scanned,,,,,,,-2.98,HOLD / NEUTRAL,0.0
+2026-12-10,TTWO,240.50999450683594,68.4,220.36,True,98.7,68,,44.16,,,not_scanned,,,,,,,-3.97,REDUCE / AVOID NEW,0.0
+2026-12-10,TPR,126.37000274658203,47.32,135.62,False,53.9,50,,41.75,,,not_scanned,,,,,,,-1.31,HOLD / NEUTRAL,0.0
+2026-12-10,TRGP,312.5899963378906,64.68,270.89,True,77.6,37,,32.14,,,not_scanned,,,,,,,-0.43,HOLD / NEUTRAL,0.0
+2026-12-10,TGT,171.77000427246094,58.66,141.57,True,63.2,37,,33.28,,,not_scanned,,,,,,,0.72,HOLD / NEUTRAL,0.0
+2026-12-10,TEL,210.02000427246094,48.44,210.79,False,42.1,82,,41.77,,,not_scanned,,,,,,,-2.28,HOLD / NEUTRAL,0.0
+2026-12-10,TDY,663.47998046875,59.94,634.86,True,75.0,,,,,,not_scanned,,,,,,,-1.0,HOLD / NEUTRAL,0.0
+2026-12-10,TER,228.66000366210938,48.17,344.32,False,71.1,91,,83.99,,,not_scanned,,,,,,,-5.14,REDUCE / AVOID NEW,0.0
+2026-12-10,TXN,284.5199890136719,47.75,269.97,True,44.7,87,,49.51,,,not_scanned,,,,,,,-0.79,HOLD / NEUTRAL,0.0
+2026-12-10,TPL,274.6499938964844,43.24,387.22,False,53.9,24,,44.99,,,not_scanned,,,,,,,0.24,HOLD / NEUTRAL,0.0
+2026-12-10,TXT,82.33999633789062,48.27,86.79,False,69.7,98,,41.53,,,not_scanned,,,,,,,-5.45,REDUCE / AVOID NEW,0.0
+2026-12-10,TMO,696.4000244140625,51.23,568.81,True,28.9,51,,29.94,,,not_scanned,,,,,,,2.63,HOLD / NEUTRAL,0.0
+2026-12-10,TJX,137.61000061035156,44.22,149.08,False,44.7,80,,26.52,,,not_scanned,,,,,,,-2.37,HOLD / NEUTRAL,0.0
+2026-12-10,TKO,213.27999877929688,74.4,191.87,True,98.7,16,,31.79,,,not_scanned,,,,,,,-0.86,HOLD / NEUTRAL,0.0
+2026-12-10,TT,413.260009765625,51.49,452.18,False,68.4,89,,36.12,,,not_scanned,,,,,,,-4.81,REDUCE / AVOID NEW,0.0
+2026-12-10,TDG,1277.989990234375,67.61,1204.12,True,94.7,98,,43.8,,,not_scanned,,,,,,,-5.45,REDUCE / AVOID NEW,0.0
+2026-12-10,TRV,406.1600036621094,65.24,344.93,True,78.9,61,,25.51,,,not_scanned,,,,,,,-1.97,HOLD / NEUTRAL,0.0
+2026-12-10,TRMB,54.459999084472656,52.17,59.08,False,51.3,49,,35.02,,,not_scanned,,,,,,,-1.04,HOLD / NEUTRAL,0.0
+2026-12-10,TFC,44.45000076293945,31.41,48.98,False,25.0,69,,27.68,,,not_scanned,,,,,,,-0.14,HOLD / NEUTRAL,0.0
+2026-12-10,TWLO,180.9199981689453,39.49,199.23,False,78.6,68,,60.19,,,not_scanned,,,,,,,-4.37,REDUCE / AVOID NEW,0.0
+2026-12-10,TYL,422.3800048828125,59.91,342.92,True,46.1,33,,35.02,,,not_scanned,,,,,,,2.33,HOLD / NEUTRAL,0.0
+2026-12-10,TSN,62.61000061035156,42.1,59.4,True,31.6,64,,26.85,,,not_scanned,,,,,,,1.63,HOLD / NEUTRAL,0.0
+2026-12-10,USB,55.369998931884766,35.46,58.25,False,27.6,88,,30.37,,,not_scanned,,,,,,,-1.48,HOLD / NEUTRAL,0.0
+2026-12-10,UDR,36.45000076293945,53.86,36.66,False,63.2,58,,24.05,,,not_scanned,,,,,,,-2.54,HOLD / NEUTRAL,0.0
+2026-12-10,ULTA,657.9600219726562,52.99,549.33,True,40.8,95,,55.32,,,not_scanned,,,,,,,-0.96,HOLD / NEUTRAL,0.0
+2026-12-10,UNP,293.04998779296875,40.63,277.45,True,35.5,84,,27.47,,,not_scanned,,,,,,,0.12,HOLD / NEUTRAL,0.0
+2026-12-10,UAL,106.31999969482422,48.32,107.87,False,59.2,36,,48.22,,,not_scanned,,,,,,,-0.9,HOLD / NEUTRAL,0.0
+2026-12-10,UPS,113.80000305175781,56.01,104.55,True,56.6,43,,26.88,,,not_scanned,,,,,,,0.89,HOLD / NEUTRAL,0.0
+2026-12-10,URI,1168.469970703125,59.03,1000.66,True,78.9,31,,32.21,,,not_scanned,,,,,,,-0.17,HOLD / NEUTRAL,0.0
+2026-12-10,UNH,359.67999267578125,56.28,372.79,False,80.3,75,,37.85,,,not_scanned,,,,,,,-4.92,REDUCE / AVOID NEW,0.0
+2026-12-10,VLO,347.55999755859375,52.9,307.36,True,42.1,87,,47.75,,,not_scanned,,,,,,,-0.58,HOLD / NEUTRAL,0.0
+2026-12-10,VEEV,276.2200012207031,49.23,221.24,True,36.8,57,,41.96,,,not_scanned,,,,,,,1.64,HOLD / NEUTRAL,0.0
+2026-12-10,VTR,88.79000091552734,52.74,87.57,True,57.9,55,,24.9,,,not_scanned,,,,,,,0.07,HOLD / NEUTRAL,0.0
+2026-12-10,VLTO,118.30999755859375,51.52,95.91,True,28.9,87,,36.05,,,not_scanned,,,,,,,0.47,HOLD / NEUTRAL,0.0
+2026-12-10,VRSN,327.25,65.17,282.76,True,78.9,72,,33.47,,,not_scanned,,,,,,,-2.63,HOLD / NEUTRAL,0.0
+2026-12-10,VRSK,208.5500030517578,57.42,187.17,True,51.3,77,,38.91,,,not_scanned,,,,,,,-0.72,HOLD / NEUTRAL,0.0
+2026-12-10,VZ,48.400001525878906,67.12,47.11,True,75.0,77,,23.68,,,not_scanned,,,,,,,-2.62,HOLD / NEUTRAL,0.0
+2026-12-10,VRTX,541.0700073242188,51.37,488.85,True,46.1,85,,37.82,,,not_scanned,,,,,,,-0.78,HOLD / NEUTRAL,0.0
+2026-12-10,VRT,185.02999877929688,46.49,268.83,False,63.2,75,,70.49,,,not_scanned,,,,,,,-3.55,REDUCE / AVOID NEW,0.0
+2026-12-10,VICI,24.31999969482422,48.69,26.39,False,65.8,35,,17.87,,,not_scanned,,,,,,,-1.37,HOLD / NEUTRAL,0.0
+2026-12-10,V,439.7200012207031,68.58,355.62,True,75.0,72,,24.43,,,not_scanned,,,,,,,-2.32,HOLD / NEUTRAL,0.0
+2026-12-10,VST,137.0399932861328,61.79,149.05,False,86.8,15,,49.92,,,not_scanned,,,,,,,-1.85,HOLD / NEUTRAL,0.0
+2026-12-10,VMRK,65.5,62.13,64.27,True,84.2,47,,21.91,,,not_scanned,,,,,,,-1.56,HOLD / NEUTRAL,0.0
+2026-12-10,VMC,290.6300048828125,57.4,276.97,True,65.8,71,,32.8,,,not_scanned,,,,,,,-1.52,HOLD / NEUTRAL,0.0
+2026-12-10,VYLR,70.62000274658203,52.61,71.52,False,81.8,7,,31.27,,,not_scanned,,,,,,,-0.97,HOLD / NEUTRAL,0.0
+2026-12-10,WRB,76.5,47.35,70.27,True,28.9,91,,31.22,,,not_scanned,,,,,,,0.23,HOLD / NEUTRAL,0.0
+2026-12-10,GWW,1462.239990234375,52.99,1281.1,True,52.6,92,,29.43,,,not_scanned,,,,,,,-1.72,HOLD / NEUTRAL,0.0
+2026-12-10,WAB,293.20001220703125,51.71,274.57,True,59.2,74,,32.43,,,not_scanned,,,,,,,-1.17,HOLD / NEUTRAL,0.0
+2026-12-10,WMT,126.22000122070312,46.95,119.01,True,25.0,45,,25.2,,,not_scanned,,,,,,,3.3,BUY,1.0
+2026-12-10,DIS,133.1699981689453,74.16,105.42,True,92.1,11,,23.03,,,not_scanned,,,,,,,-0.03,HOLD / NEUTRAL,0.0
+2026-12-10,WM,244.16000366210938,55.97,227.02,True,53.9,60,,21.64,,,not_scanned,,,,,,,0.09,HOLD / NEUTRAL,0.0
+2026-12-10,WAT,475.30999755859375,54.62,383.51,True,46.1,45,,33.65,,,not_scanned,,,,,,,1.61,HOLD / NEUTRAL,0.0
+2026-12-10,WEC,118.08999633789062,53.41,112.32,True,53.9,98,,28.84,,,not_scanned,,,,,,,-2.19,HOLD / NEUTRAL,0.0
+2026-12-10,WFC,79.37000274658203,42.48,82.72,False,40.8,70,,30.53,,,not_scanned,,,,,,,-1.46,HOLD / NEUTRAL,0.0
+2026-12-10,WELL,252.41000366210938,56.69,225.37,True,60.5,83,,28.0,,,not_scanned,,,,,,,-1.82,HOLD / NEUTRAL,0.0
+2026-12-10,WDC,315.1199951171875,55.65,423.85,False,96.1,74,,79.07,,,not_scanned,,,,,,,-6.13,REDUCE / AVOID NEW,0.0
+2026-12-10,WY,20.639999389648438,57.7,22.88,False,76.3,92,,32.22,,,not_scanned,,,,,,,-5.62,REDUCE / AVOID NEW,0.0
+2026-12-10,WMB,73.33999633789062,70.63,72.55,True,100.0,58,,27.46,,,not_scanned,,,,,,,-3.48,REDUCE / AVOID NEW,0.0
+2026-12-10,WTW,355.5899963378906,69.98,300.77,True,78.9,69,,32.31,,,not_scanned,,,,,,,-2.45,HOLD / NEUTRAL,0.0
+2026-12-10,WDAY,172.24000549316406,44.16,158.25,True,40.8,69,,50.77,,,not_scanned,,,,,,,0.6,HOLD / NEUTRAL,0.0
+2026-12-10,WYNN,84.63999938964844,53.27,94.42,False,72.4,57,,39.59,,,not_scanned,,,,,,,-3.21,REDUCE / AVOID NEW,0.0
+2026-12-10,XEL,79.29000091552734,42.41,78.65,True,34.2,5,,16.84,,,not_scanned,,,,,,,4.96,BUY,1.0
+2026-12-10,XYL,99.16999816894531,66.28,112.06,False,90.8,92,,33.89,,,not_scanned,,,,,,,-6.78,REDUCE / AVOID NEW,0.0
+2026-12-10,YUM,169.13999938964844,69.27,154.07,True,73.7,81,,26.41,,,not_scanned,,,,,,,-2.75,HOLD / NEUTRAL,0.0
+2026-12-10,ZBRA,323.6300048828125,52.66,290.47,True,65.8,72,,48.03,,,not_scanned,,,,,,,-1.58,HOLD / NEUTRAL,0.0
+2026-12-10,ZBH,107.11000061035156,58.43,93.61,True,65.8,84,,35.32,,,not_scanned,,,,,,,-2.3,HOLD / NEUTRAL,0.0
+2026-12-10,ZTS,83.37999725341797,44.82,87.66,False,34.2,61,,34.67,,,not_scanned,,,,,,,-0.39,HOLD / NEUTRAL,0.0
