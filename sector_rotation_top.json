@@ -6,175 +6,175 @@
   "note": "LEADING/IMPROVING = money flowing TOWARD (outperforming SPY and gaining, or still lagging but starting to gain). WEAKENING/LAGGING = money flowing AWAY FROM. Ranked by rs_momentum, most inflow-like first.",
   "ranked": [
     {
-      "ticker": "XLK",
-      "label": "Technology",
-      "quadrant": "IMPROVING",
-      "rs_now": 98.42,
-      "rs_momentum": 8.4,
-      "return_21d": -3.17
-    },
-    {
       "ticker": "XLE",
       "label": "Energy",
       "quadrant": "LEADING",
-      "rs_now": 103.06,
-      "rs_momentum": 8.01,
-      "return_21d": 1.4
+      "rs_now": 103.22,
+      "rs_momentum": 11.09,
+      "return_21d": 1.69
     },
     {
-      "ticker": "EEM",
-      "label": "Emerging Market Equities",
+      "ticker": "XLK",
+      "label": "Technology",
+      "quadrant": "IMPROVING",
+      "rs_now": 98.31,
+      "rs_momentum": 4.01,
+      "return_21d": -3.15
+    },
+    {
+      "ticker": "XLV",
+      "label": "Healthcare",
       "quadrant": "LEADING",
-      "rs_now": 101.61,
-      "rs_momentum": 1.59,
-      "return_21d": -0.03
+      "rs_now": 101.67,
+      "rs_momentum": 1.67,
+      "return_21d": 0.16
     },
     {
       "ticker": "XLI",
       "label": "Industrials",
       "quadrant": "LEADING",
-      "rs_now": 104.42,
-      "rs_momentum": 1.41,
-      "return_21d": 2.73
+      "rs_now": 104.07,
+      "rs_momentum": 0.21,
+      "return_21d": 2.52
     },
     {
-      "ticker": "IWM",
-      "label": "Small Caps (Russell 2000)",
+      "ticker": "XLP",
+      "label": "Consumer Staples",
       "quadrant": "LEADING",
-      "rs_now": 101.82,
-      "rs_momentum": 0.69,
-      "return_21d": 0.17
+      "rs_now": 103.65,
+      "rs_momentum": 0.14,
+      "return_21d": 2.11
     },
     {
-      "ticker": "GLD",
-      "label": "Gold",
+      "ticker": "TLT",
+      "label": "Long-Term US Treasuries (20yr+)",
       "quadrant": "LAGGING",
-      "rs_now": 93.76,
-      "rs_momentum": -0.83,
-      "return_21d": -7.75
+      "rs_now": 99.6,
+      "rs_momentum": -0.21,
+      "return_21d": -1.88
+    },
+    {
+      "ticker": "XLB",
+      "label": "Materials",
+      "quadrant": "LAGGING",
+      "rs_now": 99.91,
+      "rs_momentum": -0.33,
+      "return_21d": -1.58
     },
     {
       "ticker": "XLU",
       "label": "Utilities",
       "quadrant": "WEAKENING",
-      "rs_now": 103.66,
-      "rs_momentum": -2.33,
-      "return_21d": 1.99
-    },
-    {
-      "ticker": "UUP",
-      "label": "US Dollar Index",
-      "quadrant": "WEAKENING",
-      "rs_now": 105.19,
-      "rs_momentum": -2.63,
-      "return_21d": 3.49
-    },
-    {
-      "ticker": "XLV",
-      "label": "Healthcare",
-      "quadrant": "WEAKENING",
-      "rs_now": 101.88,
-      "rs_momentum": -2.67,
-      "return_21d": 0.23
-    },
-    {
-      "ticker": "XLB",
-      "label": "Materials",
-      "quadrant": "WEAKENING",
-      "rs_now": 100.46,
-      "rs_momentum": -3.13,
-      "return_21d": -1.17
+      "rs_now": 102.9,
+      "rs_momentum": -0.44,
+      "return_21d": 1.37
     },
     {
       "ticker": "HYG",
       "label": "High-Yield Credit",
       "quadrant": "WEAKENING",
       "rs_now": 100.17,
-      "rs_momentum": -3.5,
-      "return_21d": -1.45
+      "rs_momentum": -0.52,
+      "return_21d": -1.32
     },
     {
-      "ticker": "TLT",
-      "label": "Long-Term US Treasuries (20yr+)",
+      "ticker": "IWM",
+      "label": "Small Caps (Russell 2000)",
       "quadrant": "WEAKENING",
-      "rs_now": 100.03,
-      "rs_momentum": -4.97,
-      "return_21d": -1.59
+      "rs_now": 100.33,
+      "rs_momentum": -0.53,
+      "return_21d": -1.16
+    },
+    {
+      "ticker": "UUP",
+      "label": "US Dollar Index",
+      "quadrant": "WEAKENING",
+      "rs_now": 104.37,
+      "rs_momentum": -1.1,
+      "return_21d": 2.81
+    },
+    {
+      "ticker": "GLD",
+      "label": "Gold",
+      "quadrant": "LAGGING",
+      "rs_now": 93.9,
+      "rs_momentum": -1.12,
+      "return_21d": -7.49
+    },
+    {
+      "ticker": "EEM",
+      "label": "Emerging Market Equities",
+      "quadrant": "LAGGING",
+      "rs_now": 99.95,
+      "rs_momentum": -1.26,
+      "return_21d": -1.53
     },
     {
       "ticker": "XLRE",
       "label": "Real Estate",
       "quadrant": "WEAKENING",
-      "rs_now": 101.39,
-      "rs_momentum": -5.12,
-      "return_21d": -0.25
+      "rs_now": 101.67,
+      "rs_momentum": -1.51,
+      "return_21d": 0.16
     },
     {
       "ticker": "XLF",
       "label": "Financials",
-      "quadrant": "LAGGING",
-      "rs_now": 99.43,
-      "rs_momentum": -5.41,
-      "return_21d": -2.17
-    },
-    {
-      "ticker": "XLP",
-      "label": "Consumer Staples",
       "quadrant": "WEAKENING",
-      "rs_now": 102.98,
-      "rs_momentum": -5.6,
-      "return_21d": 1.32
+      "rs_now": 100.11,
+      "rs_momentum": -2.75,
+      "return_21d": -1.38
     },
     {
       "ticker": "XLC",
       "label": "Communication Services",
       "quadrant": "WEAKENING",
-      "rs_now": 107.07,
-      "rs_momentum": -6.25,
-      "return_21d": 5.34
+      "rs_now": 108.27,
+      "rs_momentum": -5.23,
+      "return_21d": 6.66
     },
     {
       "ticker": "XLY",
       "label": "Consumer Discretionary",
       "quadrant": "WEAKENING",
-      "rs_now": 101.38,
-      "rs_momentum": -7.29,
-      "return_21d": -0.26
+      "rs_now": 101.17,
+      "rs_momentum": -6.43,
+      "return_21d": -0.33
     },
     {
       "ticker": "BTC-USD",
       "label": "Bitcoin",
       "quadrant": "LAGGING",
-      "rs_now": 59.41,
-      "rs_momentum": -18.7,
-      "return_21d": -43.59
+      "rs_now": 63.45,
+      "rs_momentum": -16.91,
+      "return_21d": -37.58
     }
   ],
   "by_quadrant": {
     "LEADING": [
       "XLE",
-      "EEM",
+      "XLV",
       "XLI",
-      "IWM"
+      "XLP"
     ],
     "IMPROVING": [
       "XLK"
     ],
     "WEAKENING": [
       "XLU",
-      "UUP",
-      "XLV",
-      "XLB",
       "HYG",
-      "TLT",
+      "IWM",
+      "UUP",
       "XLRE",
-      "XLP",
+      "XLF",
       "XLC",
       "XLY"
     ],
     "LAGGING": [
+      "TLT",
+      "XLB",
       "GLD",
-      "XLF",
+      "EEM",
       "BTC-USD"
     ],
     "unknown": []
