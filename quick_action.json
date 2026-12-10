@@ -2,7 +2,7 @@
  "date": "2026-12-10",
  "action": "BUY ZONE: SINGLE BUY",
  "tone": "green",
- "headline": "SPY is 9.4% below its 2026-10-06 high. Normal-correction plan: one buy. The buy zone opened at -8% (716.76) on 2026-11-19. History: one buy at -8% returned a median +15.6% over 12 months (12/17 positive), usually after about -9% more first. Switch to the 3-buy deep-drop plan only if SPY closes below 655.32 (5% under the 2026-11-20 first-oversold close of 689.81): that second leg came in 5/5 drops of 20%+ since 1995 and 0/9 mild corrections.",
+ "headline": "SPY is 9.7% below its 2026-10-06 high. Normal-correction plan: one buy. The buy zone opened at -8% (716.76) on 2026-11-19. History: one buy at -8% returned a median +15.6% over 12 months (12/17 positive), usually after about -9% more first. Switch to the 3-buy deep-drop plan only if SPY closes below 655.32 (5% under the 2026-11-20 first-oversold close of 689.81): that second leg came in 5/5 drops of 20%+ since 1995 and 0/9 mild corrections.",
  "confirmations": 0,
  "confirmations_total": 5,
  "checks": [
@@ -30,12 +30,12 @@
  "reasons": [
   {
    "label": "Signal",
-   "text": "Hold",
-   "tone": "blue"
+   "text": "Caution",
+   "tone": "amber"
   },
   {
    "label": "From high",
-   "text": "SPY -9.4% vs 779.09 (2026-10-06)",
+   "text": "SPY -9.7% vs 779.09 (2026-10-06)",
    "tone": "green"
   },
   {
@@ -45,17 +45,17 @@
   },
   {
    "label": "Credit",
-   "text": "calm (HYG -0.3% in 5 days)",
+   "text": "calm (HYG -0.5% in 5 days)",
    "tone": "green"
   },
   {
    "label": "Fear",
-   "text": "VIX 26.3, backwardation day 1",
+   "text": "VIX 26.2, backwardation day 1",
    "tone": "red"
   },
   {
    "label": "RSI",
-   "text": "RSI(14) 36.6; first oversold 2026-11-20 at 689.81 (low since 689.81; typical retest zone ~659)",
+   "text": "RSI(14) 35.7; first oversold 2026-11-20 at 689.81 (low since 689.81; typical retest zone ~659)",
    "tone": "amber"
   },
   {
@@ -65,12 +65,12 @@
   },
   {
    "label": "Yield curve",
-   "text": "Bear Flattener (yields rising, 2y faster: the Fed is tightening). 2y 4.78%, 10y 4.92%, spread +0.14; 20d change 2y +0.22, 10y +0.04. Since 2010, SPY in this regime: median +3.3% over 120d with a 10%+ drop 32% of the time (all days: +6.7%, 21%). CURVE CAUTION ON (bear flattener (Fed tightening)): use half size for new adds, especially TQQQ. Not a sell signal",
-   "tone": "amber"
+   "text": "Bull Flattener (yields falling, 10y faster: growth fears, flight to safety). 2y 4.78%, 10y 4.93%, spread +0.15; 20d change 2y +0.05, 10y -0.05. Since 2010, SPY in this regime: median +7.4% over 120d with a 10%+ drop 20% of the time (all days: +6.7%, 21%). Curve caution off",
+   "tone": "gray"
   },
   {
    "label": "TQQQ",
-   "text": "entry zone open since 2026-11-20 (QQQ 608.45, -19.9%); past entries returned a median +150% in 12 months (3/5 positive). Stop adding if QQQ closes below 547.61 (10% under the entry). Curve caution is ON: half size",
+   "text": "entry zone open since 2026-11-20 (QQQ 608.45, -19.9%); past entries returned a median +150% in 12 months (3/5 positive). Stop adding if QQQ closes below 547.61 (10% under the entry)",
    "tone": "green"
   }
  ],
@@ -78,8 +78,8 @@
  "ladder": {
   "ath": 779.09,
   "ath_date": "2026-10-06",
-  "last": 706.21,
-  "drawdown_pct": -9.4,
+  "last": 703.5,
+  "drawdown_pct": -9.7,
   "tiers": [
    {
     "tier": -8,
@@ -106,7 +106,7 @@
    "date": "2026-11-20",
    "close": 689.81
   },
-  "ma50": 750.15,
+  "ma50": 750.09,
   "study": {
    "n_completed": 17,
    "single_buy": {
@@ -304,7 +304,7 @@
   }
  },
  "rsi_oversold": {
-  "rsi": 36.6,
+  "rsi": 35.7,
   "first_oversold_date": "2026-11-20",
   "first_oversold_close": 689.81,
   "vix_over_30": true,
@@ -319,8 +319,8 @@
  "tqqq": {
   "qqq_ath": 759.66,
   "qqq_ath_date": "2026-10-06",
-  "qqq_last": 635.06,
-  "qqq_dd_pct": -16.4,
+  "qqq_last": 632.6,
+  "qqq_dd_pct": -16.7,
   "trigger_level": 607.73,
   "entry_date": "2026-11-20",
   "status": "ZONE OPEN",
@@ -337,29 +337,29 @@
   "guard_hit": null
  },
  "yield_curve": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "y2": 4.78,
-  "y10": 4.92,
-  "spread": 0.14,
-  "chg2": 0.22,
-  "chg10": 0.04,
-  "regime": "BEAR FLATTENER",
-  "meaning": "yields rising, 2y faster: the Fed is tightening",
+  "y10": 4.93,
+  "spread": 0.15,
+  "chg2": 0.05,
+  "chg10": -0.05,
+  "regime": "BULL FLATTENER",
+  "meaning": "yields falling, 10y faster: growth fears, flight to safety",
   "inverted": false,
   "hist_all": {
-   "n": 668,
-   "median_60d": 0.92,
-   "median_120d": 3.14,
-   "up_120d_pct": 66.6,
-   "drop10_120d_pct": 28.1,
-   "share_of_days_pct": 8.8
+   "n": 1095,
+   "median_60d": 3.48,
+   "median_120d": 6.81,
+   "up_120d_pct": 81.0,
+   "drop10_120d_pct": 22.2,
+   "share_of_days_pct": 14.2
   },
   "hist_2010": {
-   "n": 315,
-   "median_60d": 1.23,
-   "median_120d": 3.34,
-   "up_120d_pct": 65.1,
-   "drop10_120d_pct": 32.1
+   "n": 708,
+   "median_60d": 3.91,
+   "median_120d": 7.44,
+   "up_120d_pct": 82.8,
+   "drop10_120d_pct": 19.8
   },
   "base_2010": {
    "n": 4099,
@@ -368,19 +368,17 @@
    "up_120d_pct": 78.8,
    "drop10_120d_pct": 20.7
   },
-  "caution": true,
-  "caution_why": [
-   "bear flattener (Fed tightening)"
-  ],
-  "hyg_ief_20d_pct": -2.2
+  "caution": false,
+  "caution_why": [],
+  "hyg_ief_20d_pct": -2.43
  },
  "money_flow": {
   "date": "2026-12-10",
-  "score": -0.94,
-  "percentile": 9.2,
-  "score_20d_change": -0.44,
+  "score": -0.97,
+  "percentile": 8.6,
+  "score_20d_change": -0.47,
   "state": "RISK-OFF FLOWS",
-  "spy_vs_high_pct": -9.4,
+  "spy_vs_high_pct": -9.7,
   "risk_on_trigger_today": false,
   "last_risk_on_trigger": null,
   "pairs": [
@@ -389,52 +387,52 @@
     "name": "Junk vs Treasuries",
     "toward": "Treasuries",
     "risk_on": false,
-    "rel_60d_pct": -3.76,
-    "detail": "junk bonds lagged Treasuries by 3.8% over 60 days",
-    "z": -2.01
+    "rel_60d_pct": -3.99,
+    "detail": "junk bonds lagged Treasuries by 4.0% over 60 days",
+    "z": -2.12
    },
    {
     "key": "dollar_inverted",
     "name": "Dollar",
     "toward": "the dollar",
     "risk_on": false,
-    "rel_60d_pct": -5.93,
-    "detail": "dollar +6.3% over 60 days",
-    "z": -1.75
+    "rel_60d_pct": -6.18,
+    "detail": "dollar +6.6% over 60 days",
+    "z": -1.83
    },
    {
     "key": "stocks_vs_bonds",
     "name": "Stocks vs bonds",
     "toward": "bonds",
     "risk_on": false,
-    "rel_60d_pct": -7.02,
-    "detail": "stocks lagged bonds by 7.0% over 60 days",
-    "z": -1.69
+    "rel_60d_pct": -7.47,
+    "detail": "stocks lagged bonds by 7.5% over 60 days",
+    "z": -1.76
    },
    {
     "key": "cyclical_vs_defens",
     "name": "Cyclicals vs defensives",
     "toward": "defensive sectors",
     "risk_on": false,
-    "rel_60d_pct": -14.15,
-    "detail": "cyclicals/tech lagged defensive sectors by 14.1% over 60 days",
-    "z": -1.62
+    "rel_60d_pct": -14.28,
+    "detail": "cyclicals/tech lagged defensive sectors by 14.3% over 60 days",
+    "z": -1.63
    },
    {
     "key": "em_vs_us",
     "name": "EM vs US",
     "toward": "US stocks",
     "risk_on": false,
-    "rel_60d_pct": -7.13,
-    "detail": "emerging markets lagged US stocks by 7.1% over 60 days",
-    "z": -1.36
+    "rel_60d_pct": -7.04,
+    "detail": "emerging markets lagged US stocks by 7.0% over 60 days",
+    "z": -1.34
    },
    {
     "key": "small_vs_large",
     "name": "Small vs large caps",
     "toward": "large caps",
     "risk_on": false,
-    "rel_60d_pct": -0.28,
+    "rel_60d_pct": -0.29,
     "detail": "small caps lagged large caps by 0.3% over 60 days",
     "z": 0.08
    },
@@ -443,18 +441,18 @@
     "name": "Copper vs gold",
     "toward": "copper",
     "risk_on": true,
-    "rel_60d_pct": 1.13,
-    "detail": "copper beat gold by 1.1% over 60 days",
-    "z": 0.12
+    "rel_60d_pct": 1.34,
+    "detail": "copper beat gold by 1.3% over 60 days",
+    "z": 0.14
    },
    {
     "key": "stocks_vs_gold",
     "name": "Stocks vs gold",
     "toward": "stocks",
     "risk_on": true,
-    "rel_60d_pct": 7.93,
-    "detail": "stocks beat gold by 7.9% over 60 days",
-    "z": 0.66
+    "rel_60d_pct": 8.08,
+    "detail": "stocks beat gold by 8.1% over 60 days",
+    "z": 0.67
    }
   ],
   "history_for_this_quintile": {
@@ -489,9 +487,9 @@
   ]
  },
  "flow_10d_pct": {
-  "smh_spy": 0.15,
-  "rsp_spy": 0.15,
-  "defensive_cyclical": -0.74,
-  "hyg_ief": 0.07
+  "smh_spy": -0.29,
+  "rsp_spy": 0.23,
+  "defensive_cyclical": -0.58,
+  "hyg_ief": -0.16
  }
 }

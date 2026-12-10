@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T19:02:26+00:00",
+ "generated_at": "2026-12-10T23:03:09+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -9,15 +9,15 @@
    "ticker": "AAPL",
    "status": "no_shock",
    "date": "2026-12-10",
-   "day_pct": -2.6,
-   "five_day_pct": -1.0
+   "day_pct": -3.1,
+   "five_day_pct": -1.6
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
    "date": "2026-12-10",
-   "day_pct": -3.1,
-   "five_day_pct": -5.0
+   "day_pct": -3.6,
+   "five_day_pct": -5.5
   },
   "NVDA": {
    "ticker": "NVDA",
@@ -26,7 +26,7 @@
    "date": "2026-12-10",
    "drop_pct": -7.8,
    "excess_pct": -6.3,
-   "since_shock_pct": -8.9,
+   "since_shock_pct": -9.5,
    "score": 58,
    "band": 4,
    "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
@@ -62,22 +62,22 @@
    "ticker": "AMZN",
    "status": "no_shock",
    "date": "2026-12-10",
-   "day_pct": -2.8,
-   "five_day_pct": -3.3
+   "day_pct": -3.0,
+   "five_day_pct": -3.4
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
    "date": "2026-12-10",
-   "day_pct": -3.6,
-   "five_day_pct": -6.6
+   "day_pct": -3.7,
+   "five_day_pct": -6.8
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
    "date": "2026-12-10",
-   "day_pct": -0.9,
-   "five_day_pct": 2.9
+   "day_pct": -0.3,
+   "five_day_pct": 3.5
   },
   "TSLA": {
    "ticker": "TSLA",
@@ -86,7 +86,7 @@
    "date": "2026-12-10",
    "drop_pct": -10.4,
    "excess_pct": -9.4,
-   "since_shock_pct": -5.8,
+   "since_shock_pct": -5.5,
    "score": 59,
    "band": 4,
    "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
@@ -123,7 +123,7 @@
    "date": "2026-12-10",
    "drop_pct": -6.7,
    "excess_pct": -7.2,
-   "since_shock_pct": 3.9,
+   "since_shock_pct": 4.7,
    "score": 67,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -156,13 +156,52 @@
    }
   },
   {
+   "ticker": "CIEN",
+   "status": "shock",
+   "shock_date": "2026-12-10",
+   "date": "2026-12-10",
+   "drop_pct": -11.6,
+   "excess_pct": -8.7,
+   "since_shock_pct": 0.0,
+   "score": 66,
+   "band": 5,
+   "verdict": "BUYABLE NEWS DIP",
+   "tone": "green",
+   "hist_beat_spy_pct": 54.8,
+   "hist_median_excess_pct": 2.07,
+   "reasons": [
+    {
+     "sign": "+",
+     "text": "Market was also weak, so part of the drop isn't about the company"
+    },
+    {
+     "sign": "+",
+     "text": "Stock was already beaten down before the news (-21% over 60 days, -58% off its high)"
+    }
+   ],
+   "features": {
+    "drop_pct": -11.61,
+    "excess_pct": -8.678,
+    "spy_day_pct": -2.932,
+    "vol_ratio": 2.061,
+    "gap_pct": -6.528,
+    "close_loc": 0.196,
+    "pre60_pct": -20.961,
+    "above_200ma": 0,
+    "off_52w_high_pct": -57.855,
+    "spy_20d_pct": -7.411,
+    "spy_above_200ma": 0,
+    "vix": 26.23
+   }
+  },
+  {
    "ticker": "JKHY",
    "status": "shock",
    "shock_date": "2026-12-08",
    "date": "2026-12-10",
    "drop_pct": -6.5,
    "excess_pct": -6.9,
-   "since_shock_pct": -0.8,
+   "since_shock_pct": -0.3,
    "score": 63,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -234,13 +273,52 @@
    }
   },
   {
+   "ticker": "PFG",
+   "status": "shock",
+   "shock_date": "2026-12-10",
+   "date": "2026-12-10",
+   "drop_pct": -8.7,
+   "excess_pct": -5.8,
+   "since_shock_pct": 0.0,
+   "score": 61,
+   "band": 4,
+   "verdict": "LEANS BUYABLE",
+   "tone": "green",
+   "hist_beat_spy_pct": 48.3,
+   "hist_median_excess_pct": -0.64,
+   "reasons": [
+    {
+     "sign": "+",
+     "text": "Market was also weak, so part of the drop isn't about the company"
+    },
+    {
+     "sign": "+",
+     "text": "Most of the drop happened during the day, not as an overnight gap"
+    }
+   ],
+   "features": {
+    "drop_pct": -8.709,
+    "excess_pct": -5.777,
+    "spy_day_pct": -2.932,
+    "vol_ratio": 1.751,
+    "gap_pct": -1.275,
+    "close_loc": 0.019,
+    "pre60_pct": -9.208,
+    "above_200ma": 1,
+    "off_52w_high_pct": -9.316,
+    "spy_20d_pct": -7.411,
+    "spy_above_200ma": 0,
+    "vix": 26.23
+   }
+  },
+  {
    "ticker": "NTRS",
    "status": "shock",
    "shock_date": "2026-12-09",
    "date": "2026-12-10",
    "drop_pct": -6.5,
    "excess_pct": -6.5,
-   "since_shock_pct": -1.4,
+   "since_shock_pct": -1.5,
    "score": 59,
    "band": 4,
    "verdict": "LEANS BUYABLE",
