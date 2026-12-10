@@ -1,6 +1,6 @@
 {
-  "generated_from_rows": 493,
-  "unique_signal_days": 171,
+  "generated_from_rows": 496,
+  "unique_signal_days": 172,
   "note": "Directional only while sample sizes are small (this regime_signal system's history starts 2026-03-30) \u2014 treat hit_rate/avg_return_pct as exploratory until each bucket has a meaningful n, not statistical proof. Each bucket below carries its own 'confidence' tag for the same reason \u2014 read it before acting on a bucket's numbers.",
   "never_fired_live": [
     "CRISIS"
@@ -79,25 +79,25 @@
     },
     "HOLD": {
       "5": {
-        "n": 22,
-        "avg_return_pct": 0.27,
-        "hit_rate_pct": 40.9,
+        "n": 23,
+        "avg_return_pct": 0.18,
+        "hit_rate_pct": 39.1,
         "best_pct": 10.1,
         "worst_pct": -4.5,
         "confidence": "developing \u2014 directional, treat cautiously"
       },
       "10": {
-        "n": 17,
-        "avg_return_pct": 0.2,
-        "hit_rate_pct": 35.3,
+        "n": 18,
+        "avg_return_pct": 0.25,
+        "hit_rate_pct": 38.9,
         "best_pct": 13.87,
         "worst_pct": -5.58,
         "confidence": "developing \u2014 directional, treat cautiously"
       },
       "20": {
-        "n": 13,
-        "avg_return_pct": -1.1,
-        "hit_rate_pct": 23.1,
+        "n": 14,
+        "avg_return_pct": -1.35,
+        "hit_rate_pct": 21.4,
         "best_pct": 15.44,
         "worst_pct": -6.87,
         "confidence": "developing \u2014 directional, treat cautiously"
