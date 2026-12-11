@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T23:03:09+00:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T19:03:33+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -8,85 +8,53 @@
   "AAPL": {
    "ticker": "AAPL",
    "status": "no_shock",
-   "date": "2026-12-10",
-   "day_pct": -3.1,
-   "five_day_pct": -1.6
+   "date": "2026-12-11",
+   "day_pct": -0.2,
+   "five_day_pct": -1.4
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
-   "date": "2026-12-10",
-   "day_pct": -3.6,
-   "five_day_pct": -5.5
+   "date": "2026-12-11",
+   "day_pct": -0.1,
+   "five_day_pct": -1.9
   },
   "NVDA": {
    "ticker": "NVDA",
-   "status": "shock",
-   "shock_date": "2026-12-04",
-   "date": "2026-12-10",
-   "drop_pct": -7.8,
-   "excess_pct": -6.3,
-   "since_shock_pct": -9.5,
-   "score": 58,
-   "band": 4,
-   "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
-   "tone": "green",
-   "hist_beat_spy_pct": 56.5,
-   "hist_median_excess_pct": 0.99,
-   "reasons": [
-    {
-     "sign": "+",
-     "text": "Market was also weak, so part of the drop isn't about the company"
-    },
-    {
-     "sign": "+",
-     "text": "Stock was already beaten down before the news (-33% over 60 days, -37% off its high)"
-    }
-   ],
-   "features": {
-    "drop_pct": -7.81,
-    "excess_pct": -6.309,
-    "spy_day_pct": -1.502,
-    "vol_ratio": 1.611,
-    "gap_pct": -6.987,
-    "close_loc": 0.493,
-    "pre60_pct": -32.682,
-    "above_200ma": 0,
-    "off_52w_high_pct": -37.063,
-    "spy_20d_pct": -0.671,
-    "spy_above_200ma": 0,
-    "vix": 21.67
-   }
+   "status": "no_shock",
+   "date": "2026-12-11",
+   "day_pct": 1.9,
+   "five_day_pct": -7.8
   },
   "AMZN": {
    "ticker": "AMZN",
    "status": "no_shock",
-   "date": "2026-12-10",
-   "day_pct": -3.0,
-   "five_day_pct": -3.4
+   "date": "2026-12-11",
+   "day_pct": 1.1,
+   "five_day_pct": -0.7
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
-   "date": "2026-12-10",
-   "day_pct": -3.7,
-   "five_day_pct": -6.8
+   "date": "2026-12-11",
+   "day_pct": -1.6,
+   "five_day_pct": -6.2
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
-   "date": "2026-12-10",
-   "day_pct": -0.3,
-   "five_day_pct": 3.5
+   "date": "2026-12-11",
+   "day_pct": 5.1,
+   "five_day_pct": 9.1
   },
   "TSLA": {
    "ticker": "TSLA",
    "status": "shock",
    "shock_date": "2026-12-07",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "drop_pct": -10.4,
    "excess_pct": -9.4,
-   "since_shock_pct": -5.5,
+   "since_shock_pct": -4.6,
    "score": 59,
    "band": 4,
    "verdict": "MAG 7 NEWS DIP: HISTORICALLY BUYABLE",
@@ -120,10 +88,10 @@
    "ticker": "AZO",
    "status": "shock",
    "shock_date": "2026-12-08",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "drop_pct": -6.7,
    "excess_pct": -7.2,
-   "since_shock_pct": 4.7,
+   "since_shock_pct": 5.4,
    "score": 67,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -159,10 +127,10 @@
    "ticker": "CIEN",
    "status": "shock",
    "shock_date": "2026-12-10",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "drop_pct": -11.6,
    "excess_pct": -8.7,
-   "since_shock_pct": 0.0,
+   "since_shock_pct": 1.4,
    "score": 66,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -183,7 +151,7 @@
     "drop_pct": -11.61,
     "excess_pct": -8.678,
     "spy_day_pct": -2.932,
-    "vol_ratio": 2.061,
+    "vol_ratio": 2.063,
     "gap_pct": -6.528,
     "close_loc": 0.196,
     "pre60_pct": -20.961,
@@ -198,10 +166,10 @@
    "ticker": "JKHY",
    "status": "shock",
    "shock_date": "2026-12-08",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "drop_pct": -6.5,
    "excess_pct": -6.9,
-   "since_shock_pct": -0.3,
+   "since_shock_pct": -4.9,
    "score": 63,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -234,52 +202,13 @@
    }
   },
   {
-   "ticker": "ORCL",
-   "status": "shock",
-   "shock_date": "2026-12-04",
-   "date": "2026-12-10",
-   "drop_pct": -9.4,
-   "excess_pct": -7.9,
-   "since_shock_pct": -0.8,
-   "score": 61,
-   "band": 5,
-   "verdict": "BUYABLE NEWS DIP",
-   "tone": "green",
-   "hist_beat_spy_pct": 54.8,
-   "hist_median_excess_pct": 2.07,
-   "reasons": [
-    {
-     "sign": "+",
-     "text": "Market was also weak, so part of the drop isn't about the company"
-    },
-    {
-     "sign": "+",
-     "text": "Stock was already beaten down before the news (-33% over 60 days, -57% off its high)"
-    }
-   ],
-   "features": {
-    "drop_pct": -9.444,
-    "excess_pct": -7.942,
-    "spy_day_pct": -1.502,
-    "vol_ratio": 1.632,
-    "gap_pct": -5.767,
-    "close_loc": 0.147,
-    "pre60_pct": -33.373,
-    "above_200ma": 0,
-    "off_52w_high_pct": -56.603,
-    "spy_20d_pct": -0.671,
-    "spy_above_200ma": 0,
-    "vix": 21.67
-   }
-  },
-  {
    "ticker": "PFG",
    "status": "shock",
    "shock_date": "2026-12-10",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "drop_pct": -8.7,
    "excess_pct": -5.8,
-   "since_shock_pct": 0.0,
+   "since_shock_pct": -5.4,
    "score": 61,
    "band": 4,
    "verdict": "LEANS BUYABLE",
@@ -302,7 +231,7 @@
     "spy_day_pct": -2.932,
     "vol_ratio": 1.751,
     "gap_pct": -1.275,
-    "close_loc": 0.019,
+    "close_loc": 0.018,
     "pre60_pct": -9.208,
     "above_200ma": 1,
     "off_52w_high_pct": -9.316,
@@ -315,10 +244,10 @@
    "ticker": "NTRS",
    "status": "shock",
    "shock_date": "2026-12-09",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "drop_pct": -6.5,
    "excess_pct": -6.5,
-   "since_shock_pct": -1.5,
+   "since_shock_pct": -1.6,
    "score": 59,
    "band": 4,
    "verdict": "LEANS BUYABLE",
