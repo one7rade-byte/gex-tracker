@@ -95,9 +95,18 @@ P10. [TESTED 2026-12-09 — inconclusive, no code change; see WEEKLY_RESEARCH_LO
     RSI<30 close: MAE20 -8.36 vs -3.55, P(MAE20<=-5) 75% vs 31% (n=8 vs 13; DEF worse MAE in 4/4 definitions) but fwd60 still
     +4.56 (75% hit); all the extra risk is pre-2010 (2018+ DEF 2/2 winners, live 11-20 +5.57% 10d). Waiting for DEF to clear
     costs ~3% with no median MAE help. Current "don't add in size / retest likely" wording is supported; keep it.
-P9. (new 2026-11-14) Backwardation >=3d (T2) was the most cost-efficient DEFEND trigger 2007+ (CAGR 8.83->8.66,
-    max DD -56.5->-47.3, 4 switches/yr) while credit5d (T1) cost 2.6pp CAGR for ~no DD help. Test tiering DEFEND by
-    trigger (T2/T4 = de-risk; T1/T3 alone = no-adds only) and whether T1 needs a level filter (HYG below 50d MA).
+P9. [TESTED 2026-12-12 — REJECTED as proposed, no code change; see WEEKLY_RESEARCH_LOG.md] Tiering stress flags. T4 (regime
+    DEFENSIVE) is not a de-risk flag: 2018+ fwd20 +4.08, P(-10%/60d) 5.2% vs 13.8% base; cash-on-T4 2018+ CAGR 12.93->6.09,
+    max DD worse. T1 50dMA filter backwards (87% of T1 days already below; above-MA days worse, n=34). Confirmed the current
+    rule: T2 "no adds until contango" halves MAE (2007+ -5.42 -> -2.71) for ~0 return (+1.90 -> +1.87), all 3 eras.
+    T2 50% trim ~free but its DD gain rests on 3 events (2008-09, 2011-07, 2020-02) -> not proposed.
+    Hypothesis to re-check ~mid-2027: 2018+ credit/flow flags WITHOUT backwardation came before more downside (fwd20 -0.04
+    vs +0.98, P(-10%/60d) 25.6% vs 13.8%, 25 eps, 2022-heavy) while T2/T4 days bounced; in 2007-09 it was the reverse.
+P11. (new 2026-12-12) RSI definition mismatch. regime_log spy_rsi (gex_tracker spy_rsi_14) is a simple-average RSI14; quick_action
+    uses Wilder smoothing. On 12-11 they read 57.3 vs 36.8 (the SMA jumped when the 11-20 loss left the 14-day window). The
+    STRONG_BUY RSI leg (<50, PR #9 <40) and the deep backtests (P8c, P10) use the SMA version, so the gate is consistent with
+    its tests, but the dashboard shows two different RSIs. Test: rerun the P8(c) RSI<40 split with Wilder RSI14. If the
+    result holds or improves, switch both to one definition (PR); if not, at least label them.
 
 ## General backlog (from earlier runs)
 1. COT (CFTC) positioning as a leading indicator for NQ/ES/gold futures [needs cftc.gov allowlisted]

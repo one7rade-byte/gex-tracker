@@ -1,5 +1,80 @@
 # Weekly Research Log
 
+## 2026-12-12 — P9: tier the stress flags by trigger (backwardation / regime = de-risk; credit / flow = no-adds only)
+
+**VERDICT: REJECTED as proposed. No code change, no PR.** The proposed tiering puts the wrong triggers in the "de-risk" tier. T4 (regime DEFENSIVE/CRISIS) days have had the best forward returns of any stress flag since 2018 (fwd20 +4.08%, P(−10% in 60d) 5.2% vs 13.8% base), and going to cash on T4 cut 2018+ CAGR from 12.93% to 6.09% while max drawdown got *worse* (−34.1 → −35.9). The T1 level filter (count credit breaking only when HYG is below its 50d MA) also fails: 87% of T1 days are already below the 50d MA, and the few above it were the *worse* ones (20d 47.1% / −1.88%, n=34 days, 12 episodes, mostly 2007-09). **What the test does support is the rule already on main:** "no new adds while VIX is in backwardation 3+ days, add once contango is back" roughly halves drawdown for almost no return cost, in all three eras. Nothing to wire in; current quick_action.py (NO RUSH on any of T1-T4) stays as it is.
+
+**Data and method** (`research/p9_defend_tiering.py`; output `research/p9_defend_tiering_output.txt`, `p9_defend_tiering_results.json`):
+- flow_history.csv 2007-04-11..2026-12-11 (4,951 days); regime from deep_history_backtest_log.csv (ends 2026-08-21), so anything using T4 stops there. HYG and SPY are raw closes (no dividends), same as live.
+- Triggers copy quick_action.py on main as of today, which already has the P0b 2-day persistence: **T1** HYG 5d ≤ −1.5% today and yesterday; **T2** VIX/VIX3M > 1 for ≥ 3 closes; **T3** flow red (HYG/IEF 10d ≤ −1% & def/cyc 10d ≥ +3%) today and yesterday; **T4** regime DEFENSIVE/CRISIS. "Alone" = no other trigger on. TIER1 = T2∪T4 (proposed de-risk). TIER2_only = T1∪T3 with neither T2 nor T4.
+- Three tests, all fixed before running: (1) day-level fwd20/fwd60, MAE20, P(MAE20 ≤ −5), P(−10% within 60d); (2) "no adds" test per episode (runs ≤ 5d apart merged): buy at the start close vs the first close after it clears, common endpoint = clear + 20d; (3) cash or 50% trim overlays while a trigger is on (decided at close, applied next day, no costs, no cash yield).
+
+**1. Day level (20d / 60d / drawdown):**
+
+| Era | Set | days (eps) | fwd20 (hit) | fwd60 | MAE20 | P(MAE20 ≤ −5) | P(−10% in 60d) |
+|---|---|---|---|---|---|---|---|
+| 2007+ | base | 4951 | +0.76 (65.0%) | +2.29 | −2.72 | 17.8% | 15.0% |
+| 2007+ | TIER1 (T2∪T4) | 542 (38) | +1.78 (66.2%) | +4.42 | −4.93 | 32.3% | 27.9% |
+| 2007+ | TIER2_only (T1/T3 alone) | 261 (72) | +1.09 (62.5%) | +3.58 | −2.95 | 24.9% | 17.6% |
+| 2007-09 | TIER1 | 226 (8) | −0.21 (59.3%) | −0.14 | −7.01 | 42.0% | 49.1% |
+| 2007-09 | TIER2_only | 51 (12) | +1.07 (54.9%) | +0.78 | −3.43 | 33.3% | 23.5% |
+| 2010-17 | TIER1 | 65 (11) | +2.61 (63.1%) | +5.94 | −3.15 | 33.8% | 6.2% |
+| 2010-17 | TIER2_only | 120 (35) | +1.93 (68.3%) | +4.98 | −2.13 | 13.3% | 9.2% |
+| 2018+ | base | 2249 | +0.98 (66.1%) | +3.08 | −2.66 | 17.8% | 13.8% |
+| 2018+ | TIER1 | 251 (19) | **+3.35 (73.3%)** | +8.14 | −3.53 | 23.1% | 14.3% |
+| 2018+ | TIER2_only | 90 (25) | **−0.04 (58.9%)** | +3.31 | −3.78 | 35.6% | 25.6% |
+| 2018+ | T2 | 107 (13) | +4.35 (75.5%) | +12.08 | −4.89 | 30.4% | 28.4% |
+| 2018+ | T3 | 111 (25) | −0.18 (55.6%) | +5.88 | −5.25 | 41.6% | 30.7% |
+| 2018+ | T4 | 173 (10) | +4.08 (75.7%) | +7.92 | −2.50 | 19.7% | 5.2% |
+| 2018+ | T1_alone | 23 (10) | −1.43 (47.8%) | +0.84 | −4.89 | 52.2% | 43.5% |
+
+The tiers flip by era. In 2007-09 the T2/T4 days were the dangerous ones (49.1% chance of another −10% within 60d). Since 2018 it's the reverse: T2/T4 days are the panic itself and have bounced (fwd20 +3.35%), while credit/flow flags firing *without* backwardation came before more downside (fwd20 −0.04% vs +0.98% base, P(−10% in 60d) 25.6% vs 13.8%). With 25 episodes, about half from 2022, that is a hypothesis, not a rule.
+
+**T1 level filter:** T1 below the 50d MA = 231 of 265 days, practically the same set as T1 (2007+ fwd20 +2.18 vs +1.66, P(−10% in 60d) 22.1% vs 25.3%). Above the 50d MA: 34 days, 47.1% / −1.88%, P(−10% in 60d) 47.1%. Most of those are 2007-10 and 2009-01, plus 2022-08-22; in 2010-17 n=3 days, in 2018+ n=7. So the filter would drop the riskier subset, the opposite of what was intended. Against the 200d MA, T1 *above* it looked benign (42 days, 85.7% / +4.33%, 0% P(MAE20 ≤ −5)), but there are 0 such days since 2018. Raw-price HYG drifts down over time, so "above its 200d MA" gets rarer. Not usable.
+
+**2. "No adds until it clears" (episode level; end return early → late, MAE early → late):**
+
+| Trigger | Era | eps | ret early → late | MAE early → late | P(MAE ≤ −10) early → late | late better |
+|---|---|---|---|---|---|---|
+| **T2** | 2007+ | 37 | +1.90 → +1.87 | **−5.42 → −2.71** | 18.9 → 8.1% | 29.7% |
+| T2 | 2007-09 | 10 | −2.33 → −1.31 | −9.07 → −4.78 | 30.0 → 10.0% | 30.0% |
+| T2 | 2010-17 | 12 | +3.75 → +3.46 | −2.31 → −1.40 | 8.3 → 0.0% | 25.0% |
+| T2 | 2018+ | 15 | +3.25 → +2.73 | −5.49 → −2.38 | 20.0 → 13.3% | 33.3% |
+| T4 | 2007+ | 17 | +5.32 → +3.89 (med +7.89 → +3.85) | −4.62 → −1.56 | 17.6 → 0.0% | 29.4% |
+| T1 | 2018+ | 23 | +2.05 → +1.96 | −5.24 → −3.81 | 21.7 → 13.0% | 34.8% |
+| T3 | 2018+ | 25 | +0.62 → +1.48 | −5.56 → −4.36 | 24.0 → 12.0% (but P(MAE ≤ −5) 32 → 40%) | 40.0% |
+| TIER2_only | 2007+ | 85 | +1.59 → +1.28 | −3.09 → −2.78 | 7.1 → 4.7% | 37.6% |
+| TIER2_only | 2018+ | 29 | +0.53 → +0.01 | −4.18 → −4.20 | 17.2 → 10.3% (P(MAE ≤ −5) 31 → 41%) | 31.0% |
+
+- **T2 is the cleanest "don't be first" rule in the system.** Waiting for contango cuts average MAE in half in every era and costs 0.03pp on average 2007+ (+1.02 better in 2007-09, −0.29 in 2010-17, −0.52 in 2018+). The median late entry is +1.16% above the early one, so "a bit late" has a real cost, but it buys a lot less pain. That fits Simon's philosophy.
+- T4 waiting also cuts MAE (−4.62 → −1.56), but it gives up the most (median 20d +7.89 → +3.85). In practice, a T4 day is usually also a buy-ladder day, and the ladder overrides NO RUSH in quick_action.
+- T1/T3 without T2/T4: waiting barely helps (MAE −3.09 → −2.78 2007+, no help 2018+) and costs ~0.3–0.5pp. The 2018+ tail gets worse after they clear, because the drop often comes after the flag. As "no adds" flags they are weak, but also nearly free, and since 2018 their day-level fwd20 is below base. Keeping them as NO RUSH does no harm. Upgrading them to a trim isn't supported (next section).
+
+**3. De-risk overlays** (CAGR B&H → rule, max DD B&H → rule):
+
+| Rule | 2007+ | 2010-17 | 2018+ |
+|---|---|---|---|
+| T2 cash | 8.42 → 8.16, −56.5 → −47.3 | 11.32 → 10.75, −19.4 → −17.1 | 11.42 → 10.53, −34.1 → −25.4 |
+| T2 trim 50% | 8.42 → **8.51**, −56.5 → −50.9 | 11.32 → 11.09, −19.4 → −15.7 | 11.42 → 11.16, −34.1 → −25.4 |
+| T4 cash (to 08-21) | 9.03 → 5.82, −56.5 → −44.8 | 0 days | 12.93 → **6.09, −34.1 → −35.9** |
+| T2∪T4 cash (proposed tier) | 9.03 → 6.90, −56.5 → −45.5 | 11.32 → 10.47 | 12.93 → 9.31, −34.1 → −28.2 |
+| T1 cash | 8.42 → 5.66, −56.5 → −50.7 | 11.32 → 7.22, DD worse (−21.7) | 11.42 → 9.27, −34.1 → −22.9 |
+| T3 trim 50% | 8.42 → 8.27, −56.5 → −53.7 | 11.32 → 10.46, DD −19.9 | 11.42 → 11.52, −34.1 → −26.3 |
+
+A 50% trim on T2 is close to free (−0.23 to +0.09pp CAGR per era) and lowers max DD in every era. But each era's DD gain comes from one event: 2008-09-15, 2011-07-29 and 2020-02-26. In 31 T2 episodes, 20 had a positive fwd20. Simon's buy-low rule is "never exit into a drop", and the 2025-04-04 and 2026-03-30 T2 starts were followed by +11.5% / +12.6% in 20d. A trim rule built on 3 tail events isn't a validated setup, so I'm not proposing one. T4 as a de-risk tier is clearly wrong.
+
+**Failure cases:** T2 starts that ran into much more downside: 2008-09-15 (fwd20 −15.60, MAE60 −37.17), 2009-02-03 (−14.34), 2011-07-29 (−8.78, MAE20 −13.20), 2018-12-10 (MAE20 −11.26), 2020-02-26 (−20.77, MAE −28.43), 2025-03-05 (MAE60 −14.85). T1/T3-alone early entries that failed: 2022-04-06 (−12.0), 2022-06-07 (−8.4, MAE −12.0), 2022-08-22 (−11.0), 2015-07-24 (−10.0), 2018-11-19 (−7.8, MAE −12.9), 2015-12-16 (−10.3).
+
+**Live T2 (n=1):** backwardation run 11-17..11-25, T2 on 11-19 (715.87) through 11-25, contango 11-27 (728.32). Measured to 12-11 (705.29): early −1.48%, MAE −3.64% (11-20 low 689.81); late −3.16%, MAE −3.41% (12-10). Here waiting cost 1.7pp and saved almost nothing. One event, but it is the counter-case. 12-10 had a 1-day backwardation (VIX/VIX3M 1.015) that cleared 12-11, so T2 is not on.
+
+**Caveats:** day-level rows overlap. Episode counts are small per era (T2 10/12/15). The overlay is a cash-switch upper bound, not what NO RUSH means. SPY is price-only. T4 is computed with gex=None and stops 2026-08-21, so the Nov-2026 DEFENSIVE day isn't in it. The 2018+ "TIER2_only is the dangerous one" result leans on 2022.
+
+**Live check (signal_performance_log.csv through 12-11; event tracking_log through 12-11):**
+- STRONG_BUY: 5d n=24, 66.7%, +0.59, worst −8.43 (11-13). 10d n=23, 56.5%, +0.61. **20d n=22, 59.1%, +0.28, worst −6.41.** Resolved since the last run: 11-10 20d −3.34, 11-13 20d −6.41. Every STRONG_BUY from 10-16 to 11-13 has now resolved 20d negative. The 12-04 STRONG_BUY (RSI 40.38) is 5d −3.18; it and 12-07 (RSI 42.72) would be BUY_WATCH under PR #9 (RSI<40). Consistent with P8(c).
+- BUY_WATCH: 20d n=31, 67.7%, +0.15, worst −10.05; 11-12 BUY_WATCH 20d −7.18.
+- Regime: 12-10 CAUTION (composite −2.4, 1-day backwardation, SPY 703.50, −10.07% from the high), 12-11 HOLD (composite 1.5). Event 2026-11-05: ESCALATING 3/6, stabilization 1/6. Ledger: H/I (RSI<30 / −10% from high, 690.43) +2.20%; A/G −3.91%; confirmation entries B/C/F −6.29%, D/E −7.10%. Waiting for confirmation is still the worst set of entries in this event.
+- **Contradiction / data issue:** regime_log spy_rsi jumped 45.24 → **57.33** on 12-11 while SPY rose only +0.25%, and Quick Action shows RSI 36.8. I checked: 57.33 is the correct simple-average RSI14 from flow_history closes. The jump happens because the large 11-20 loss dropped out of the 14-day window. quick_action uses a different (Wilder-type) RSI. The STRONG_BUY RSI leg (<50 today, <40 in PR #9) reads the simple-average one, so on days like 12-11 the two RSIs disagree by ~20 points around the gate. New backlog item P11.
+
 ## 2026-12-09 — P10: DEFENSIVE on the first post-shock RSI<30 day
 
 **VERDICT: inconclusive → no code change. Don't make DEFENSIVE block the buy, and don't override it either.** DEFENSIVE/CRISIS on the first post-shock RSI<30 close does mark a much rougher next month: MAE20 −8.36% vs −3.55%, P(MAE20 ≤ −5) 75% vs 31%, fwd20 −0.81% vs +2.43% (n=8 vs 13). The drawdown gap holds in all 4 definitions I tried. But the 60-day result is still positive (+4.56%, 75% hit), all of the extra risk comes from the 2001-02 and 2008-09 bear markets, and no waiting rule improves both return and drawdown. The 2018+ DEFENSIVE cases (2022-09-27, 2025-04-04, n=2) were both clean winners, and so was the live 11-20 case (+5.57% at 10d). Today's quick_action text for DEFENSIVE is "hold, but don't add in size yet", plus "a retest is likely" when the drawdown ladder is active. That fits the data, so it stays as it is. No PR.
