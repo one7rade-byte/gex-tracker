@@ -414,6 +414,38 @@ async function buildNewsDips(){
 }
 
 // ── Money flow card (money_flow.json): where is money moving across assets? ──
+const MC_URL='https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/macro_chain.json';
+async function buildMacroChain(){
+  const el=document.getElementById('macroChain');if(!el)return;
+  try{
+    const r=await fetch(MC_URL+'?t='+Date.now());if(!r.ok)return;
+    const d=await r.json();
+    const o=d.oil||{},rt=d.rate||{},p=d.positioning||{},lw=d.reaction_windows||{};
+    const toneOf=function(l){return /ALERT|SHOCK|DE-RISK|DEFEND/.test(l)?QA_TONE.red:/WATCH|PRESSURE|STRICTER/.test(l)?QA_TONE.amber:QA_TONE.green;};
+    const chip=function(label,level){const t=toneOf(level);return '<span style="display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;font-weight:600;background:'+t[0]+';color:'+t[1]+';margin-right:4px">'+qaEsc(label)+': '+qaEsc(level)+'</span>';};
+    const g=o.gauges||{};
+    const gaugeRows=Object.keys(g).map(function(k){const x=g[k];const on=x.turning;
+      return '<div style="display:flex;justify-content:space-between;font-size:12px;padding:3px 0;border-top:1px solid #eee">'+
+        '<span>'+(on?'🔴 ':on===false?'⚪ ':'… ')+qaEsc(x.label)+'</span>'+
+        '<span style="color:#888">'+(x.percentile==null?'no data':Math.round(x.percentile)+'th pct')+'</span></div>';}).join('');
+    const win=function(k,label){const w=lw[k];if(!w)return '';return '<div style="font-size:11px;color:#555">• '+label+': about '+qaEsc(w.median)+' ('+qaEsc((w.range||[]).join('–'))+') '+qaEsc(w.unit)+', n='+qaEsc(w.n)+'</div>';};
+    const dr=(d.derisk||[]).slice(0,8).map(function(x){return '<div style="font-size:12px;padding:2px 0">'+chip(x.ticker,x.flag)+'<span style="color:#666">'+qaEsc((x.which||[]).join(', ').replace(/_/g,' '))+'</span></div>';}).join('');
+    el.innerHTML='<div class="card" style="margin-bottom:12px">'+
+      '<div class="cl">Where money is moving · oil → rates → de-risk · '+qaEsc(d.date)+'</div>'+
+      '<div style="font-size:13px;margin:6px 0;line-height:1.45">'+qaEsc(p.flow_line)+'</div>'+
+      '<div style="margin:6px 0">'+chip('Oil',o.level||'?')+chip('Rate-hike risk',rt.level||'?')+'</div>'+
+      '<div style="font-size:13px;font-weight:600;color:'+toneOf(p.stance||'')[1]+';margin:6px 0">'+qaEsc(p.stance)+'</div>'+
+      '<div style="font-size:11px;color:#999;margin-top:8px">Oil gauges ('+qaEsc(o.count)+' of '+qaEsc(o.available)+' turning, alert at 3)</div>'+gaugeRows+
+      '<div style="font-size:11px;color:#555;margin-top:6px">2Y '+qaEsc(rt.y2)+'% ('+qaEsc(rt.y2_change_10d_bp)+'bp in 10 days) · '+qaEsc(rt.why)+'</div>'+
+      (dr?'<div style="font-size:11px;color:#999;margin-top:8px">Plateau / de-risk list</div>'+dr:'')+
+      '<div style="font-size:11px;color:#999;margin-top:8px">Typical reaction windows (from history)</div>'+
+        win('crude_up_to_gas','Crude up → pump prices up')+win('crude_down_to_gas','Crude down → pump prices down')+
+        win('market_prices_hike_ahead','Market prices a hike before the Fed moves')+win('hike_to_prime','Hike → prime rate')+
+        win('hike_to_savings_avg','Hike → average savings rate')+win('hike_to_12m_cd_avg','Hike → average 12-month CD')+
+        win('oil_alert_to_2y_plus_25bp','Oil alert → 2Y up 25bp')+
+      '<div style="margin-top:6px;font-size:9px;color:#aaa">'+qaEsc(p.status)+'. Rules frozen 2026-12-12. Not financial advice.</div></div>';
+  }catch(e){console.error('macro chain:',e);}
+}
 const MF_URL='https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/money_flow.json';
 async function buildMoneyFlow(){
   const el=document.getElementById('moneyFlow');if(!el)return;
@@ -1563,6 +1595,7 @@ function buildUI(data){
   document.getElementById('app').innerHTML=
     '<div id="quickAction"></div>'+
     '<div id="moneyFlow"></div>'+
+    '<div id="macroChain"></div>'+
     '<div id="newsDips"></div>'+
     '<div id="regimePanel"class="card" style="margin-bottom:12px"><div style="font-size:11px;color:#888;padding:8px">Loading regime analysis...</div></div>'+
     '<div class="sig '+info.cls+'"><div class="sig-title">'+info.label+'</div><div class="sig-body">'+info.body+'</div></div>'+
@@ -1678,6 +1711,7 @@ async function init(){
     buildQuickAction(data[data.length-1].d);
     buildNewsDips();
     buildMoneyFlow();
+    buildMacroChain();
     fetchRegime().then(function(regime){
       ALL_REGIME=regime;
       buildRegimePanel(regime);

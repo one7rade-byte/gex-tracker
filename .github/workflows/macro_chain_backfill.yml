@@ -1,0 +1,46 @@
+name: Macro chain backfill and studies
+# One-time (and occasional) run: builds oil_rates_history.csv back to 2004,
+# then runs the backtest and the reaction-time study. Manual trigger only.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Offline self-test
+        run: python -I test_macro_chain.py
+      - name: Backfill oil_rates_history.csv
+        run: python macro_chain.py --backfill
+      - name: Backtest the three tiers
+        continue-on-error: true
+        run: python macro_chain_backtest.py
+      - name: Reaction-time study
+        continue-on-error: true
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python lag_study.py
+      - name: Rebuild today's read with reaction windows
+        continue-on-error: true
+        run: python macro_chain.py --offline
+      - name: Commit
+        run: |
+          git config user.name "GEX Bot"
+          git config user.email "one7rade@gmail.com"
+          for f in oil_rates_history.csv macro_chain.json macro_chain_log.csv \
+                   macro_chain_backtest_summary.json macro_chain_backtest_daily.csv \
+                   lag_study_summary.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git diff --staged --quiet || git commit -m "Macro chain backfill $(date +'%Y-%m-%d')"
+          for i in 1 2 3; do
+            git fetch origin main && git rebase origin/main || git rebase --abort
+            git push && break
+            sleep $((i*10))
+          done

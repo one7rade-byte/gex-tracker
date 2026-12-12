@@ -399,6 +399,17 @@ def main():
                 main_msg = main_msg + "\n\n" + dq
     except Exception as e:
         print(f"  (dip quality skipped: {e})")
+    # Oil -> rates -> de-risk chain (macro_chain.json), same date guard.
+    try:
+        import macro_chain
+        with open(macro_chain.OUT_JSON, encoding="utf-8") as fh:
+            mc_date = json.load(fh).get("date")
+        if mc_date == gex.get("date"):
+            mc_lines = macro_chain.telegram_lines()
+            if mc_lines:
+                main_msg = main_msg + "\n\n" + mc_lines
+    except Exception as e:
+        print(f"  (macro chain skipped: {e})")
     send_telegram(main_msg)
 
     # Send deep analysis as second message
