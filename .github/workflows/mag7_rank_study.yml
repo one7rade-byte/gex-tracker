@@ -1,0 +1,27 @@
+name: Mag 7 Rank Study
+# Research only: runs on the research/mag7-rank branch, never on main.
+on:
+  push:
+    branches: [research/mag7-rank]
+    paths: [research/mag7_rank/mag7_rank_study.py, .github/workflows/mag7_rank_study.yml]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python research/mag7_rank/mag7_rank_study.py
+      - name: Commit results to the research branch
+        run: |
+          git config user.name "GEX Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/mag7_rank/*.json research/mag7_rank/*.csv
+          git diff --staged --quiet && exit 0
+          git commit -m "Mag 7 rank study results"
+          git push origin HEAD:research/mag7-rank
