@@ -1,0 +1,532 @@
+{
+ "enabled": true,
+ "rules": {
+  "frozen_on": "2026-12-13",
+  "depth": 0.03,
+  "newlow_days": 10,
+  "high_days": 20,
+  "rearm": 0.03,
+  "reset_within": 0.01,
+  "panic_vix": 30.0,
+  "panic_r9": 1.1,
+  "panic_rsi": 35.0,
+  "panic_hyg_min": 74.0,
+  "check_days": 5,
+  "lower_low": 0.02,
+  "min_ret": 0.01
+ },
+ "today": {
+  "date": "2026-12-11",
+  "regime_signal": "HOLD",
+  "candidate": false,
+  "fired": false,
+  "held_back": null
+ },
+ "alerts": [
+  {
+   "date": "2026-03-30",
+   "spy": 631.97,
+   "kind": "panic",
+   "regime_signal": "CAUTION",
+   "below_20d_high": -0.0776,
+   "status": "ok",
+   "ret_5d": 0.0431,
+   "lowest_next_5d": 650.34,
+   "lower_low": false,
+   "checked_on": "2026-04-07"
+  },
+  {
+   "date": "2026-06-10",
+   "spy": 725.43,
+   "kind": "regime",
+   "regime_signal": "STRONG_BUY",
+   "below_20d_high": -0.0449,
+   "status": "ok",
+   "ret_5d": 0.0214,
+   "lowest_next_5d": 737.76,
+   "lower_low": false,
+   "checked_on": "2026-06-17"
+  },
+  {
+   "date": "2026-06-26",
+   "spy": 728.99,
+   "kind": "regime",
+   "regime_signal": "STRONG_BUY",
+   "below_20d_high": -0.0403,
+   "status": "ok",
+   "ret_5d": 0.0306,
+   "lowest_next_5d": 741.0,
+   "lower_low": false,
+   "checked_on": "2026-07-06"
+  },
+  {
+   "date": "2026-07-29",
+   "spy": 729.46,
+   "kind": "regime",
+   "regime_signal": "STRONG_BUY",
+   "below_20d_high": -0.0338,
+   "status": "ok",
+   "ret_5d": 0.0553,
+   "lowest_next_5d": 741.69,
+   "lower_low": false,
+   "checked_on": "2026-08-05"
+  },
+  {
+   "date": "2026-11-02",
+   "spy": 752.1,
+   "kind": "regime",
+   "regime_signal": "STRONG_BUY",
+   "below_20d_high": -0.0346,
+   "status": "review",
+   "ret_5d": 0.0008,
+   "lowest_next_5d": 733.0,
+   "lower_low": true,
+   "checked_on": "2026-11-09"
+  },
+  {
+   "date": "2026-11-20",
+   "spy": 689.81,
+   "kind": "panic",
+   "regime_signal": "DEFENSIVE",
+   "below_20d_high": -0.1068,
+   "status": "ok",
+   "ret_5d": 0.0625,
+   "lowest_next_5d": 716.7,
+   "lower_low": false,
+   "checked_on": "2026-11-30"
+  }
+ ],
+ "label_fixes": {
+  "2026-03-30": {
+   "logged": "RED Watch - GEX deeply neg",
+   "current_rule": "AMBER Caution \u2014 overbought pullback, tighten stops"
+  },
+  "2026-04-01": {
+   "logged": "RED Watch - GEX deeply neg",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-02": {
+   "logged": "RED Watch - GEX deeply neg",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-04-06": {
+   "logged": "RED Watch - GEX deeply neg",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-07": {
+   "logged": "RED EXIT - neg GEX + VIX elevated",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-04-08": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-09": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-10": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-13": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-14": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-15": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-16": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-17": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-20": {
+   "logged": "NEUTRAL - monitor",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-21": {
+   "logged": "RED EXIT - neg GEX + VIX elevated",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-22": {
+   "logged": "AMBER Caution - neg GEX watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-23": {
+   "logged": "RED Watch - GEX deeply neg VIX rising",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-24": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-27": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-28": {
+   "logged": "AMBER Caution - neg GEX watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-29": {
+   "logged": "RED Watch - GEX deeply neg VIX rising",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-04-30": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-01": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-04": {
+   "logged": "AMBER Caution - neg GEX watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-05": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-06": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-07": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-08": {
+   "logged": "GREEN Strong hold - GEX high vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-11": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-12": {
+   "logged": "AMBER Caution - neg GEX watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-14": {
+   "logged": "GREEN Strong hold - GEX high vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-18": {
+   "logged": "AMBER Caution - neg GEX watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-19": {
+   "logged": "RED Watch - GEX deeply neg VIX rising",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-21": {
+   "logged": "GREEN Hold - pos GEX vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-22": {
+   "logged": "GREEN Strong hold - GEX high vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-26": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-27": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-28": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-05-29": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-01": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-02": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-03": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-04": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-05": {
+   "logged": "RED EXIT - neg GEX + VIX elevated",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-06-08": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-06-09": {
+   "logged": "RED EXIT - neg GEX + VIX elevated",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-06-10": {
+   "logged": "RED EXIT - neg GEX + VIX elevated",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-06-11": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-12": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-15": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-16": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-17": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-06-18": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-19": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-06-22": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-06-23": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-06-24": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-06-25": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-06-26": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-06-29": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-06-30": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-01": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-02": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-07-03": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-07-06": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-07": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-08": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-07-09": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-10": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-13": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-07-14": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-15": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-16": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-17": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-20": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "BUY WATCH \u2014 setup building, scale in"
+  },
+  "2026-07-21": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-22": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-07-23": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-07-24": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-07-27": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-07-28": {
+   "logged": "RED Watch - GEX deeply neg, VIX rising",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-07-29": {
+   "logged": "RED EXIT - neg GEX + VIX elevated",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-07-30": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "STRONG BUY \u2014 deep neg GEX + oversold + macro healthy"
+  },
+  "2026-07-31": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-03": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-04": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-05": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-06": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-07": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-10": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-11": {
+   "logged": "AMBER Caution - neg GEX, watch VIX",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-12": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-13": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-14": {
+   "logged": "GREEN Strong hold - GEX high, vol suppressed",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-08-17": {
+   "logged": "AMBER Caution - overbought pullback, tighten stops only",
+   "current_rule": "GREEN Strong hold \u2014 max positive regime"
+  },
+  "2026-09-23": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-09-24": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-10-20": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-10-21": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-10-27": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-10-28": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-10-29": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-11-04": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-11-09": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-11-11": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  },
+  "2026-11-19": {
+   "logged": "GREEN Hold - pos GEX, vol controlled",
+   "current_rule": "HOLD \u2014 no setup (composite below the entry gate)"
+  }
+ },
+ "summary": {
+  "alerts": 6,
+  "ok": 5,
+  "review": 1,
+  "pending": 0,
+  "raw_buy_days": 60
+ }
+}

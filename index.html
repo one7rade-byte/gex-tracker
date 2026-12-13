@@ -1594,7 +1594,15 @@ function buildUI(data){
   function buildTableRows(rows){
     return rows.map(function(e){
     const v2=legacyV2(e);
-    const si=sigBadge(v2||e.sig),label=si.label;
+    // Current-rule label (buy_alerts.json label_fixes, built from regime_log)
+    // wins over the logged wording when the two give a different badge.
+    const BA=window.BUY_ALERTS||{};
+    const fx=(BA.label_fixes||{})[e.d];
+    let shown=v2||e.sig,fixNote='';
+    if(fx&&sigBadge(fx.current_rule).label!==sigBadge(shown).label){shown=fx.current_rule;fixNote=' title="Logged as: '+qaEsc(e.sig)+'"';}
+    const si=sigBadge(shown),label=si.label;
+    const dip=(BA.alerts||[]).find(function(a){return a.date===e.d;});
+    const dipTag=dip?' <span class="badge '+(dip.status==='review'?'ba':'b-sbuy')+'" title="Dip buy alert; 5-day check: '+qaEsc(dip.status)+'">🎯 Dip alert'+(dip.status==='review'?' · review':dip.status==='ok'?' ✓':'')+'</span>':'';
     const gC=e.g<0?'#A32D2D':e.g<3?'#BA7517':'#3B6D11',vC=e.v<=17?'#3B6D11':e.v<=19?'#BA7517':'#A32D2D';
     const fs=e.fearScore!==null?e.fearScore:'—',bs=e.bearScore!==null?e.bearScore:'—',bls=e.bullScore!==null?e.bullScore:'—';
     const qb=e.qqqBear!==null?e.qqqBear:'—',qg=e.qqqGex!==null?(e.qqqGex>=0?'+':'')+e.qqqGex.toFixed(1)+'B':'—';
@@ -1608,7 +1616,7 @@ function buildUI(data){
       '<td style="color:'+(e.bullScore>=6?'#3B6D11':e.bullScore>=4?'#639922':'#aaa')+';font-weight:600">'+bls+'</td>'+
       '<td style="color:'+(e.qqqBear>=5?'#A32D2D':e.qqqBear>=3?'#BA7517':'#aaa')+';font-weight:600">'+qb+'</td>'+
       '<td style="color:'+gexColor(e.qqqGex)+';font-size:11px">'+qg+'</td>'+
-      '<td><span class="badge '+si.bc+'">'+label+'</span></td></tr>';
+      '<td><span class="badge '+si.bc+'"'+fixNote+'>'+label+(fixNote?'*':'')+'</span>'+dipTag+'</td></tr>';
     }).join('');
   }
   const tableRows=buildTableRows(allReversed.slice(0,DEFAULT_HIST_DAYS));
@@ -1728,6 +1736,14 @@ async function init(){
     if(!data.length)throw new Error('No data');
     // Fetch regime log in parallel
     ALL_DATA=data;
+    // Dip buy alerts + current-rule label fixes (buy_alerts.json). Optional:
+    // the page builds normally if the file is missing or slow.
+    try{
+      const ctl=new AbortController();const tm=setTimeout(function(){ctl.abort();},4000);
+      const br=await fetch('https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/buy_alerts.json?t='+Date.now(),{signal:ctl.signal});
+      clearTimeout(tm);
+      if(br.ok)window.BUY_ALERTS=await br.json();
+    }catch(_e){}
     buildUI(data);
     buildQuickAction(data[data.length-1].d);
     buildNewsDips();
