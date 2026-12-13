@@ -233,6 +233,10 @@ footer{font-size:13px;color:var(--muted);padding:18px 16px 28px;line-height:1.5}
 .qa-full{font-size:14px;line-height:1.5;margin:10px 0 8px;max-width:72ch}
 .qa-r{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--soft);font-size:14px}
 .qa-r span:first-child{color:var(--muted)}
+.qa-vr{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:4px 16px;margin:10px 0 4px;font-size:13px}
+.qa-vr div{display:flex;gap:6px;align-items:baseline;min-width:0}.qa-vr i{width:8px;height:8px;border-radius:50%;flex:none;display:inline-block;transform:translateY(-1px)}
+.qa-vr b{font-weight:600;white-space:nowrap}.qa-vr span{color:var(--muted)}
+.qa-sb{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:10px;background:#2E7A4E;color:#fff;margin-left:8px;vertical-align:middle}
 .qa-chk{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
 .qa-chk span{font-size:12px;padding:2px 8px;border-radius:10px;background:var(--soft);color:var(--muted)}
 .qa-chk span.ok{background:#E8F2EC;color:#1F5A38}
@@ -325,7 +329,9 @@ function buildRegimePanel(regime){
 
   var last=regime[regime.length-1];
   var prev=regime.slice(-6,-1);
-  setSum('sum-regime','Regime <b>'+qaEsc(String(last.signal||'?').replace(/_/g,' ').toLowerCase())+'</b>, composite '+(last.composite>0?'+':'')+last.composite);
+  var _bt=((window.BUY_ALERTS||{}).today)||{};
+  var _held=(last.signal==='STRONG_BUY'||last.signal==='BUY_WATCH')&&_bt.date===last.d&&!_bt.fired;
+  setSum('sum-regime','Regime <b>'+qaEsc(String(last.signal||'?').replace(/_/g,' ').toLowerCase())+'</b>'+(_held?' (setup only, not a dip low)':'')+', composite '+(last.composite>0?'+':'')+last.composite);
   var score=last.composite;
   var scoreWidth=Math.round(((score+8)/16)*100);
   var scoreColor=score>=5?'#3B6D11':score>=2?'#BA7517':score>=-1?'#888':'#A32D2D';
@@ -434,6 +440,7 @@ const WIN=60;
 
 // ── Quick Action card (from quick_action.json, same source as Telegram) ──
 const QA_URL='https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/quick_action.json';
+const VD_URL='https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/verdict.json';
 const QA_TONE={green:['#E8F2EC','#1F5A38','#2E7A4E'],amber:['#F7EEDC','#6E4A0E','#A86E14'],
   red:['#F6E5E4','#7A2626','#B03A3A'],blue:['#E6EEF6','#1E4C75','#2D6A9F'],gray:['#EEF1F0','#4F5955','#8A9490']};
 function qaEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -446,7 +453,12 @@ async function buildQuickAction(lastDate){
   try{
     const r=await fetch(QA_URL+'?t='+Date.now());if(!r.ok)return;
     const q=await r.json();
-    const t=QA_TONE[q.tone]||QA_TONE.gray;
+    // Today's call (verdict.json): one verdict that combines the buy plan, regime,
+    // dip filter, money flow and oil/rates. Falls back to the plan's own action.
+    let vd=null;
+    try{const vr=await fetch(VD_URL+'?t='+Date.now());if(vr.ok)vd=await vr.json();}catch(e){}
+    if(!vd||vd.date!==q.date)vd=(q.verdict&&q.verdict.date===q.date)?q.verdict:vd;
+    const t=QA_TONE[(vd&&vd.tone)||q.tone]||QA_TONE.gray;
     const stale=lastDate&&q.date!==lastDate;
     const lad=q.ladder||null,mf=q.money_flow||null,yc=q.yield_curve||null,tq=q.tqqq||null;
     const tone=function(x){return (QA_TONE[x&&x.tone]||QA_TONE.gray)[2];};
@@ -467,7 +479,7 @@ async function buildQuickAction(lastDate){
       var deep=lad.mode==='DEEP';
       var names=['Buy 1','Buy 2: deep-drop switch','Buy 3'];
       var notes=['the single buy','only if SPY closes below this','−25%, or 5 closes above the 50-day'];
-      planHTML='<div class="qa-h">Buy plan: '+(deep?'deep drop, 3 buys':'normal correction, 1 buy')+'</div><div class="plan">'+
+      planHTML='<div class="qa-h">Buy plan: '+(deep?'deep drop, 3 buys':'normal correction, 1 buy')+(vd?' <span style="font-weight:400;color:var(--muted)">('+qaEsc(q.action.charAt(0)+q.action.slice(1).toLowerCase())+')</span>':'')+'</div><div class="plan">'+
         lad.tiers.map(function(x,k){var cls=x.hit_date?'done':(!deep&&k>0)?'off':'';
           return '<div class="step '+cls+'"><div class="step-n">'+(x.hit_date?'✓ ':'')+names[k]+'</div>'+
             '<div class="step-p">'+(x.price?'SPY '+Number(x.price).toFixed(2):'set at first oversold')+'</div>'+
@@ -486,9 +498,12 @@ async function buildQuickAction(lastDate){
       '<div class="qa-h" style="margin-top:12px">Confirmations to add more ('+q.confirmations+' of '+q.confirmations_total+')</div>'+
       '<div class="qa-chk">'+(q.checks||[]).map(function(c){return '<span class="'+(c.ok?'ok':'')+'">'+(c.ok?'✓ ':'')+qaEsc(c.label)+'</span>';}).join('')+'</div></details>';
     el.innerHTML='<section class="qa" aria-label="Today\'s read"><div class="qa-band" style="background:'+t[2]+'"></div><div class="qa-in">'+
-      '<div class="qa-meta">Today\'s read for '+qaEsc(q.date)+(stale?' (not updated for the latest pull)':'')+'</div>'+
-      '<div class="qa-act" style="color:'+t[1]+'">'+qaEsc(q.action.charAt(0)+q.action.slice(1).toLowerCase())+'</div>'+
-      '<div class="qa-line">'+qaEsc(qaSentences(q.headline,2))+'</div>'+
+      '<div class="qa-meta">'+(vd?'Today\'s call':'Today\'s read')+' for '+qaEsc(q.date)+(stale?' (not updated for the latest pull)':'')+'</div>'+
+      (vd?'<div class="qa-act" style="color:'+t[1]+'">'+qaEsc(vd.call.charAt(0)+vd.call.slice(1).toLowerCase())+(vd.strong_buy?'<span class="qa-sb">STRONG BUY</span>':'')+'</div>'+
+          '<div class="qa-line">'+qaEsc(vd.line)+'</div>'+
+          '<div class="qa-vr" aria-label="Why this call">'+(vd.reasons||[]).map(function(x){return '<div><i style="background:'+(QA_TONE[x.tone]||QA_TONE.gray)[2]+'"></i><b>'+qaEsc(x.label)+'</b><span>'+qaEsc(x.text)+'</span></div>';}).join('')+'</div>'
+        :'<div class="qa-act" style="color:'+t[1]+'">'+qaEsc(q.action.charAt(0)+q.action.slice(1).toLowerCase())+'</div>'+
+          '<div class="qa-line">'+qaEsc(qaSentences(q.headline,2))+'</div>')+
       tilesHTML+planHTML+tqHTML+why+
       '<div class="qa-foot">Rules-based read from this tracker. Not financial advice.</div></div></section>';
   }catch(e){console.error('quick action:',e);}

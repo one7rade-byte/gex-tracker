@@ -119,6 +119,7 @@ jobs:
           [ -f macro_chain.json ] && git add macro_chain.json
           [ -f macro_chain_log.csv ] && git add macro_chain_log.csv
           [ -f buy_alerts.json ] && git add buy_alerts.json
+          [ -f verdict.json ] && git add verdict.json
           git add research/derisk/forward_log.csv research/derisk/forward_summary.json 2>/dev/null || true
           git diff --staged --quiet || git commit -m "Daily update $(date +'%Y-%m-%d')"
           for i in 1 2 3 4 5; do
