@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SPY GEX Tracker</title>
+<title>one7rade market tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -178,18 +180,100 @@ tr:last-child td{border-bottom:none}
 
 footer{text-align:center;font-size:11px;color:#aaa;padding:20px;margin-top:8px}
 @media(max-width:600px){.mg{grid-template-columns:repeat(2,1fr)}.two-col,.three-col,.qqq-grid{grid-template-columns:1fr}.l1-grid{grid-template-columns:repeat(2,1fr)}.insight-grid{grid-template-columns:1fr}}
+
+/* ── 2026-12 redesign: answer first, detail on demand ── */
+:root{--bg:#F2F4F3;--surface:#FFFFFF;--ink:#1E2723;--muted:#6A7570;--line:#DDE3E0;--soft:#EEF1F0;
+  --on:#2E7A4E;--warn:#A86E14;--off:#B03A3A;--info:#2D6A9F}
+body{font-family:'Source Sans 3',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);
+  font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.header{background:var(--surface);border-bottom:1px solid var(--line);padding:12px 20px}
+.header-title{font-size:17px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.header-sub{font-size:13px;color:var(--muted);margin-top:0}
+.refresh-badge{font-size:13px;color:var(--muted)}
+.container{max-width:820px;padding:20px 16px 4px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.cl{font-size:15px;font-weight:600;color:var(--ink);text-transform:none;letter-spacing:0;margin-bottom:10px}
+.mg{grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:16px}
+.m{border:1px solid var(--line);border-radius:10px;padding:9px 11px}
+.ml{font-size:12px;color:var(--muted)}
+.mv{font-size:17px;font-weight:700}
+.ms{font-size:12px;color:var(--muted)}
+footer{font-size:13px;color:var(--muted);padding:18px 16px 28px;line-height:1.5}
+
+/* Today's read */
+.qa{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:14px}
+.qa-band{height:6px}
+.qa-in{padding:16px 18px 14px}
+.qa-meta{font-size:13px;color:var(--muted)}
+.qa-act{font-size:30px;line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:4px 0 8px}
+.qa-line{font-size:17px;line-height:1.45;max-width:62ch}
+.qa-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:16px -18px 14px}
+.qa-tile{background:var(--surface);padding:10px 12px;min-width:0}
+.qa-tl{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.qa-tl i{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.qa-tv{font-size:16px;font-weight:700;margin-top:2px;line-height:1.2}
+.qa-ts{font-size:12px;color:var(--muted);line-height:1.3;margin-top:1px}
+.qa-h{font-size:14px;font-weight:600;margin:2px 0 8px}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.step{border:1px solid var(--line);border-radius:10px;padding:8px 11px;min-width:0}
+.step.done{background:#E8F2EC;border-color:#B9D8C4}
+.step.off{border-style:dashed;background:var(--soft);color:var(--muted)}
+.step-n{font-size:12px;color:var(--muted)}
+.step-p{font-size:17px;font-weight:700;line-height:1.2}
+.step-s{font-size:12px;color:var(--muted)}
+.step.done .step-n,.step.done .step-s{color:#1F5A38}
+.qa-note{font-size:13px;color:var(--muted);margin-top:8px;max-width:70ch}
+.qa-side{display:flex;gap:8px;align-items:baseline;font-size:14px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.qa-side b{font-weight:600}
+.qa-why{margin-top:12px}
+.qa-why>summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--info);list-style:none;display:inline-flex;align-items:center;gap:6px}
+.qa-why>summary::-webkit-details-marker{display:none}
+.qa-why>summary::after{content:'';width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px}
+.qa-why[open]>summary::after{transform:rotate(-135deg);margin-top:3px}
+.qa-full{font-size:14px;line-height:1.5;margin:10px 0 8px;max-width:72ch}
+.qa-r{display:grid;grid-template-columns:96px 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--soft);font-size:14px}
+.qa-r span:first-child{color:var(--muted)}
+.qa-chk{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.qa-chk span{font-size:12px;padding:2px 8px;border-radius:10px;background:var(--soft);color:var(--muted)}
+.qa-chk span.ok{background:#E8F2EC;color:#1F5A38}
+.qa-foot{font-size:12px;color:var(--muted);margin-top:10px}
+
+/* Sections: a calm index, open on demand */
+.sec-h{font-size:13px;color:var(--muted);margin:20px 2px 8px}
+details.sec{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+details.sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:13px 16px 13px 18px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary:hover{background:#F8FAF9}
+details.sec>summary:focus-visible,.qa-why>summary:focus-visible{outline:2px solid var(--info);outline-offset:2px;border-radius:10px}
+.sec-t{font-size:16px;font-weight:600;flex:none}
+.sec-s{font-size:14px;color:var(--muted);flex:1;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sec-s b{font-weight:600}
+.chev{width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);flex:none;margin:-4px 2px 0 0}
+details.sec[open]>summary .chev{transform:rotate(-135deg);margin-top:4px}
+.sec-b{padding:2px 18px 4px;border-top:1px solid var(--line)}
+.sec-b>.card,.sec-b>div>.card,.sec-b .intel-card,.sec-b>.score-card,.sec-b>.mg{border:0;border-radius:0;padding:14px 0;margin:0;background:transparent;border-bottom:1px solid var(--soft)}
+.sec-b>.mg{padding:14px 0}
+.sec-b>:last-child,.sec-b>div:last-child>.card{border-bottom:0}
+@media (prefers-reduced-motion:no-preference){.chev,.qa-why>summary::after{transition:transform .15s}}
+@media(max-width:640px){
+  .qa-act{font-size:26px}.qa-line{font-size:16px}
+  .qa-tiles{grid-template-columns:repeat(2,1fr)}.qa-tiles .qa-tile:last-child{grid-column:span 2}
+  .plan{grid-template-columns:1fr}.mg{grid-template-columns:repeat(3,1fr)}
+  details.sec>summary{flex-wrap:wrap;gap:2px 12px}.sec-t{flex:1}.sec-s{order:3;flex-basis:100%;text-align:left;white-space:normal}
+  .qa-r{grid-template-columns:1fr;gap:0}
+}
 </style>
 </head>
 <body>
 <div class="header">
   <div>
-    <div class="header-title">SPY GEX Tracker</div>
-    <div class="header-sub">one7rade · SPY + QQQ + Mag 7 · Fear / Bear / Bull · Divergence · Loading zones</div>
+    <div class="header-title">one7rade market tracker</div>
+    <div class="header-sub">Daily read on SPY, QQQ and the Mag 7: what to do, and why</div>
   </div>
   <div class="refresh-badge"><span class="dot" id="statusDot"></span><span id="statusTxt">Loading...</span></div>
 </div>
 <div class="container"><div id="app"><div class="loading">Loading GEX data...</div></div></div>
-<footer>Data pulled daily · InsiderFinance + Yahoo Finance · GitHub Actions · one7rade-byte/gex-tracker</footer>
+<footer>Updated every trading day from InsiderFinance, Yahoo Finance and U.S. Treasury data. Rules-based and backtested where noted. Not financial advice.</footer>
 <script>
 const CSV_URL='https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/gex_log.csv';
 const REGIME_URL='https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/regime_log.csv';
@@ -241,6 +325,7 @@ function buildRegimePanel(regime){
 
   var last=regime[regime.length-1];
   var prev=regime.slice(-6,-1);
+  setSum('sum-regime','Regime <b>'+qaEsc(String(last.signal||'?').replace(/_/g,' ').toLowerCase())+'</b>, composite '+(last.composite>0?'+':'')+last.composite);
   var score=last.composite;
   var scoreWidth=Math.round(((score+8)/16)*100);
   var scoreColor=score>=5?'#3B6D11':score>=2?'#BA7517':score>=-1?'#888':'#A32D2D';
@@ -349,9 +434,13 @@ const WIN=60;
 
 // ── Quick Action card (from quick_action.json, same source as Telegram) ──
 const QA_URL='https://raw.githubusercontent.com/one7rade-byte/gex-tracker/main/quick_action.json';
-const QA_TONE={green:['#EAF3DE','#27500A','#3B6D11'],amber:['#FAEEDA','#633806','#BA7517'],
-  red:['#FCEBEB','#791F1F','#A32D2D'],blue:['#E6F1FB','#0C447C','#185FA5'],gray:['#f0ede8','#555','#999']};
+const QA_TONE={green:['#E8F2EC','#1F5A38','#2E7A4E'],amber:['#F7EEDC','#6E4A0E','#A86E14'],
+  red:['#F6E5E4','#7A2626','#B03A3A'],blue:['#E6EEF6','#1E4C75','#2D6A9F'],gray:['#EEF1F0','#4F5955','#8A9490']};
 function qaEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function qaSentences(t,n){return String(t||'').split(/(?<=[.!?])\s+(?=[A-Z0-9(])/).slice(0,n).join(' ').trim();}
+function qaFind(q,label){return (q.reasons||[]).find(function(r){return r.label===label;})||null;}
+function qaSplit(t){var m=String(t||'').match(/^([^(;:]+)[(;:]?\s*(.*)$/);var head=(m?m[1]:t).replace(/[\s.,]+$/,''),rest=m?m[2].replace(/\)\s*\.?$/,'').replace(/[\s.]+$/,''):'';return [head,rest];}
+function setSum(id,html){var el=document.getElementById(id);if(el)el.innerHTML=html;}
 async function buildQuickAction(lastDate){
   const el=document.getElementById('quickAction');if(!el)return;
   try{
@@ -359,28 +448,49 @@ async function buildQuickAction(lastDate){
     const q=await r.json();
     const t=QA_TONE[q.tone]||QA_TONE.gray;
     const stale=lastDate&&q.date!==lastDate;
-    const reasons=(q.reasons||[]).map(function(x){
-      const c=QA_TONE[x.tone]||QA_TONE.gray;
-      return '<div style="display:flex;gap:8px;align-items:baseline;padding:3px 0">'+
-        '<span style="width:8px;height:8px;border-radius:50%;flex:none;background:'+c[2]+'"></span>'+
-        '<span style="font-size:11px;color:#888;min-width:68px">'+qaEsc(x.label)+'</span>'+
-        '<span style="font-size:12px;color:#333">'+qaEsc(x.text)+'</span></div>';}).join('');
-    const checks=(q.checks||[]).map(function(c){
-      return '<span style="font-size:10px;padding:2px 7px;border-radius:10px;margin:2px 4px 2px 0;display:inline-block;'+
-        (c.ok?'background:#EAF3DE;color:#27500A':'background:#f0ede8;color:#999')+'">'+(c.ok?'✓ ':'○ ')+qaEsc(c.label)+'</span>';}).join('');
-    el.innerHTML='<div class="card" style="margin-bottom:12px;border-left:4px solid '+t[2]+';background:'+t[0]+'">'+
-      '<div style="font-size:10px;letter-spacing:.06em;color:'+t[1]+';opacity:.8">QUICK ACTION · '+qaEsc(q.date)+(stale?' (not updated for latest pull)':'')+'</div>'+
-      '<div style="font-size:22px;font-weight:700;color:'+t[1]+';margin:2px 0 4px">'+qaEsc(q.action)+'</div>'+
-      '<div style="font-size:13px;color:'+t[1]+';margin-bottom:8px">'+qaEsc(q.headline)+'</div>'+
-      reasons+
-      (q.ladder&&q.ladder.tranches_hit?'<div style="margin-top:8px;font-size:10px;color:#888">Buy plan · '+(q.ladder.mode==='DEEP'?'DEEP-DROP MODE (3 buys)':'normal correction (1 buy)')+' · SPY vs '+qaEsc(q.ladder.ath)+' high on '+qaEsc(q.ladder.ath_date)+'</div><div>'+
-        q.ladder.tiers.filter(function(t){return t.price;}).map(function(t,k){var off=(q.ladder.mode!=='DEEP'&&k>0);
-          return '<div style="font-size:11px;padding:3px 8px;border-radius:8px;margin:3px 0;'+
-          (t.hit_date?'background:#3B6D11;color:#fff':off?'background:#f6f4f0;color:#999;border:1px dashed #ddd':'background:#fff;color:#555;border:1px solid #ddd')+'">'+(t.hit_date?'✓ ':'')+qaEsc(t.label)+' · SPY '+Number(t.price).toFixed(2)+(t.tier!=null?' ('+t.tier+'%)':'')+(t.hit_date?' · '+qaEsc(t.hit_date):'')+'</div>';}).join('')+
-        '</div>'+(q.ladder.mode!=='DEEP'?'<div style="font-size:9px;color:#999;margin-top:2px">Dashed = only used if the deep-drop switch triggers.</div>':''):'')+
-      '<div style="margin-top:8px;font-size:10px;color:#888">Confirmations to add ('+q.confirmations+'/'+q.confirmations_total+')</div>'+
-      '<div>'+checks+'</div>'+
-      '<div style="margin-top:6px;font-size:9px;color:#aaa">Rules-based read from this system, not financial advice.</div></div>';
+    const lad=q.ladder||null,mf=q.money_flow||null,yc=q.yield_curve||null,tq=q.tqqq||null;
+    const tone=function(x){return (QA_TONE[x&&x.tone]||QA_TONE.gray)[2];};
+    // Five status tiles, each answering one question
+    const tiles=[];
+    if(lad){tiles.push({l:'From the high',c:lad.drawdown_pct<=-8?QA_TONE.green[2]:QA_TONE.gray[2],v:'SPY '+(lad.drawdown_pct>0?'+':'')+lad.drawdown_pct+'%',s:'vs '+Number(lad.ath).toFixed(2)+' on '+lad.ath_date});}
+    var fear=qaFind(q,'Fear');if(fear){var f2=qaSplit(fear.text.replace(/,\s*/,' ('));tiles.push({l:'Fear',c:tone(fear),v:f2[0],s:f2[1]||''});}
+    if(mf&&mf.percentile!=null){tiles.push({l:'Money flow',c:mf.state==='RISK-OFF FLOWS'?QA_TONE.amber[2]:mf.state==='RISK-ON FLOWS'?QA_TONE.green[2]:QA_TONE.gray[2],
+      v:mf.state.charAt(0)+mf.state.slice(1).toLowerCase(),s:'risk appetite '+Math.round(mf.percentile)+'th pct, '+((mf.score_20d_change||0)<0?'falling':'rising')});}
+    var cr=qaFind(q,'Credit');if(cr){var c2=qaSplit(cr.text);tiles.push({l:'Credit',c:tone(cr),v:c2[0].charAt(0).toUpperCase()+c2[0].slice(1),s:c2[1]});}
+    if(yc){tiles.push({l:'Yield curve',c:yc.caution?QA_TONE.amber[2]:QA_TONE.gray[2],v:yc.regime.charAt(0)+yc.regime.slice(1).toLowerCase(),
+      s:(yc.caution?'caution on: half size':'caution off')+', spread '+(yc.spread>0?'+':'')+Number(yc.spread).toFixed(2)});}
+    const tilesHTML='<div class="qa-tiles">'+tiles.map(function(x){return '<div class="qa-tile"><div class="qa-tl"><i style="background:'+x.c+'"></i>'+qaEsc(x.l)+'</div>'+
+      '<div class="qa-tv">'+qaEsc(x.v)+'</div><div class="qa-ts">'+qaEsc(x.s)+'</div></div>';}).join('')+'</div>';
+    // Buy plan as a 3-step sequence
+    var planHTML='';
+    if(lad&&lad.tiers&&lad.tranches_hit){
+      var deep=lad.mode==='DEEP';
+      var names=['Buy 1','Buy 2: deep-drop switch','Buy 3'];
+      var notes=['the single buy','only if SPY closes below this','−25%, or 5 closes above the 50-day'];
+      planHTML='<div class="qa-h">Buy plan: '+(deep?'deep drop, 3 buys':'normal correction, 1 buy')+'</div><div class="plan">'+
+        lad.tiers.map(function(x,k){var cls=x.hit_date?'done':(!deep&&k>0)?'off':'';
+          return '<div class="step '+cls+'"><div class="step-n">'+(x.hit_date?'✓ ':'')+names[k]+'</div>'+
+            '<div class="step-p">'+(x.price?'SPY '+Number(x.price).toFixed(2):'set at first oversold')+'</div>'+
+            '<div class="step-s">'+(x.hit_date?'hit '+qaEsc(x.hit_date):qaEsc(notes[k])+(x.tier!=null&&k!==2?' ('+x.tier+'%)':''))+'</div></div>';}).join('')+'</div>'+
+        (!deep?'<div class="qa-note">Buys 2 and 3 switch on only in a deep drop: a close 5% below the first oversold close. That came in every 20%+ drop since 1995 and in none of the 9 mild corrections.</div>':'');
+    }
+    var tqHTML='';
+    if(tq){var tqTxt=tq.status==='ZONE OPEN'?'entry zone open since '+tq.entry_date+'. Stop adding if QQQ closes below '+Number(tq.guard_level).toFixed(2)+(yc&&yc.caution?'. Curve caution is on: half size':''):
+      tq.status==='NOT YET'?'not yet. Opens at QQQ '+Number(tq.trigger_level).toFixed(2)+' (−20%), or −15% with RSI under 30 and VIX over 30':
+      'stop adding: QQQ closed 10% below the '+tq.entry_date+' entry';
+      tqHTML='<div class="qa-side"><b>TQQQ</b><span>'+qaEsc(tqTxt)+'</span></div>';}
+    // Full reasoning, tucked away
+    const why='<details class="qa-why"><summary>Why this read</summary>'+
+      '<div class="qa-full">'+qaEsc(q.headline)+'</div>'+
+      (q.reasons||[]).map(function(x){return '<div class="qa-r"><span>'+qaEsc(x.label)+'</span><span>'+qaEsc(x.text)+'</span></div>';}).join('')+
+      '<div class="qa-h" style="margin-top:12px">Confirmations to add more ('+q.confirmations+' of '+q.confirmations_total+')</div>'+
+      '<div class="qa-chk">'+(q.checks||[]).map(function(c){return '<span class="'+(c.ok?'ok':'')+'">'+(c.ok?'✓ ':'')+qaEsc(c.label)+'</span>';}).join('')+'</div></details>';
+    el.innerHTML='<section class="qa" aria-label="Today\'s read"><div class="qa-band" style="background:'+t[2]+'"></div><div class="qa-in">'+
+      '<div class="qa-meta">Today\'s read for '+qaEsc(q.date)+(stale?' (not updated for the latest pull)':'')+'</div>'+
+      '<div class="qa-act" style="color:'+t[1]+'">'+qaEsc(q.action.charAt(0)+q.action.slice(1).toLowerCase())+'</div>'+
+      '<div class="qa-line">'+qaEsc(qaSentences(q.headline,2))+'</div>'+
+      tilesHTML+planHTML+tqHTML+why+
+      '<div class="qa-foot">Rules-based read from this tracker. Not financial advice.</div></div></section>';
   }catch(e){console.error('quick action:',e);}
 }
 
@@ -398,6 +508,9 @@ async function buildNewsDips(){
         return '<span style="display:inline-block;margin:2px 4px 2px 0;padding:3px 8px;border-radius:10px;font-size:11px;'+(sl?'background:#FAEEDA;color:#633806':'background:#f0ede8;color:#666')+'"><b>'+qaEsc(x.ticker)+'</b> '+(sl?'sliding':'no shock')+' ('+(x.five_day_pct>0?'+':'')+qaEsc(x.five_day_pct)+'% 5d)</span>';}
       return '';};
     const m7=Object.values(d.mag7||{}).map(chip).join('');
+    (function(){var vals=Object.values(d.mag7||{});var sh=vals.filter(function(x){return x.status==='shock';}).map(function(x){return x.ticker;});
+      var sl=vals.filter(function(x){return x.status==='no_shock'&&x.five_day_pct<=-5;}).map(function(x){return x.ticker;});var n=(d.sp500_shocks||[]).length;
+      setSum('sum-dips',(sh.length?'<b>'+sh.join(', ')+'</b> shock drop':'No Mag 7 shock drops')+(sl.length?', '+sl.join(', ')+' sliding':'')+', '+n+' S&amp;P '+(n===1?'shock':'shocks'));})();
     const top=(d.sp500_shocks||[]).slice(0,5).map(function(x){const c=QA_TONE[x.tone]||QA_TONE.gray;
       return '<div style="display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;padding:5px 0;border-top:1px solid #eee">'+
         '<span style="min-width:44px;font-weight:600;font-size:12px">'+qaEsc(x.ticker)+'</span>'+
@@ -463,6 +576,7 @@ async function buildMoneyFlow(){
           '<div style="position:absolute;top:0;height:6px;border-radius:3px;'+(on?'left:50%;':'right:50%;')+'width:'+w+'%;background:'+(on?'#639922':'#C24A4A')+'"></div></div>'+
         '<div style="font-size:10px;color:#888">'+qaEsc(p.detail)+(p.z!=null?' · '+(Math.abs(p.z)>=1?'unusual':'normal')+' (z '+p.z+')':'')+'</div></div>';}).join('');
     const h=d.history_for_this_quintile||{},a=d.history_all_days||{},ro=d.risk_on_history||{};
+    setSum('sum-flow','<b style="color:'+tone[2]+'">'+qaEsc(d.state.charAt(0)+d.state.slice(1).toLowerCase())+'</b>, risk appetite '+Math.round(d.percentile)+'th pct'+(d.risk_on_trigger_today?', risk-on trigger today':''));
     el.innerHTML='<div class="card" style="margin-bottom:12px">'+
       '<div class="cl">Money flow across assets · '+qaEsc(d.date)+'</div>'+
       '<div style="display:flex;align-items:baseline;gap:10px;margin:4px 0 2px"><span style="font-size:18px;font-weight:700;color:'+tone[1]+'">'+qaEsc(d.state)+'</span>'+
@@ -1621,34 +1735,34 @@ function buildUI(data){
   }
   const tableRows=buildTableRows(allReversed.slice(0,DEFAULT_HIST_DAYS));
 
+  const sec=function(id,title,sum,body){return '<details class="sec" id="sec-'+id+'"><summary><span class="sec-t">'+title+'</span><span class="sec-s" id="sum-'+id+'">'+sum+'</span><span class="chev" aria-hidden="true"></span></summary><div class="sec-b">'+body+'</div></details>';};
   document.getElementById('app').innerHTML=
     '<div id="quickAction"></div>'+
-    '<div id="moneyFlow"></div>'+
-    '<div id="macroChain"></div>'+
-    '<div id="newsDips"></div>'+
-    '<div id="regimePanel"class="card" style="margin-bottom:12px"><div style="font-size:11px;color:#888;padding:8px">Loading regime analysis...</div></div>'+
-    '<div class="sig '+info.cls+'"><div class="sig-title">'+info.label+'</div><div class="sig-body">'+info.body+'</div></div>'+
-    buildScorePanel(last,data)+
-    '<div class="card"><div class="cl">QQQ GEX layer — divergence signals</div>'+buildQQQPanel(last)+'</div>'+
-    '<div class="mg">'+
-      '<div class="m"><div class="ml">SPY today</div><div class="mv" style="color:'+sColor+'">$'+last.s.toFixed(2)+'</div><div class="ms">'+chSign+'$'+Math.abs(change).toFixed(2)+'</div></div>'+
-      '<div class="m"><div class="ml">Net GEX</div><div class="mv" style="color:'+gColor+'">'+(last.g>=0?'+':'')+'$'+last.g.toFixed(2)+'B</div><div class="ms">'+(last.g>=0?'positive':'negative')+'</div></div>'+
-      '<div class="m"><div class="ml">VIX</div><div class="mv" style="color:'+vColor+'">'+last.v.toFixed(2)+'</div><div class="ms">'+(last.v<=vLow+0.05?'cycle low':'low: '+vLow.toFixed(2))+'</div></div>'+
-      '<div class="m"><div class="ml">Zero-gamma</div><div class="mv">'+(last.z?'$'+last.z.toFixed(2):'—')+'</div><div class="ms">'+(last.z?(last.s>last.z?'above':'below'):'—')+'</div></div>'+
-      '<div class="m"><div class="ml">Call wall</div><div class="mv">'+(last.cw?'$'+last.cw:'—')+'</div><div class="ms">resistance</div></div>'+
-      '<div class="m"><div class="ml">Put wall</div><div class="mv">'+(last.pw?'$'+last.pw:'—')+'</div><div class="ms">support</div></div>'+
-      '<div class="m"><div class="ml">QQQ spot</div><div class="mv" style="color:#9b59b6">'+(last.qqqSpot?'$'+last.qqqSpot.toFixed(2):'—')+'</div><div class="ms">tech proxy</div></div>'+
-      '<div class="m"><div class="ml">10Y Yield</div><div class="mv" style="color:'+(last.yield10y&&last.yield10y>4.5?'#A32D2D':last.yield10y&&last.yield10y<3.8?'#3B6D11':'#BA7517')+'">'+(last.yield10y?last.yield10y.toFixed(2)+'%':'—')+'</div><div class="ms">'+(last.yield10y&&last.yield10y>4.5?'elevated — headwind':last.yield10y&&last.yield10y<3.8?'falling — tailwind':'neutral range')+'</div></div>'+
-      '<div class="m"><div class="ml">VIX9D / VIX</div><div class="mv" style="color:'+(last.vix9dRatio&&last.vix9dRatio>1.10?'#A32D2D':last.vix9dRatio&&last.vix9dRatio>1.05?'#BA7517':'#3B6D11')+'">'+(last.vix9dRatio?last.vix9dRatio.toFixed(2):'—')+'</div><div class="ms">'+(last.vix9dRatio&&last.vix9dRatio>1.10?'⚠️ near-term spike':last.vix9dRatio&&last.vix9dRatio>1.05?'fear building':'calm')+'</div></div>'+
-            '<div class="m"><div class="ml">Days logged</div><div class="mv">'+total+'</div><div class="ms">entries</div></div>'+
+    '<div class="mg" aria-label="Key numbers">'+
+      '<div class="m"><div class="ml">SPY</div><div class="mv" style="color:'+sColor+'">$'+last.s.toFixed(2)+'</div><div class="ms">'+chSign+'$'+Math.abs(change).toFixed(2)+' today</div></div>'+
+      '<div class="m"><div class="ml">QQQ</div><div class="mv">'+(last.qqqSpot?'$'+last.qqqSpot.toFixed(2):'—')+'</div><div class="ms">tech proxy</div></div>'+
+      '<div class="m"><div class="ml">VIX</div><div class="mv" style="color:'+vColor+'">'+last.v.toFixed(2)+'</div><div class="ms">'+(last.v>=25?'high fear':last.v>=19?'elevated':'calm')+'</div></div>'+
+      '<div class="m"><div class="ml">Dealer gamma</div><div class="mv" style="color:'+gColor+'">'+(last.g>=0?'+':'')+last.g.toFixed(1)+'B</div><div class="ms">'+(last.g>=0?'dampens moves':'amplifies moves')+'</div></div>'+
+      '<div class="m"><div class="ml">Zero gamma</div><div class="mv">'+(last.z?'$'+last.z.toFixed(0):'—')+'</div><div class="ms">'+(last.z?(last.s>last.z?'SPY above':'SPY below'):'—')+'</div></div>'+
+      '<div class="m"><div class="ml">Put / call wall</div><div class="mv">'+(last.pw?'$'+last.pw:'—')+' / '+(last.cw?'$'+last.cw:'—')+'</div><div class="ms">support / resistance</div></div>'+
     '</div>'+
-    '<div class="card" id="crossAssetCard"><div class="cl">Cross-asset flow — where is money going?</div>'+
-      buildFlowCard(last, data)+
-    '</div>'+
-    '<div class="card"><div class="cl">Layer 1 — macro context</div>'+buildL1Panel(last)+'</div>'+
-    '<div class="card"><div class="cl">Daily signal insight — '+last.d+'</div><div class="insight-grid">'+insightHTML+'</div></div>'+
+    '<div class="sec-h">Details, open any section</div>'+
+    sec('flow','Where money is moving','Loading…','<div id="moneyFlow"></div><div id="macroChain"></div>')+
+    sec('dips','News dips','Loading…','<div id="newsDips"></div>')+
+    sec('regime','Market regime and dealer positioning','Loading…',
+      '<div id="regimePanel" class="card"><div style="font-size:13px;color:#888;padding:8px 0">Loading regime analysis…</div></div>'+
+      buildScorePanel(last,data)+
+      '<div class="card"><div class="cl">QQQ dealer positioning and divergence</div>'+buildQQQPanel(last)+'</div>'+
+      '<div class="mg">'+
+        '<div class="m"><div class="ml">10-year yield</div><div class="mv">'+(last.yield10y?last.yield10y.toFixed(2)+'%':'—')+'</div><div class="ms">'+(last.yield10y&&last.yield10y>4.5?'headwind':last.yield10y&&last.yield10y<3.8?'tailwind':'neutral')+'</div></div>'+
+        '<div class="m"><div class="ml">VIX9D / VIX</div><div class="mv">'+(last.vix9dRatio?last.vix9dRatio.toFixed(2):'—')+'</div><div class="ms">'+(last.vix9dRatio&&last.vix9dRatio>1.05?'near-term fear':'calm')+'</div></div>'+
+        '<div class="m"><div class="ml">Days logged</div><div class="mv">'+total+'</div><div class="ms">since Mar 2026</div></div>'+
+      '</div>'+
+      '<div class="card"><div class="cl">Macro context</div>'+buildL1Panel(last)+'</div>'+
+      '<div class="card"><div class="cl">Daily signal notes for '+last.d+'</div><div class="insight-grid">'+insightHTML+'</div></div>')+
+    sec('charts','Charts','SPY, QQQ, VIX, walls, RSI, SKEW',
     '<div class="card">'+
-      '<div class="cl">SPY + QQQ price · VIX · 200MA · call wall · put wall</div>'+
+      '<div class="cl">Price, VIX and dealer walls</div>'+
       '<div class="leg">'+
         '<span class="toggle-btn active" data-idx="0" style="--tc:#378ADD">SPY</span>'+
         '<span class="toggle-btn active" data-idx="1" style="--tc:#9b59b6">QQQ</span>'+
@@ -1664,26 +1778,22 @@ function buildUI(data){
       '<div style="position:relative;width:100%;height:90px;margin-top:6px"><canvas id="c3"></canvas></div>'+
     '</div>'+
     '<div class="card">'+
-      '<div class="cl">RSI-14 · SKEW · VIX term spread</div>'+
+      '<div class="cl">RSI, SKEW and the VIX term spread</div>'+
       '<div class="leg"><span style="font-size:11px;color:#3B6D11;font-weight:500">RSI-14 (left)</span><span style="font-size:11px;color:#9b59b6;font-weight:500;margin-left:8px">SKEW (right)</span><span class="lb" style="background:rgba(163,45,45,0.25);margin-left:8px"></span><span style="font-size:11px;color:#888">Oversold &lt;30</span><span class="lb" style="background:rgba(186,117,23,0.25);margin-left:8px"></span><span style="font-size:11px;color:#888">Overbought &gt;70</span></div>'+
       '<div style="position:relative;width:100%;height:280px"><canvas id="c4"></canvas></div>'+
       '<div style="position:relative;width:100%;height:120px;margin-top:16px"><canvas id="c5"></canvas></div>'+
     '</div>'+
-    '<div class="card"><div class="cl">Portfolio buy zone assessment</div>'+
-      '<div class="opp '+(inBuy?'opp-g':approaching?'opp-a':'opp-b')+'"><div class="opp-t">'+(inBuy?'Active buy zone — deploy capital':approaching?'Approaching buy zone — prepare':'Not a buy zone — hold cash for better entry')+'</div><div class="opp-body">'+info.port+'</div></div>'+
-      '<div class="two-col">'+
-        '<div><div class="prog-label">VIX \u2192 target 25+</div><div class="prog-val">+'+vixTgt.toFixed(1)+' pts needed</div><div class="pw"><div class="pb" style="width:'+Math.min(100,last.v/25*100).toFixed(0)+'%;background:'+(last.v>22?'#A32D2D':last.v>19?'#BA7517':'#639922')+'"></div></div><div class="prog-sub">Current '+last.v.toFixed(2)+' \u2192 25.00</div></div>'+
-        '<div><div class="prog-label">GEX \u2192 target below -$5B</div><div class="prog-val">'+(last.g<-5?'In zone':'$'+gexTgt.toFixed(1)+'B more needed')+'</div><div class="pw"><div class="pb" style="width:'+Math.min(100,Math.max(0,Math.abs(Math.min(0,last.g))/5*100)).toFixed(0)+'%;background:'+(last.g<-5?'#A32D2D':last.g<-3?'#BA7517':'#639922')+'"></div></div><div class="prog-sub">Current '+last.g.toFixed(2)+'B \u2192 below -5B</div></div>'+
-      '</div>'+
-      '<div style="margin-top:10px;padding-top:8px;border-top:0.5px solid #f0ede8;font-size:11px;color:#888">Cycle 1 buy zone: VIX 25.78 + GEX deeply neg \u00b7 SPY $629\u2013$659 \u00b7 +18% return in 7 weeks</div>'+
-    '</div>'+
-    '<div id="intelplaceholder"></div>'+'<div id="mag7placeholder"></div>'+
+      '<div class="card" id="crossAssetCard"><div class="cl">Cross-asset price chart</div>'+buildFlowCard(last, data)+'</div>')+
+    sec('mag7','Mag 7 scanner','Scores, oversold readings and squeeze setups','<div id="mag7placeholder"></div>')+
+    sec('intel','News and intelligence report','Loading…','<div id="intelplaceholder"></div>')+
+    sec('hist','Full history',total+' days logged',
     '<div class="card"><div class="cl">Full history</div>'+
       '<div class="hist-scroll" id="histScrollBox"><table id="histTable"><thead><tr><th>Date</th><th>SPY</th><th>SPY GEX</th><th>VIX</th><th>200MA</th><th>RSI</th><th>Fear</th><th>Bear</th><th>Bull</th><th>QQQ Bear</th><th>QQQ GEX</th><th>Signal</th></tr></thead><tbody id="histTbody">'+tableRows+'</tbody></table></div>'+
       '<div class="hist-footer"><span id="histCountLabel">Showing last '+Math.min(DEFAULT_HIST_DAYS,total)+' of '+total+' days</span>'+
       (total>DEFAULT_HIST_DAYS?'<button class="hist-toggle" id="histToggleBtn">Show all '+total+' days</button>':'')+
       '</div>'+
-    '</div>';
+    '</div>'+
+    '');
 
   setTimeout(function(){
     updateCharts();
@@ -1716,6 +1826,7 @@ function buildUI(data){
     fetchIntel().then(function(intel){
       var iph=document.getElementById('intelplaceholder');
       if(iph)iph.outerHTML=buildIntelCard(intel);
+      if(intel)setSum('sum-intel','Report for '+qaEsc(intel.date||'')+': '+qaEsc(String(intel.overall_signal||'').toLowerCase()));
     });
     Promise.all([fetchMag7(),fetchMag7Signals()]).then(function(results){
       var m7=results[0],sig=results[1];
@@ -1729,6 +1840,25 @@ function buildUI(data){
   },50);
 }
 
+// Remember which sections a visitor keeps open (survives the 5-minute refresh;
+// localStorage is a per-viewer convenience and is optional).
+var OPEN_SECS=(function(){try{return new Set(JSON.parse(localStorage.getItem('gexOpenSecs')||'[]'));}catch(e){return new Set();}})();
+function redrawCharts(){
+  try{updateCharts();}catch(e){}
+  try{renderSparklines(ALL_DATA);}catch(e){}
+  try{renderCrossAssetChart(ALL_DATA);}catch(e){}
+  try{if(typeof ALL_MAG7!=='undefined'&&ALL_MAG7&&ALL_MAG7.length)renderMag7Sparks(ALL_MAG7);}catch(e){}
+}
+function wireSections(){
+  document.querySelectorAll('details.sec').forEach(function(d){
+    if(OPEN_SECS.has(d.id))d.open=true;
+    d.addEventListener('toggle',function(){
+      if(d.open)OPEN_SECS.add(d.id);else OPEN_SECS.delete(d.id);
+      try{localStorage.setItem('gexOpenSecs',JSON.stringify([...OPEN_SECS]));}catch(e){}
+      if(d.open&&d.querySelector('canvas'))requestAnimationFrame(redrawCharts);
+    });
+  });
+}
 async function init(){
   try{
     const text=await fetchCSV();
@@ -1745,6 +1875,7 @@ async function init(){
       if(br.ok)window.BUY_ALERTS=await br.json();
     }catch(_e){}
     buildUI(data);
+    wireSections();
     buildQuickAction(data[data.length-1].d);
     buildNewsDips();
     buildMoneyFlow();
@@ -1755,7 +1886,7 @@ async function init(){
     }).catch(function(e){console.error('regime:',e);});
     const last=data[data.length-1];
     document.getElementById('statusDot').style.background='#639922';
-    document.getElementById('statusTxt').textContent='Live · last: '+last.d;
+    document.getElementById('statusTxt').textContent='Updated '+last.d;
   }catch(e){
     document.getElementById('statusDot').style.background='#E24B4A';
     document.getElementById('statusTxt').textContent='Error loading data';
