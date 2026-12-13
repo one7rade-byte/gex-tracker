@@ -1571,9 +1571,30 @@ function buildUI(data){
     if(u.indexOf('NEUTRAL')>=0)return{bc:'b-hold',label:'Neutral'};
     return{bc:'b-hold',label:s?s.split(' ')[0]:'—'};
   }
+  // Rows logged before the v2 rule (Aug 2026) still carry the v1 wording,
+  // where "RED EXIT - neg GEX + VIX elevated" and "RED Watch - GEX deeply neg"
+  // were the dip setups that v2 renamed STRONG BUY / BUY WATCH (Jun 10 and
+  // Jul 29 are v2's own examples). Re-read only those rows with the v2 rule in
+  // gex_tracker.compute_signal, from the row's own stored inputs. Display only:
+  // the stored signal column is unchanged.
+  const _negStreak={};
+  (function(){let st=0;data.forEach(function(r){_negStreak[r.d]=st;st=(r.g<0)?st+1:0;});})();
+  function legacyV2(e){
+    const u=e.sig||'';
+    if(u.indexOf('RED EXIT - neg GEX + VIX elevated')!==0&&u.indexOf('RED Watch - GEX deeply neg')!==0)return null;
+    const g=e.g,v=e.v,r=(e.rsi!=null)?e.rsi:50,st=_negStreak[e.d]||0,bw=e.termStruct==='backwardation';
+    if(g==null||v==null)return null;
+    if(g<-10&&r<50&&v>18&&st>=3)return'STRONG BUY - deep neg GEX + oversold + fear elevated';
+    if(g<-5&&r<57&&v>17)return'BUY WATCH - neg GEX + RSI neutral + vol elevated';
+    if(g<-5&&v>21&&(bw||(g<-15&&v>20.5))&&r<65)return'RED EXIT - confirmed stress: deep neg GEX + VIX spike';
+    if(g<0&&r>70)return'AMBER Caution - overbought pullback, tighten stops only';
+    if(g<0&&v<19)return'AMBER Caution - neg GEX, watch VIX';
+    return null; // v2 has no clear read: keep the logged label
+  }
   function buildTableRows(rows){
     return rows.map(function(e){
-    const si=sigBadge(e.sig),label=si.label;
+    const v2=legacyV2(e);
+    const si=sigBadge(v2||e.sig),label=si.label;
     const gC=e.g<0?'#A32D2D':e.g<3?'#BA7517':'#3B6D11',vC=e.v<=17?'#3B6D11':e.v<=19?'#BA7517':'#A32D2D';
     const fs=e.fearScore!==null?e.fearScore:'—',bs=e.bearScore!==null?e.bearScore:'—',bls=e.bullScore!==null?e.bullScore:'—';
     const qb=e.qqqBear!==null?e.qqqBear:'—',qg=e.qqqGex!==null?(e.qqqGex>=0?'+':'')+e.qqqGex.toFixed(1)+'B':'—';
