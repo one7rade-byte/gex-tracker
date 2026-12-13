@@ -95,6 +95,8 @@ jobs:
       # the Telegram summary (quick_action.json).
       - name: Quick action
         continue-on-error: true
+        env:
+          BUY_DIP_FILTER: ${{ vars.BUY_DIP_FILTER || 'on' }}
         run: python quick_action.py
 
       # News-shock read: Mag 7 + any S&P 500 stock with a shock drop in the

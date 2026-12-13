@@ -30,6 +30,7 @@
    "regime_signal": "CAUTION",
    "below_20d_high": -0.0776,
    "status": "ok",
+   "flag": null,
    "ret_5d": 0.0431,
    "lowest_next_5d": 650.34,
    "lower_low": false,
@@ -42,6 +43,7 @@
    "regime_signal": "STRONG_BUY",
    "below_20d_high": -0.0449,
    "status": "ok",
+   "flag": null,
    "ret_5d": 0.0214,
    "lowest_next_5d": 737.76,
    "lower_low": false,
@@ -54,6 +56,7 @@
    "regime_signal": "STRONG_BUY",
    "below_20d_high": -0.0403,
    "status": "ok",
+   "flag": null,
    "ret_5d": 0.0306,
    "lowest_next_5d": 741.0,
    "lower_low": false,
@@ -66,6 +69,7 @@
    "regime_signal": "STRONG_BUY",
    "below_20d_high": -0.0338,
    "status": "ok",
+   "flag": null,
    "ret_5d": 0.0553,
    "lowest_next_5d": 741.69,
    "lower_low": false,
@@ -78,6 +82,7 @@
    "regime_signal": "STRONG_BUY",
    "below_20d_high": -0.0346,
    "status": "review",
+   "flag": "lower low after",
    "ret_5d": 0.0008,
    "lowest_next_5d": 733.0,
    "lower_low": true,
@@ -90,12 +95,263 @@
    "regime_signal": "DEFENSIVE",
    "below_20d_high": -0.1068,
    "status": "ok",
+   "flag": null,
    "ret_5d": 0.0625,
    "lowest_next_5d": 716.7,
    "lower_low": false,
    "checked_on": "2026-11-30"
   }
  ],
+ "candidates": {
+  "2026-03-30": {
+   "fired": true,
+   "held_back": null
+  },
+  "2026-06-05": {
+   "fired": false,
+   "held_back": "SPY only 2.9% below its 20-day high (needs 3%)"
+  },
+  "2026-06-08": {
+   "fired": false,
+   "held_back": "SPY only 2.7% below its 20-day high (needs 3%)"
+  },
+  "2026-06-09": {
+   "fired": false,
+   "held_back": "SPY only 3.0% below its 20-day high (needs 3%)"
+  },
+  "2026-06-10": {
+   "fired": true,
+   "held_back": null
+  },
+  "2026-06-17": {
+   "fired": false,
+   "held_back": "SPY only 2.5% below its 20-day high (needs 3%)"
+  },
+  "2026-06-22": {
+   "fired": false,
+   "held_back": "SPY only 2.0% below its 20-day high (needs 3%)"
+  },
+  "2026-06-23": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-06-24": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-06-25": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-06-26": {
+   "fired": true,
+   "held_back": null
+  },
+  "2026-07-02": {
+   "fired": false,
+   "held_back": "SPY only 1.6% below its 20-day high (needs 3%)"
+  },
+  "2026-07-08": {
+   "fired": false,
+   "held_back": "SPY only 1.2% below its 20-day high (needs 3%)"
+  },
+  "2026-07-13": {
+   "fired": false,
+   "held_back": "SPY only 0.8% below its 20-day high (needs 3%)"
+  },
+  "2026-07-20": {
+   "fired": false,
+   "held_back": "SPY only 1.7% below its 20-day high (needs 3%)"
+  },
+  "2026-07-23": {
+   "fired": false,
+   "held_back": "SPY only 2.2% below its 20-day high (needs 3%)"
+  },
+  "2026-07-24": {
+   "fired": false,
+   "held_back": "SPY only 2.1% below its 20-day high (needs 3%)"
+  },
+  "2026-07-27": {
+   "fired": false,
+   "held_back": "SPY only 2.1% below its 20-day high (needs 3%)"
+  },
+  "2026-07-28": {
+   "fired": false,
+   "held_back": "SPY only 1.9% below its 20-day high (needs 3%)"
+  },
+  "2026-07-29": {
+   "fired": true,
+   "held_back": null
+  },
+  "2026-07-30": {
+   "fired": false,
+   "held_back": "SPY only 1.8% below its 20-day high (needs 3%)"
+  },
+  "2026-08-24": {
+   "fired": false,
+   "held_back": "SPY only 1.9% below its 20-day high (needs 3%)"
+  },
+  "2026-08-25": {
+   "fired": false,
+   "held_back": "SPY only 1.5% below its 20-day high (needs 3%)"
+  },
+  "2026-08-26": {
+   "fired": false,
+   "held_back": "SPY only 1.5% below its 20-day high (needs 3%)"
+  },
+  "2026-08-31": {
+   "fired": false,
+   "held_back": "SPY only 1.4% below its 20-day high (needs 3%)"
+  },
+  "2026-09-01": {
+   "fired": false,
+   "held_back": "SPY only 2.1% below its 20-day high (needs 3%)"
+  },
+  "2026-09-04": {
+   "fired": false,
+   "held_back": "SPY only 1.0% below its 20-day high (needs 3%)"
+  },
+  "2026-09-08": {
+   "fired": false,
+   "held_back": "SPY only 1.5% below its 20-day high (needs 3%)"
+  },
+  "2026-09-09": {
+   "fired": false,
+   "held_back": "SPY only 2.0% below its 20-day high (needs 3%)"
+  },
+  "2026-09-10": {
+   "fired": false,
+   "held_back": "SPY only 2.6% below its 20-day high (needs 3%)"
+  },
+  "2026-09-14": {
+   "fired": false,
+   "held_back": "SPY only 1.6% below its 20-day high (needs 3%)"
+  },
+  "2026-09-15": {
+   "fired": false,
+   "held_back": "SPY only 2.0% below its 20-day high (needs 3%)"
+  },
+  "2026-09-16": {
+   "fired": false,
+   "held_back": "SPY only 2.5% below its 20-day high (needs 3%)"
+  },
+  "2026-09-17": {
+   "fired": false,
+   "held_back": "SPY only 1.4% below its 20-day high (needs 3%)"
+  },
+  "2026-09-18": {
+   "fired": false,
+   "held_back": "SPY only 1.5% below its 20-day high (needs 3%)"
+  },
+  "2026-09-28": {
+   "fired": false,
+   "held_back": "SPY only 1.0% below its 20-day high (needs 3%)"
+  },
+  "2026-09-29": {
+   "fired": false,
+   "held_back": "SPY only 1.2% below its 20-day high (needs 3%)"
+  },
+  "2026-09-30": {
+   "fired": false,
+   "held_back": "SPY only 1.4% below its 20-day high (needs 3%)"
+  },
+  "2026-10-01": {
+   "fired": false,
+   "held_back": "SPY only 1.2% below its 20-day high (needs 3%)"
+  },
+  "2026-10-14": {
+   "fired": false,
+   "held_back": "SPY only 1.2% below its 20-day high (needs 3%)"
+  },
+  "2026-10-15": {
+   "fired": false,
+   "held_back": "SPY only 0.9% below its 20-day high (needs 3%)"
+  },
+  "2026-10-16": {
+   "fired": false,
+   "held_back": "SPY only 2.0% below its 20-day high (needs 3%)"
+  },
+  "2026-10-19": {
+   "fired": false,
+   "held_back": "SPY only 1.6% below its 20-day high (needs 3%)"
+  },
+  "2026-10-22": {
+   "fired": false,
+   "held_back": "SPY only 1.9% below its 20-day high (needs 3%)"
+  },
+  "2026-10-23": {
+   "fired": false,
+   "held_back": "SPY only 2.5% below its 20-day high (needs 3%)"
+  },
+  "2026-10-26": {
+   "fired": false,
+   "held_back": "SPY only 1.8% below its 20-day high (needs 3%)"
+  },
+  "2026-10-30": {
+   "fired": false,
+   "held_back": "SPY only 3.0% below its 20-day high (needs 3%)"
+  },
+  "2026-11-02": {
+   "fired": true,
+   "held_back": null
+  },
+  "2026-11-03": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-11-05": {
+   "fired": false,
+   "held_back": "not 3% below the last alert in this selloff (752.10)"
+  },
+  "2026-11-06": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-11-10": {
+   "fired": false,
+   "held_back": "SPY only 3.0% below its 20-day high (needs 3%)"
+  },
+  "2026-11-12": {
+   "fired": false,
+   "held_back": "SPY only 2.1% below its 20-day high (needs 3%)"
+  },
+  "2026-11-13": {
+   "fired": false,
+   "held_back": "SPY only 2.4% below its 20-day high (needs 3%)"
+  },
+  "2026-11-16": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-11-17": {
+   "fired": false,
+   "held_back": "not 3% below the last alert in this selloff (752.10)"
+  },
+  "2026-11-18": {
+   "fired": false,
+   "held_back": "not 3% below the last alert in this selloff (752.10)"
+  },
+  "2026-11-20": {
+   "fired": true,
+   "held_back": null
+  },
+  "2026-12-04": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-12-07": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-12-08": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-12-09": {
+   "fired": false,
+   "held_back": "SPY is not at a 10-day closing low"
+  }
+ },
  "label_fixes": {
   "2026-03-30": {
    "logged": "RED Watch - GEX deeply neg",

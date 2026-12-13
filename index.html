@@ -1453,9 +1453,20 @@ function renderCrossAssetChart(data){
     ctx2.restore();
   }};
 
-  // Mark buy signals (mild_risk_on with neg GEX)
-  var buySignals=data.map(function(e){
-    return(e.flowRegime==='mild_risk_on'&&e.g<-5)?spyN[data.indexOf(e)]:null;
+  // Buy markers follow the dip-only filter (buy_alerts.json), the same gate
+  // as the Telegram buy alert. Older buy-zone days that the filter held back
+  // stay as small grey "setup" dots. Without the file, the old marks show.
+  var _BA=window.BUY_ALERTS||null;
+  var _dipSet={};((_BA&&_BA.alerts)||[]).forEach(function(a){_dipSet[a.date]=1;});
+  var _oldBuy=function(e){return e.flowRegime==='mild_risk_on'&&e.g<-5;};
+  var buySignals=data.map(function(e,i){
+    if(!_BA)return _oldBuy(e)?spyN[i]:null;
+    return _dipSet[e.d]?spyN[i]:null;
+  });
+  var setupSignals=data.map(function(e,i){
+    if(!_BA||_dipSet[e.d])return null;
+    var c=(_BA.candidates||{})[e.d];
+    return(_oldBuy(e)||(c&&!c.fired))?spyN[i]:null;
   });
 
   // Set initial view to last 40 days
@@ -1473,8 +1484,10 @@ function renderCrossAssetChart(data){
        pointRadius:1,backgroundColor:'transparent',spanGaps:true,order:4},
       {label:'10Y',data:yieldN,borderColor:'#e67e22',borderWidth:1.5,borderDash:[8,3],tension:0.35,
        pointRadius:1,backgroundColor:'transparent',spanGaps:true,order:5},
-      {label:'Buy zone',data:buySignals,borderColor:'transparent',backgroundColor:'#27ae60',
-       pointRadius:6,pointStyle:'triangle',showLine:false,order:0},
+      {label:'Dip buy alert',data:buySignals,borderColor:'transparent',backgroundColor:'#27ae60',
+       pointRadius:7,pointStyle:'triangle',showLine:false,order:0},
+      {label:'Setup, not a dip',data:setupSignals,borderColor:'#b8b4ac',backgroundColor:'transparent',
+       pointRadius:3,pointStyle:'circle',borderWidth:1,showLine:false,order:0},
     ]},
     options:{responsive:true,maintainAspectRatio:false,
       interaction:{mode:'index',intersect:false},
@@ -1714,9 +1727,22 @@ function buildUI(data){
     const fx=(BA.label_fixes||{})[e.d];
     let shown=v2||e.sig,fixNote='';
     if(fx&&sigBadge(fx.current_rule).label!==sigBadge(shown).label){shown=fx.current_rule;fixNote=' title="Logged as: '+qaEsc(e.sig)+'"';}
-    const si=sigBadge(shown),label=si.label;
+    let si=sigBadge(shown),label=si.label;
     const dip=(BA.alerts||[]).find(function(a){return a.date===e.d;});
-    const dipTag=dip?' <span class="badge '+(dip.status==='review'?'ba':'b-sbuy')+'" title="Dip buy alert; 5-day check: '+qaEsc(dip.status)+'">🎯 Dip alert'+(dip.status==='review'?' · review':dip.status==='ok'?' ✓':'')+'</span>':'';
+    const cand=(BA.candidates||{})[e.d];
+    // A buy-label day that the dip filter held back reads as a muted "Setup".
+    if(!dip&&cand&&!cand.fired&&(label==='Strong Buy'||label==='Buy Watch')){
+      fixNote=' title="'+qaEsc(label+': no alert. '+(cand.held_back||'dip filter not met'))+'"';
+      si={bc:'b-hold',label:'Setup'};label='Setup';
+    }
+    let dipTag='';
+    if(dip){
+      const r5=dip.ret_5d!=null?(dip.ret_5d>=0?'+':'')+(dip.ret_5d*100).toFixed(1)+'% in 5 days':'';
+      const t=dip.status==='ok'?['b-sbuy','Dip buy · held up ✓']:
+              dip.status==='review'?['ba','Dip buy · flagged: '+(dip.flag||'check')]:
+              ['bb','Dip buy · pending (<5 days)'];
+      dipTag=' <span class="badge '+t[0]+'" title="'+qaEsc(r5)+'">'+t[1]+'</span>';
+    }
     const gC=e.g<0?'#A32D2D':e.g<3?'#BA7517':'#3B6D11',vC=e.v<=17?'#3B6D11':e.v<=19?'#BA7517':'#A32D2D';
     const fs=e.fearScore!==null?e.fearScore:'—',bs=e.bearScore!==null?e.bearScore:'—',bls=e.bullScore!==null?e.bullScore:'—';
     const qb=e.qqqBear!==null?e.qqqBear:'—',qg=e.qqqGex!==null?(e.qqqGex>=0?'+':'')+e.qqqGex.toFixed(1)+'B':'—';

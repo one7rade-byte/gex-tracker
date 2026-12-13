@@ -319,6 +319,19 @@ def main():
                                           (f"regime {signal.lower()}", signal in ("DEFENSIVE", "CRISIS"))) if on)
     lad = ladder_read(date, spy)
     buy = signal in ("STRONG_BUY", "BUY_WATCH")
+    # Dip-only filter (buy_filter.py), same gate as the Telegram buy alert:
+    # a buy setup counts as a buy only at a filtered dip low. BUY_DIP_FILTER=off
+    # or a missing buy_alerts.json keeps the old behaviour.
+    setup_only, held_back = False, ""
+    try:
+        import buy_filter
+        bf = buy_filter.today_status(date)
+        if bf is not None:
+            fired = bool(bf.get("fired"))
+            setup_only, held_back = buy and not fired, bf.get("held_back") or ""
+            buy = fired
+    except Exception as e:
+        print(f"  (buy filter skipped: {e})")
     # "Follow the whales": at least one confirmation must come from dealer
     # positioning / price (GEX positive 2 days, or SPY back above zero gamma).
     # Without this, calm-before-the-storm days (e.g. 2026-10-30: contango, VIX
@@ -369,6 +382,9 @@ def main():
     elif buy:
         action, tone = "WAIT FOR CONFIRMATION", "amber"
         head = f"Buy setup is building, but only {n_conf}/5 confirmations. Don't be first."
+    elif setup_only:
+        action, tone = "WAIT FOR A DIP LOW", "amber"
+        head = f"Buy setup, but not at a dip low yet: {held_back or 'filter not met'}. No alert."
     elif signal == "CAUTION":
         action, tone = "TIGHTEN", "amber"
         head = "Regime weakening. No new size; not a sell signal on its own."

@@ -102,7 +102,8 @@ def evaluate(px, reg):
                 ret = px[dates[j]] / c - 1
                 low = min(px[x] for x in dates[i + 1:j + 1])
                 ll = low <= c * (1 - RULES["lower_low"])
-                chk = {"status": "review" if (ret < RULES["min_ret"] or ll) else "ok",
+                flag = "lower low after" if ll else ("weak 5-day gain" if ret < RULES["min_ret"] else None)
+                chk = {"status": "review" if flag else "ok", "flag": flag,
                        "ret_5d": round(ret, 4), "lowest_next_5d": round(low, 2),
                        "lower_low": ll, "checked_on": dates[j]}
             alerts.append({"date": d, "spy": round(c, 2), "kind": "panic" if (panic and not base) else "regime",
@@ -121,7 +122,8 @@ def main():
         if rs and LABEL.get(rs) and LABEL[rs] != r.get("signal"):
             labels[d] = {"logged": r.get("signal", ""), "current_rule": LABEL[rs]}
     today = days[-1] if days else {}
-    out = {"enabled": ENABLED, "rules": RULES, "today": today, "alerts": alerts,
+    cand = {x["date"]: {"fired": x["fired"], "held_back": x["held_back"]} for x in days if x["candidate"]}
+    out = {"enabled": ENABLED, "rules": RULES, "today": today, "alerts": alerts, "candidates": cand,
            "label_fixes": labels,
            "summary": {"alerts": len(alerts),
                        "ok": sum(a["status"] == "ok" for a in alerts),
@@ -134,6 +136,16 @@ def main():
           f"{'FIRED' if today.get('fired') else 'no alert'}; {len(alerts)} alerts in history, "
           f"{out['summary']['review']} flagged for review; {len(labels)} label fixes")
     return out
+
+
+def today_status(date):
+    """For quick_action: {'fired', 'held_back', 'candidate'} for date, or None
+    when the filter is off or buy_alerts.json is for another day."""
+    if not ENABLED or not os.path.exists(OUT):
+        return None
+    with open(OUT, encoding="utf-8") as fh:
+        t = json.load(fh).get("today", {})
+    return t if t.get("date") == date else None
 
 
 def headline_override(signal, date=None):
@@ -165,7 +177,7 @@ def telegram_lines():
     lines = []
     for a in d.get("alerts", []):
         if a.get("checked_on") == today:
-            tag = "✅ held up" if a["status"] == "ok" else "⚠️ review this alert"
+            tag = "✅ held up" if a["status"] == "ok" else f"⚠️ flagged: {a.get('flag')}"
             lines.append(f"Buy alert check {a['date']}: SPY {a['ret_5d']*100:+.1f}% in 5 days"
                          f"{', lower low followed' if a['lower_low'] else ''} — {tag}")
     return "\n".join(lines)
