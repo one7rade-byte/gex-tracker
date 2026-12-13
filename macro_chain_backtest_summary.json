@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-12-12T23:49:46+00:00",
+  "rules": {
+    "frozen_on": "2026-12-12",
+    "lookback_days": 10,
+    "pct_window": 756,
+    "pct_min_obs": 252,
+    "pct_trigger": 90,
+    "floors": {
+      "ovx": 5.0,
+      "curve": 0.02,
+      "rbob": 0.08,
+      "xle_qqq": 0.04,
+      "breakeven": 0.1
+    },
+    "oil_alert_count": 3,
+    "oil_watch_count": 2,
+    "rate": {
+      "y2_jump_bp": 15,
+      "flattener_window": 20,
+      "ff_jump_bp": 10
+    },
+    "plateau_trigger": 3
+  },
+  "date_range": [
+    "2008-01-02",
+    "2026-12-11"
+  ],
+  "tier1_oil": {
+    "spike_20pct": {
+      "spikes": 14,
+      "caught_by_alert": 10,
+      "median_lead_trading_days": 5.5,
+      "alert_clusters": 25,
+      "alerts_followed_by_spike_within_40d": 9,
+      "hit_rate": 0.36,
+      "base_rate_any_day": 0.12,
+      "episodes": [
+        {
+          "spike_day": "2008-03-06",
+          "alert_near": true,
+          "lead_trading_days": 11,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2009-05-26",
+          "alert_near": true,
+          "lead_trading_days": 15,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2009-10-19",
+          "alert_near": true,
+          "lead_trading_days": 2,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2011-03-02",
+          "alert_near": true,
+          "lead_trading_days": 5,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2011-11-16",
+          "alert_near": false,
+          "lead_trading_days": null,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2016-04-20",
+          "alert_near": true,
+          "lead_trading_days": 1,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2016-12-12",
+          "alert_near": true,
+          "lead_trading_days": 7,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2020-11-23",
+          "alert_near": false,
+          "lead_trading_days": null,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2021-02-24",
+          "alert_near": true,
+          "lead_trading_days": 6,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2022-01-18",
+          "alert_near": false,
+          "lead_trading_days": null,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2022-06-07",
+          "alert_near": false,
+          "lead_trading_days": null,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2025-06-12",
+          "alert_near": true,
+          "lead_trading_days": -1,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2026-03-05",
+          "alert_near": true,
+          "lead_trading_days": 3,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2026-09-09",
+          "alert_near": true,
+          "lead_trading_days": 15,
+          "note": "negative lead = alert came after the spike day"
+        }
+      ]
+    },
+    "spike_25pct": {
+      "spikes": 7,
+      "caught_by_alert": 5,
+      "median_lead_trading_days": 8,
+      "alert_clusters": 25,
+      "alerts_followed_by_spike_within_40d": 4,
+      "hit_rate": 0.16,
+      "base_rate_any_day": 0.06,
+      "episodes": [
+        {
+          "spike_day": "2009-05-26",
+          "alert_near": true,
+          "lead_trading_days": 15,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2011-03-07",
+          "alert_near": true,
+          "lead_trading_days": 8,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2016-04-26",
+          "alert_near": true,
+          "lead_trading_days": 5,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2020-11-24",
+          "alert_near": false,
+          "lead_trading_days": null,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2022-01-18",
+          "alert_near": false,
+          "lead_trading_days": null,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2026-03-05",
+          "alert_near": true,
+          "lead_trading_days": 3,
+          "note": "negative lead = alert came after the spike day"
+        },
+        {
+          "spike_day": "2026-09-09",
+          "alert_near": true,
+          "lead_trading_days": 15,
+          "note": "negative lead = alert came after the spike day"
+        }
+      ]
+    }
+  },
+  "tier2_rates": {
+    "after_rate_signal_60d": {
+      "episodes": 35,
+      "avg_2y_change_bp": 20.0,
+      "avg_qqq_minus_spy": 0.0183,
+      "qqq_lagged_share": 0.343
+    },
+    "after_rate_signal_20d": {
+      "episodes": 35,
+      "avg_2y_change_bp": 7.7429,
+      "avg_qqq_minus_spy": 0.0022,
+      "qqq_lagged_share": 0.514
+    },
+    "after_oil_alert_60d": {
+      "episodes": 25,
+      "avg_2y_change_bp": 12.7917,
+      "avg_qqq_minus_spy": 0.0201,
+      "qqq_lagged_share": 0.292
+    },
+    "all_days_60d": {
+      "avg_2y_change_bp": 3.1822,
+      "avg_qqq_minus_spy": 0.0149
+    }
+  },
+  "tier3_plateau": {
+    "plateau_with_rate_signal (DE-RISK)": {
+      "n": 138,
+      "avg_60d_vs_spy": -0.0291,
+      "lagged_spy_share": 0.536
+    },
+    "plateau_without_rate_signal": {
+      "n": 773,
+      "avg_60d_vs_spy": 0.0552,
+      "lagged_spy_share": 0.31
+    },
+    "no_plateau": {
+      "n": 7212,
+      "avg_60d_vs_spy": 0.04,
+      "lagged_spy_share": 0.358
+    },
+    "by_era": {
+      "2008_2016": {
+        "DE-RISK": {
+          "n": 14,
+          "avg_60d_vs_spy": -0.0398,
+          "lagged_spy_share": 0.286
+        },
+        "no_plateau": {
+          "n": 3265,
+          "avg_60d_vs_spy": 0.0391,
+          "lagged_spy_share": 0.364
+        }
+      },
+      "2017_present": {
+        "DE-RISK": {
+          "n": 124,
+          "avg_60d_vs_spy": -0.0279,
+          "lagged_spy_share": 0.565
+        },
+        "no_plateau": {
+          "n": 3947,
+          "avg_60d_vs_spy": 0.0408,
+          "lagged_spy_share": 0.353
+        }
+      }
+    }
+  },
+  "note": "Small sample: only a handful of real oil spikes since 2008. Treat every number as a hypothesis; rules were frozen before this ran."
+}
