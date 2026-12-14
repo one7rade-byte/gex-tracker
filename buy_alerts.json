@@ -16,11 +16,11 @@
   "min_ret": 0.01
  },
  "today": {
-  "date": "2026-12-11",
-  "regime_signal": "HOLD",
-  "candidate": false,
+  "date": "2026-12-14",
+  "regime_signal": "STRONG_BUY",
+  "candidate": true,
   "fired": false,
-  "held_back": null
+  "held_back": "not 3% below the last alert in this selloff (689.81)"
  },
  "alerts": [
   {
@@ -350,6 +350,10 @@
   "2026-12-09": {
    "fired": false,
    "held_back": "SPY is not at a 10-day closing low"
+  },
+  "2026-12-14": {
+   "fired": false,
+   "held_back": "not 3% below the last alert in this selloff (689.81)"
   }
  },
  "label_fixes": {
@@ -783,6 +787,6 @@
   "ok": 5,
   "review": 1,
   "pending": 0,
-  "raw_buy_days": 60
+  "raw_buy_days": 61
  }
 }
