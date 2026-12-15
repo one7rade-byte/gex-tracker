@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "call": "HOLD: WAIT FOR A DIP LOW",
  "tone": "amber",
  "strong_buy": false,
@@ -8,7 +8,7 @@
   {
    "label": "Buy plan",
    "tone": "amber",
-   "text": "SPY -10.5% from its Oct 6 high. Normal correction, 1 buy; 1 of 1 done"
+   "text": "SPY -11.2% from its Oct 6 high. Normal correction, 1 buy; 1 of 1 done"
   },
   {
    "label": "Dip filter",
@@ -18,7 +18,7 @@
   {
    "label": "Regime",
    "tone": "gray",
-   "text": "Strong Buy (shown as Setup: not at a dip low)"
+   "text": "Buy Watch (shown as Setup: not at a dip low)"
   },
   {
    "label": "Fear and credit",
@@ -28,12 +28,12 @@
   {
    "label": "Money flow",
    "tone": "amber",
-   "text": "Risk-Off Flows, risk appetite 6th percentile; be patient on adds"
+   "text": "Risk-Off Flows, risk appetite 5th percentile; be patient on adds"
   },
   {
    "label": "Oil and rates",
    "tone": "gray",
-   "text": "Oil calm, rates calm; plateau watch: SPY, QQQ, MSFT, GOOGL"
+   "text": "Oil calm, rates calm; plateau watch: SPY, QQQ, MSFT, NVDA"
   },
   {
    "label": "Yield curve",
@@ -42,7 +42,7 @@
   }
  ],
  "inputs": {
-  "regime_signal": "STRONG_BUY",
+  "regime_signal": "BUY_WATCH",
   "dip_fired": false,
   "dip_setup": true,
   "plan_hit_today": false,
