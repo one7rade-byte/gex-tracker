@@ -1,0 +1,180 @@
+{
+  "generated_at": "2026-12-13T00:02:28+00:00",
+  "crude_up_to_gas": {
+    "note": "no gas data"
+  },
+  "crude_down_to_gas": {
+    "note": "no gas data"
+  },
+  "gas_to_cpi": {
+    "note": "no CPI data"
+  },
+  "market_prices_hike_ahead": {
+    "note": "no Fed data"
+  },
+  "hike_to_prime": {
+    "note": "no Fed data"
+  },
+  "hike_to_savings_avg": {
+    "note": "no Fed data"
+  },
+  "hike_to_12m_cd_avg": {
+    "note": "no Fed data"
+  },
+  "oil_alert_lead": {
+    "to_2y_plus_25bp": {
+      "n": 14,
+      "unit": "days",
+      "median": 38.5,
+      "typical_range": [
+        27.5,
+        62.8
+      ],
+      "min_max": [
+        7,
+        151
+      ],
+      "small_sample": false,
+      "episodes": [
+        {
+          "alert": "2008-02-20",
+          "days_to_2y_plus25bp": 64,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2009-01-06",
+          "days_to_2y_plus25bp": 34,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2009-05-04",
+          "days_to_2y_plus25bp": 32,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2009-10-15",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2011-02-23",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2013-07-09",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2015-02-03",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2015-04-17",
+          "days_to_2y_plus25bp": 151,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2015-10-08",
+          "days_to_2y_plus25bp": 29,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2016-02-25",
+          "days_to_2y_plus25bp": 15,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2016-04-19",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2016-08-15",
+          "days_to_2y_plus25bp": 91,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2016-10-11",
+          "days_to_2y_plus25bp": 43,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2016-12-01",
+          "days_to_2y_plus25bp": 102,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2019-09-16",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2020-04-02",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2021-01-07",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2022-03-01",
+          "days_to_2y_plus25bp": 7,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2024-10-10",
+          "days_to_2y_plus25bp": 27,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2025-01-13",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2025-06-13",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2026-01-21",
+          "days_to_2y_plus25bp": 58,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2026-05-01",
+          "days_to_2y_plus25bp": 18,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2026-07-13",
+          "days_to_2y_plus25bp": 59,
+          "days_to_next_hike": null
+        },
+        {
+          "alert": "2026-10-23",
+          "days_to_2y_plus25bp": null,
+          "days_to_next_hike": null
+        }
+      ]
+    },
+    "to_next_hike": {
+      "n": 0,
+      "unit": "days",
+      "note": "no usable episodes (data missing?)",
+      "episodes": []
+    },
+    "alerts_with_no_2y_move_in_180d": 11,
+    "alerts_with_no_hike_in_365d": 25
+  },
+  "caveats": [
+    "Savings and CD numbers are FDIC national averages, monthly, since 2009; they are dominated by big banks and understate how fast online high-yield accounts reprice.",
+    "Hike episodes: about 17 (2004-06), 9 (2015-18), 11 (2022-23). Small n; read ranges, not points.",
+    "Crude-to-gas uses EIA's Monday retail survey; weekly granularity, so +/-1 week."
+  ]
+}

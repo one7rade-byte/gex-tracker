@@ -204,6 +204,16 @@ def build_message(gex, regime, mag7):
 
     # Get plain English
     headline, summary, action = plain_english_regime(signal, composite, hyg, vix, gex_b, rsi)
+    # Dip-only buy filter (buy_filter.py): the buy headline goes out only at a
+    # filtered dip low. The logged regime_signal is unchanged. BUY_DIP_FILTER=off
+    # turns this back to the old headline.
+    try:
+        import buy_filter
+        _ov = buy_filter.headline_override(signal, gex.get("date"))
+        if _ov:
+            headline, action = _ov
+    except Exception as e:
+        print(f"  (buy filter skipped: {e})")
 
     # Black swan warning
     bs_text = ""
@@ -399,6 +409,25 @@ def main():
                 main_msg = main_msg + "\n\n" + dq
     except Exception as e:
         print(f"  (dip quality skipped: {e})")
+    # Oil -> rates -> de-risk chain (macro_chain.json), same date guard.
+    try:
+        import macro_chain
+        with open(macro_chain.OUT_JSON, encoding="utf-8") as fh:
+            mc_date = json.load(fh).get("date")
+        if mc_date == gex.get("date"):
+            mc_lines = macro_chain.telegram_lines()
+            if mc_lines:
+                main_msg = main_msg + "\n\n" + mc_lines
+    except Exception as e:
+        print(f"  (macro chain skipped: {e})")
+    # Buy alert self-check: alerts whose 5-day check finished today.
+    try:
+        import buy_filter
+        bf_lines = buy_filter.telegram_lines()
+        if bf_lines:
+            main_msg = main_msg + "\n\n" + bf_lines
+    except Exception as e:
+        print(f"  (buy alert check skipped: {e})")
     send_telegram(main_msg)
 
     # Send deep analysis as second message
