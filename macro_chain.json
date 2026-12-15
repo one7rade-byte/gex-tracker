@@ -29,32 +29,32 @@
     "gauges": {
       "ovx": {
         "label": "Oil volatility (OVX) jumping",
-        "move_10d": -3.930000999999997,
-        "percentile": 28.571428571428573,
+        "move_10d": -3.2799989999999966,
+        "percentile": 33.2010582010582,
         "turning": false
       },
       "curve": {
         "label": "Crude curve tightening (front month beating the 12-month strip)",
-        "move_10d": -0.032083467398520304,
+        "move_10d": -0.03200727580745555,
         "percentile": 6.746031746031746,
         "turning": false
       },
       "rbob": {
         "label": "Gasoline futures surging",
-        "move_10d": -0.09353540137343108,
-        "percentile": 6.746031746031746,
+        "move_10d": -0.08209014128976233,
+        "percentile": 8.862433862433862,
         "turning": false
       },
       "xle_qqq": {
         "label": "Money rotating from tech into energy",
-        "move_10d": -0.03678805753599779,
-        "percentile": 24.735449735449734,
+        "move_10d": -0.03450760071467407,
+        "percentile": 25.925925925925927,
         "turning": false
       },
       "breakeven": {
         "label": "5-year inflation expectations rising",
-        "move_10d": -0.13000000000000034,
-        "percentile": 6.746031746031746,
+        "move_10d": -0.17000000000000037,
+        "percentile": 3.5714285714285716,
         "turning": false
       }
     }
@@ -68,9 +68,9 @@
       "bear_flattener": false,
       "fed_futures": false
     },
-    "y2": 4.72,
-    "y10": 4.86,
-    "y2_change_10d_bp": -12.0,
+    "y2": 4.67,
+    "y10": 4.84,
+    "y2_change_10d_bp": -17.0,
     "fed_futures_implied": 4.345000999999996
   },
   "derisk": [
@@ -173,25 +173,25 @@
     "top_flows": [
       {
         "pair": "stocks_vs_bonds",
-        "move_20d": -0.0981,
+        "move_20d": -0.1028,
         "toward": "long Treasuries",
         "away_from": "stocks"
       },
       {
         "pair": "energy_vs_tech",
-        "move_20d": -0.0576,
+        "move_20d": -0.0554,
         "toward": "tech",
         "away_from": "energy"
       },
       {
         "pair": "gold_vs_stocks",
-        "move_20d": 0.0315,
+        "move_20d": 0.0326,
         "toward": "gold",
         "away_from": "stocks"
       },
       {
         "pair": "junk_vs_treasuries",
-        "move_20d": -0.0299,
+        "move_20d": -0.0294,
         "toward": "Treasuries",
         "away_from": "junk bonds"
       },
@@ -227,8 +227,8 @@
     "risk_appetite_percentile": 4.8,
     "money_flow_state": "RISK-OFF FLOWS",
     "money_flow_strong_pairs_toward": [
-      "Treasuries",
       "bonds",
+      "Treasuries",
       "defensive sectors",
       "US stocks",
       "the dollar"
@@ -254,10 +254,10 @@
     },
     "oil_alert_to_next_hike": null
   },
-  "generated_at": "2026-12-15T19:01:14+00:00",
+  "generated_at": "2026-12-15T23:01:13+00:00",
   "summary_lines": [
     "Oil shock: CALM (0 of 5)",
-    "Rate-hike risk: CALM (no rate confirmation). 2Y 4.72%, -12.0bp in 10 days",
+    "Rate-hike risk: CALM (no rate confirmation). 2Y 4.67%, -17.0bp in 10 days",
     "Money flow: Money is moving out of stocks, energy and into long Treasuries, tech, gold. Money-flow card: RISK-OFF FLOWS, risk appetite 5th pct. Leading: Long-Term US Treasuries (20yr+), Gold, Bitcoin, High-Yield Credit.",
     "Stance: NORMAL: nothing in the oil-to-rates chain argues against the buy plan. Risk appetite is in its bottom 20%, so be patient on adds.",
     "Plateau list: SPY (PLATEAU WATCH, 4 signs), QQQ (PLATEAU WATCH, 4 signs), MSFT (PLATEAU WATCH, 4 signs), NVDA (PLATEAU WATCH, 4 signs), GOOGL (PLATEAU WATCH, 4 signs), AAPL (PLATEAU WATCH, 3 signs)"

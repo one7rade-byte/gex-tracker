@@ -3,22 +3,22 @@
  "call": "HOLD: WAIT FOR A DIP LOW",
  "tone": "amber",
  "strong_buy": false,
- "line": "Buy 1 came on Nov 19 at 716.76; a buy setup is building but SPY isn't at a dip low (not 3% below the last alert in this selloff (689.81)). Next buy only at a dip alert, or if SPY closes below 655.32 (deep-drop switch, Buy 2).",
+ "line": "Buy 1 came on Nov 19 at 716.76. Next buy only at a dip alert, or if SPY closes below 655.32 (deep-drop switch, Buy 2).",
  "reasons": [
   {
    "label": "Buy plan",
    "tone": "amber",
-   "text": "SPY -11.2% from its Oct 6 high. Normal correction, 1 buy; 1 of 1 done"
+   "text": "SPY -11.6% from its Oct 6 high. Normal correction, 1 buy; 1 of 1 done"
   },
   {
    "label": "Dip filter",
-   "tone": "amber",
-   "text": "Setup only, no alert: not 3% below the last alert in this selloff (689.81)"
+   "tone": "gray",
+   "text": "No buy setup today"
   },
   {
    "label": "Regime",
    "tone": "gray",
-   "text": "Buy Watch (shown as Setup: not at a dip low)"
+   "text": "Hold"
   },
   {
    "label": "Fear and credit",
@@ -42,9 +42,9 @@
   }
  ],
  "inputs": {
-  "regime_signal": "BUY_WATCH",
+  "regime_signal": "HOLD",
   "dip_fired": false,
-  "dip_setup": true,
+  "dip_setup": false,
   "plan_hit_today": false,
   "plan_zone_open": true,
   "plan_mode": "NORMAL",
