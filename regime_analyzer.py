@@ -167,6 +167,9 @@ def get_flow_regime(composite, hyg, dxy, vix):
     return "risk_off"
 
 
+STRONG_BUY_RSI_MAX = 40  # was 50 until 2026-11-28 (research P8(c))
+
+
 def get_regime_signal(composite, hyg, gex, rsi, skew, vix):
     """
     Final combined signal combining macro regime + GEX + RSI + SKEW.
@@ -180,9 +183,13 @@ def get_regime_signal(composite, hyg, gex, rsi, skew, vix):
         return "DEFENSIVE"
 
     # Strong buy: macro healthy + GEX deeply negative + oversold + panic hedging
+    # RSI leg tightened 50 -> 40 (research P8(c), 2026-11-28, WEEKLY_RESEARCH_LOG.md on
+    # claude/research): in deep history the RSI 40-50 fires were below the all-days
+    # base rate (2018+ proxy fwd20 +0.32% vs base +1.06%) while RSI<40 fires were
+    # 88.2% / +3.18%. RSI 40-50 setups still fall through to BUY_WATCH below.
     if (composite >= 1 and
         gex is not None and gex < -10 and
-        rsi is not None and rsi < 50 and
+        rsi is not None and rsi < STRONG_BUY_RSI_MAX and
         skew is not None and skew > 138 and
         vix is not None and vix > 17):
         return "STRONG_BUY"
