@@ -16,11 +16,11 @@
   "min_ret": 0.01
  },
  "today": {
-  "date": "2026-12-14",
-  "regime_signal": "STRONG_BUY",
-  "candidate": true,
+  "date": "2026-12-15",
+  "regime_signal": "HOLD",
+  "candidate": false,
   "fired": false,
-  "held_back": "not 3% below the last alert in this selloff (689.81)"
+  "held_back": null
  },
  "alerts": [
   {
