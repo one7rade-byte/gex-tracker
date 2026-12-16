@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-16",
+  "rules": {
+    "frozen_on": "2026-12-12",
+    "lookback_days": 10,
+    "pct_window": 756,
+    "pct_min_obs": 252,
+    "pct_trigger": 90,
+    "floors": {
+      "ovx": 5.0,
+      "curve": 0.02,
+      "rbob": 0.08,
+      "xle_qqq": 0.04,
+      "breakeven": 0.1
+    },
+    "oil_alert_count": 3,
+    "oil_watch_count": 2,
+    "rate": {
+      "y2_jump_bp": 15,
+      "flattener_window": 20,
+      "ff_jump_bp": 10
+    },
+    "plateau_trigger": 3
+  },
+  "oil": {
+    "level": "CALM",
+    "count": 0,
+    "available": 5,
+    "gauges": {
+      "ovx": {
+        "label": "Oil volatility (OVX) jumping",
+        "move_10d": -4.079998000000003,
+        "percentile": 28.04232804232804,
+        "turning": false
+      },
+      "curve": {
+        "label": "Crude curve tightening (front month beating the 12-month strip)",
+        "move_10d": -0.0210580932366371,
+        "percentile": 10.052910052910052,
+        "turning": false
+      },
+      "rbob": {
+        "label": "Gasoline futures surging",
+        "move_10d": -0.06171113441298692,
+        "percentile": 14.814814814814815,
+        "turning": false
+      },
+      "xle_qqq": {
+        "label": "Money rotating from tech into energy",
+        "move_10d": -0.06093885654217468,
+        "percentile": 12.037037037037036,
+        "turning": false
+      },
+      "breakeven": {
+        "label": "5-year inflation expectations rising",
+        "move_10d": -0.16000000000000014,
+        "percentile": 4.1005291005291005,
+        "turning": false
+      }
+    }
+  },
+  "rate": {
+    "level": "CALM",
+    "why": "no rate confirmation",
+    "confirmations": 0,
+    "checks": {
+      "y2_jump": false,
+      "bear_flattener": false,
+      "fed_futures": false
+    },
+    "y2": 4.67,
+    "y10": 4.84,
+    "y2_change_10d_bp": -19.0,
+    "fed_futures_implied": 4.345000999999996
+  },
+  "derisk": [
+    {
+      "ticker": "SPY",
+      "flag": "PLATEAU WATCH",
+      "signs": 5,
+      "which": [
+        "momentum_fading",
+        "below_50ma",
+        "below_200ma",
+        "negative_gamma",
+        "near_call_wall"
+      ],
+      "long_duration": false,
+      "action": "Plateau signs only. Keep the plan, no early adds."
+    },
+    {
+      "ticker": "MSFT",
+      "flag": "PLATEAU WATCH",
+      "signs": 4,
+      "which": [
+        "momentum_fading",
+        "below_50ma",
+        "below_200ma",
+        "negative_gamma"
+      ],
+      "long_duration": true,
+      "action": "Plateau signs only. Keep the plan, no early adds."
+    },
+    {
+      "ticker": "GOOGL",
+      "flag": "PLATEAU WATCH",
+      "signs": 4,
+      "which": [
+        "momentum_fading",
+        "below_50ma",
+        "below_200ma",
+        "negative_gamma"
+      ],
+      "long_duration": true,
+      "action": "Plateau signs only. Keep the plan, no early adds."
+    },
+    {
+      "ticker": "QQQ",
+      "flag": "PLATEAU WATCH",
+      "signs": 3,
+      "which": [
+        "below_50ma",
+        "below_200ma",
+        "negative_gamma"
+      ],
+      "long_duration": true,
+      "action": "Plateau signs only. Keep the plan, no early adds."
+    },
+    {
+      "ticker": "AAPL",
+      "flag": "PLATEAU WATCH",
+      "signs": 3,
+      "which": [
+        "momentum_fading",
+        "below_50ma",
+        "negative_gamma"
+      ],
+      "long_duration": true,
+      "action": "Plateau signs only. Keep the plan, no early adds."
+    },
+    {
+      "ticker": "NVDA",
+      "flag": "PLATEAU WATCH",
+      "signs": 3,
+      "which": [
+        "below_50ma",
+        "below_200ma",
+        "negative_gamma"
+      ],
+      "long_duration": true,
+      "action": "Plateau signs only. Keep the plan, no early adds."
+    },
+    {
+      "ticker": "TSLA",
+      "flag": "PLATEAU WATCH",
+      "signs": 3,
+      "which": [
+        "momentum_fading",
+        "below_50ma",
+        "below_200ma"
+      ],
+      "long_duration": true,
+      "action": "Plateau signs only. Keep the plan, no early adds."
+    }
+  ],
+  "positioning": {
+    "headline": "Money is moving out of stocks, energy and into long Treasuries, tech, the dollar. Money-flow card: RISK-OFF FLOWS, risk appetite 5th pct. Leading: Long-Term US Treasuries (20yr+), Gold, High-Yield Credit, US Dollar Index. Normal.",
+    "flow_line": "Money is moving out of stocks, energy and into long Treasuries, tech, the dollar. Money-flow card: RISK-OFF FLOWS, risk appetite 5th pct. Leading: Long-Term US Treasuries (20yr+), Gold, High-Yield Credit, US Dollar Index.",
+    "chain_line": "Oil CALM (0 of 5 gauges) -> Rates CALM -> De-risk 0 name(s)",
+    "stance": "NORMAL: nothing in the oil-to-rates chain argues against the buy plan. Risk appetite is in its bottom 20%, so be patient on adds.",
+    "derisk_names": [],
+    "top_flows": [
+      {
+        "pair": "stocks_vs_bonds",
+        "move_20d": -0.0715,
+        "toward": "long Treasuries",
+        "away_from": "stocks"
+      },
+      {
+        "pair": "energy_vs_tech",
+        "move_20d": -0.07,
+        "toward": "tech",
+        "away_from": "energy"
+      },
+      {
+        "pair": "dollar",
+        "move_20d": 0.0332,
+        "toward": "the dollar",
+        "away_from": null
+      },
+      {
+        "pair": "junk_vs_treasuries",
+        "move_20d": -0.0228,
+        "toward": "Treasuries",
+        "away_from": "junk bonds"
+      },
+      {
+        "pair": "gold_vs_stocks",
+        "move_20d": -0.0077,
+        "toward": "stocks",
+        "away_from": "gold"
+      }
+    ],
+    "sector_leaders": [
+      "Long-Term US Treasuries (20yr+)",
+      "Gold",
+      "High-Yield Credit",
+      "US Dollar Index",
+      "Bitcoin",
+      "Real Estate",
+      "Consumer Staples",
+      "Communication Services",
+      "Consumer Discretionary",
+      "Materials",
+      "Healthcare",
+      "Utilities",
+      "Financials"
+    ],
+    "sector_laggers": [
+      "Small Caps (Russell 2000)",
+      "Industrials",
+      "Emerging Market Equities",
+      "Technology",
+      "Energy"
+    ],
+    "risk_appetite_percentile": 5.2,
+    "money_flow_state": "RISK-OFF FLOWS",
+    "money_flow_strong_pairs_toward": [
+      "Treasuries",
+      "bonds",
+      "the dollar",
+      "US stocks",
+      "defensive sectors"
+    ],
+    "inputs_missing": [],
+    "status": "INFORMATION ONLY until the backtest and forward log back it up"
+  },
+  "reaction_windows": {
+    "crude_up_to_gas": null,
+    "crude_down_to_gas": null,
+    "market_prices_hike_ahead": null,
+    "hike_to_prime": null,
+    "hike_to_savings_avg": null,
+    "hike_to_12m_cd_avg": null,
+    "oil_alert_to_2y_plus_25bp": {
+      "median": 38.5,
+      "range": [
+        27.5,
+        62.8
+      ],
+      "unit": "days",
+      "n": 14
+    },
+    "oil_alert_to_next_hike": null
+  },
+  "generated_at": "2026-12-16T19:00:57+00:00",
+  "summary_lines": [
+    "Oil shock: CALM (0 of 5)",
+    "Rate-hike risk: CALM (no rate confirmation). 2Y 4.67%, -19.0bp in 10 days",
+    "Money flow: Money is moving out of stocks, energy and into long Treasuries, tech, the dollar. Money-flow card: RISK-OFF FLOWS, risk appetite 5th pct. Leading: Long-Term US Treasuries (20yr+), Gold, High-Yield Credit, US Dollar Index.",
+    "Stance: NORMAL: nothing in the oil-to-rates chain argues against the buy plan. Risk appetite is in its bottom 20%, so be patient on adds.",
+    "Plateau list: SPY (PLATEAU WATCH, 5 signs), MSFT (PLATEAU WATCH, 4 signs), GOOGL (PLATEAU WATCH, 4 signs), QQQ (PLATEAU WATCH, 3 signs), AAPL (PLATEAU WATCH, 3 signs), NVDA (PLATEAU WATCH, 3 signs)"
+  ]
+}

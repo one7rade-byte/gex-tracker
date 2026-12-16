@@ -319,6 +319,19 @@ def main():
                                           (f"regime {signal.lower()}", signal in ("DEFENSIVE", "CRISIS"))) if on)
     lad = ladder_read(date, spy)
     buy = signal in ("STRONG_BUY", "BUY_WATCH")
+    # Dip-only filter (buy_filter.py), same gate as the Telegram buy alert:
+    # a buy setup counts as a buy only at a filtered dip low. BUY_DIP_FILTER=off
+    # or a missing buy_alerts.json keeps the old behaviour.
+    setup_only, held_back, bf = False, "", None
+    try:
+        import buy_filter
+        bf = buy_filter.today_status(date)
+        if bf is not None:
+            fired = bool(bf.get("fired"))
+            setup_only, held_back = buy and not fired, bf.get("held_back") or ""
+            buy = fired
+    except Exception as e:
+        print(f"  (buy filter skipped: {e})")
     # "Follow the whales": at least one confirmation must come from dealer
     # positioning / price (GEX positive 2 days, or SPY back above zero gamma).
     # Without this, calm-before-the-storm days (e.g. 2026-10-30: contango, VIX
@@ -369,6 +382,9 @@ def main():
     elif buy:
         action, tone = "WAIT FOR CONFIRMATION", "amber"
         head = f"Buy setup is building, but only {n_conf}/5 confirmations. Don't be first."
+    elif setup_only:
+        action, tone = "WAIT FOR A DIP LOW", "amber"
+        head = f"Buy setup, but not at a dip low yet: {held_back or 'filter not met'}. No alert."
     elif signal == "CAUTION":
         action, tone = "TIGHTEN", "amber"
         head = "Regime weakening. No new size; not a sell signal on its own."
@@ -467,6 +483,15 @@ def main():
         "reasons": reasons, "flow_date": flow_date, "ladder": lad, "rsi_oversold": ro_, "tqqq": tq, "yield_curve": cv, "money_flow": mf,
         "flow_10d_pct": {k: (round(v, 2) if v is not None else None) for k, v in flow_ch.items()},
     }
+    # One combined call for the top of the dashboard and Telegram (verdict.py).
+    try:
+        import verdict
+        out["verdict"] = verdict.decide(date, signal, lad, bf, stress, stress_why, confirmed, n_conf, len(checks),
+                                        curve=cv, mf=mf)
+        verdict.write(out["verdict"])
+        print(f"  TODAY'S CALL: {out['verdict']['call']} — {out['verdict']['line']}")
+    except Exception as e:
+        print(f"  (verdict skipped: {e})")
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(out, fh, indent=1)
     print(f"{date}: {action} — {head}")
@@ -482,7 +507,14 @@ def telegram_line():
     except (OSError, ValueError):
         return ""
     icon = {"green": "🟢", "amber": "🟡", "red": "🔴", "blue": "🔵"}.get(q.get("tone"), "⚪")
-    lines = [f"{icon} QUICK ACTION: {q['action']}", q["headline"]]
+    lines = []
+    v = q.get("verdict")
+    if v:
+        import verdict
+        lines += verdict.telegram_lines(v)
+        lines.append(f"• Buy plan: {q['action'].title()}. {q['headline']}")
+    else:
+        lines += [f"{icon} QUICK ACTION: {q['action']}", q["headline"]]
     for r in q.get("reasons", [])[1:]:
         lines.append(f"• {r['label']}: {r['text']}")
     lad = q.get("ladder") or {}

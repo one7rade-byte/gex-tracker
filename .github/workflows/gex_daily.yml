@@ -75,10 +75,28 @@ jobs:
         continue-on-error: true
         run: python money_flow.py
 
+      # Oil -> rate-hike -> de-risk chain plus one "where money is moving"
+      # read (macro_chain.json). Rules frozen 2026-12-12; information only
+      # until macro_chain_backtest.py and the forward log back it up.
+      - name: Oil, rates and de-risk chain
+        continue-on-error: true
+        run: python macro_chain.py
+
+      # Dip-only gate on the Telegram buy alert + 5-day self-check
+      # (buy_alerts.json). Logged signals are unchanged. Repo variable
+      # BUY_DIP_FILTER=off switches the gate off.
+      - name: Buy alert dip filter
+        continue-on-error: true
+        env:
+          BUY_DIP_FILTER: ${{ vars.BUY_DIP_FILTER || 'on' }}
+        run: python buy_filter.py
+
       # One-line "what to do now" read for the dashboard card and the top of
       # the Telegram summary (quick_action.json).
       - name: Quick action
         continue-on-error: true
+        env:
+          BUY_DIP_FILTER: ${{ vars.BUY_DIP_FILTER || 'on' }}
         run: python quick_action.py
 
       # News-shock read: Mag 7 + any S&P 500 stock with a shock drop in the
@@ -97,6 +115,11 @@ jobs:
           [ -f money_flow.json ] && git add money_flow.json
           [ -f yield_curve.csv ] && git add yield_curve.csv
           [ -f dip_quality.json ] && git add dip_quality.json
+          [ -f oil_rates_history.csv ] && git add oil_rates_history.csv
+          [ -f macro_chain.json ] && git add macro_chain.json
+          [ -f macro_chain_log.csv ] && git add macro_chain_log.csv
+          [ -f buy_alerts.json ] && git add buy_alerts.json
+          [ -f verdict.json ] && git add verdict.json
           git add research/derisk/forward_log.csv research/derisk/forward_summary.json 2>/dev/null || true
           git diff --staged --quiet || git commit -m "Daily update $(date +'%Y-%m-%d')"
           for i in 1 2 3 4 5; do
@@ -114,4 +137,5 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BUY_DIP_FILTER: ${{ vars.BUY_DIP_FILTER || 'on' }}
         run: python telegram_notify.py

@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-16",
+ "call": "HOLD: WAIT FOR A DIP LOW",
+ "tone": "amber",
+ "strong_buy": false,
+ "line": "Buy 1 came on Nov 19 at 716.76; a buy setup is building but SPY isn't at a dip low (SPY is not at a 10-day closing low). Next buy only at a dip alert, or if SPY closes below 655.32 (deep-drop switch, Buy 2).",
+ "reasons": [
+  {
+   "label": "Buy plan",
+   "tone": "amber",
+   "text": "SPY -10.5% from its Oct 6 high. Normal correction, 1 buy; 1 of 1 done"
+  },
+  {
+   "label": "Dip filter",
+   "tone": "amber",
+   "text": "Setup only, no alert: SPY is not at a 10-day closing low"
+  },
+  {
+   "label": "Regime",
+   "tone": "gray",
+   "text": "Buy Watch (shown as Setup: not at a dip low)"
+  },
+  {
+   "label": "Fear and credit",
+   "tone": "gray",
+   "text": "No stress; 1 of 5 confirmations to add more"
+  },
+  {
+   "label": "Money flow",
+   "tone": "amber",
+   "text": "Risk-Off Flows, risk appetite 5th percentile; be patient on adds"
+  },
+  {
+   "label": "Oil and rates",
+   "tone": "gray",
+   "text": "Oil calm, rates calm; plateau watch: SPY, MSFT, GOOGL, QQQ"
+  },
+  {
+   "label": "Yield curve",
+   "tone": "gray",
+   "text": "Bull Flattener; caution off"
+  }
+ ],
+ "inputs": {
+  "regime_signal": "BUY_WATCH",
+  "dip_fired": false,
+  "dip_setup": true,
+  "plan_hit_today": false,
+  "plan_zone_open": true,
+  "plan_mode": "NORMAL",
+  "stress": false,
+  "oil": "CALM",
+  "rate": "CALM",
+  "money_flow": "RISK-OFF FLOWS",
+  "curve_caution": false
+ },
+ "note": "Rules-based read, not financial advice. Long or cash only."
+}
