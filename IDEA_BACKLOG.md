@@ -102,11 +102,14 @@ P9. [TESTED 2026-12-12 — REJECTED as proposed, no code change; see WEEKLY_RESE
     T2 50% trim ~free but its DD gain rests on 3 events (2008-09, 2011-07, 2020-02) -> not proposed.
     Hypothesis to re-check ~mid-2027: 2018+ credit/flow flags WITHOUT backwardation came before more downside (fwd20 -0.04
     vs +0.98, P(-10%/60d) 25.6% vs 13.8%, 25 eps, 2022-heavy) while T2/T4 days bounced; in 2007-09 it was the reverse.
-P11. (new 2026-12-12) RSI definition mismatch. regime_log spy_rsi (gex_tracker spy_rsi_14) is a simple-average RSI14; quick_action
-    uses Wilder smoothing. On 12-11 they read 57.3 vs 36.8 (the SMA jumped when the 11-20 loss left the 14-day window). The
-    STRONG_BUY RSI leg (<50, PR #9 <40) and the deep backtests (P8c, P10) use the SMA version, so the gate is consistent with
-    its tests, but the dashboard shows two different RSIs. Test: rerun the P8(c) RSI<40 split with Wilder RSI14. If the
-    result holds or improves, switch both to one definition (PR); if not, at least label them.
+P11. [TESTED 2026-12-16 — REJECTED, keep the simple-average RSI; see WEEKLY_RESEARCH_LOG.md] Wilder RSI as the STRONG_BUY gate.
+    At matched frequency (SMA<40 = Wilder<43.9) SB 2018+ is worse: 77.6%/+2.69/MAE -2.59 vs 88.2%/+3.18/-2.03; first fires are the
+    same day in 13/15 episodes. Raw W<40 is mostly a stricter cut (SMA<35 gives similar numbers). Display labels NOT done: say
+    "Wilder" / "simple avg" on the dashboard and show both when the gap is >= 10 pts (wording is in the log entry).
+P11b. (new 2026-12-16, from P11) BOTH RSIs low (SMA<40 and Wilder<43.9), hypothesis only. SBX: better than SMA<40 alone on both
+    sides in all 3 eras (2018+ +2.32/-2.56 vs +1.81/-2.77), but in SB 2018+ the dropped days won (n=11, 90.9%/+2.20) and live
+    disagrees (both -0.56 n=8 vs SMA-only -0.04 n=3). Re-test once the deep log runs through Dec 2026. Same trip: SMA gate
+    switched on by window roll-off (n=34, +0.01 vs +1.31; reverses 2010-17).
 
 ## General backlog (from earlier runs)
 1. COT (CFTC) positioning as a leading indicator for NQ/ES/gold futures [needs cftc.gov allowlisted]

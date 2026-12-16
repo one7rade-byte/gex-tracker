@@ -1,0 +1,251 @@
+===== 1. Definitions =====
+days 7662  corr 0.886  std SMA 15.9 Wilder 11.2  |S-W| median 5.2 p90 12.9 max 31.8; >=15pt 6.0% of days, >=20pt 1.8%
+  share of days < 30: SMA 5.5%  Wilder 1.6%
+  share of days < 40: SMA 18.9%  Wilder 11.3%
+  share of days < 50: SMA 37.7%  Wilder 34.6%
+  frequency-matched Wilder thresholds: SMA30 ~ W35.3, SMA40 ~ W43.9, SMA50 ~ W51.0
+  quiet days (|SPY 1d| < 0.5%): 3512; RSI moved >= 10 pts on: SMA 5.8%  Wilder 0.0%
+  RSI moved against that day's price: SMA 24.7%  Wilder 0.0%
+
+===== 2. Gate by definition =====
+--- SB 2010-17   base n=2013 hit  67.3% fwd20  +0.97 med  +1.39 fwd60  +2.82 MAE20  -2.05 P<=-3  26.5% P<=-5  12.1% worst -16.6
+  SMA<50 (live)        n=  10 hit  60.0% fwd20  +0.30 med  +1.62 fwd60  +3.48 MAE20  -3.26 P<=-3  60.0% P<=-5  20.0% worst -7.9  (1.3/yr)
+  W<50                 n=  12 hit  66.7% fwd20  +0.76 med  +2.93 fwd60  +3.79 MAE20  -3.40 P<=-3  66.7% P<=-5  16.7% worst -7.9  (1.5/yr)
+  W<51.0 (matched)     n=  13 hit  61.5% fwd20  +0.25 med  +2.81 fwd60  +3.47 MAE20  -3.89 P<=-3  69.2% P<=-5  23.1% worst -9.8  (1.6/yr)
+  SMA<40 (PR9)         n=   6 hit  66.7% fwd20  +1.20 med  +1.62 fwd60  +4.56 MAE20  -1.49 P<=-3  33.3% P<=-5   0.0% worst -4.3  (0.8/yr)
+  W<40                 n=   4 hit  50.0% fwd20  +0.12 med  -0.21 fwd60  +7.54 MAE20  -2.58 P<=-3  50.0% P<=-5   0.0% worst -4.3  (0.5/yr)
+  W<43.9 (matched)     n=   7 hit  57.1% fwd20  +0.26 med  +0.18 fwd60  +4.23 MAE20  -2.37 P<=-3  42.9% P<=-5  14.3% worst -7.6  (0.9/yr)
+--- SB 2018+   base n=2151 hit  67.2% fwd20  +1.06 med  +1.77 fwd60  +3.19 MAE20  -2.69 P<=-3  33.2% P<=-5  18.1% worst -31.4
+  SMA<50 (live)        n= 133 hit  69.2% fwd20  +1.42 med  +1.98 fwd60  +5.41 MAE20  -2.61 P<=-3  33.1% P<=-5  20.3% worst -13.7  (15.4/yr)
+  W<50                 n= 113 hit  66.4% fwd20  +1.34 med  +2.09 fwd60  +5.59 MAE20  -3.00 P<=-3  39.8% P<=-5  26.5% worst -13.7  (13.1/yr)
+  W<51.0 (matched)     n= 124 hit  66.1% fwd20  +1.22 med  +1.99 fwd60  +5.43 MAE20  -2.97 P<=-3  39.5% P<=-5  25.8% worst -13.7  (14.4/yr)
+  SMA<40 (PR9)         n=  51 hit  88.2% fwd20  +3.18 med  +3.80 fwd60  +6.50 MAE20  -2.03 P<=-3  31.4% P<=-5  15.7% worst -12.2  (5.9/yr)
+  W<40                 n=  15 hit  86.7% fwd20  +4.83 med  +5.13 fwd60  +9.06 MAE20  -2.62 P<=-3  46.7% P<=-5  20.0% worst -6.0  (1.7/yr)
+  W<43.9 (matched)     n=  49 hit  77.6% fwd20  +2.69 med  +3.50 fwd60  +7.06 MAE20  -2.59 P<=-3  34.7% P<=-5  26.5% worst -12.4  (5.7/yr)
+--- SBX pre2010   base n=3478 hit  59.1% fwd20  +0.44 med  +0.91 fwd60  +1.32 MAE20  -3.23 P<=-3  40.5% P<=-5  22.2% worst -29.8
+  SMA<50 (live)        n= 474 hit  64.1% fwd20  +0.72 med  +1.66 fwd60  +1.31 MAE20  -3.09 P<=-3  40.1% P<=-5  23.8% worst -29.8  (33.4/yr)
+  W<50                 n= 425 hit  63.8% fwd20  +0.83 med  +1.82 fwd60  +0.50 MAE20  -3.07 P<=-3  40.9% P<=-5  24.7% worst -29.8  (29.9/yr)
+  W<51.0 (matched)     n= 467 hit  64.2% fwd20  +0.89 med  +1.81 fwd60  +0.78 MAE20  -2.99 P<=-3  40.0% P<=-5  24.2% worst -29.8  (32.9/yr)
+  SMA<40 (PR9)         n= 207 hit  67.6% fwd20  +1.48 med  +2.31 fwd60  +1.60 MAE20  -2.75 P<=-3  38.2% P<=-5  22.7% worst -11.3  (14.6/yr)
+  W<40                 n= 128 hit  71.1% fwd20  +1.77 med  +2.45 fwd60  +1.36 MAE20  -2.36 P<=-3  33.6% P<=-5  16.4% worst -10.2  (9.0/yr)
+  W<43.9 (matched)     n= 230 hit  70.9% fwd20  +1.44 med  +2.40 fwd60  +1.23 MAE20  -2.57 P<=-3  35.7% P<=-5  17.0% worst -21.2  (16.2/yr)
+--- SBX 2010-17   base n=2013 hit  67.3% fwd20  +0.97 med  +1.39 fwd60  +2.82 MAE20  -2.05 P<=-3  26.5% P<=-5  12.1% worst -16.6
+  SMA<50 (live)        n= 345 hit  72.8% fwd20  +1.99 med  +2.68 fwd60  +3.95 MAE20  -2.47 P<=-3  39.4% P<=-5  16.8% worst -15.8  (43.2/yr)
+  W<50                 n= 351 hit  72.6% fwd20  +1.98 med  +2.62 fwd60  +4.14 MAE20  -2.61 P<=-3  41.0% P<=-5  18.5% worst -14.3  (43.9/yr)
+  W<51.0 (matched)     n= 379 hit  71.2% fwd20  +1.83 med  +2.45 fwd60  +3.98 MAE20  -2.70 P<=-3  42.0% P<=-5  19.3% worst -14.6  (47.4/yr)
+  SMA<40 (PR9)         n= 199 hit  75.9% fwd20  +2.38 med  +2.90 fwd60  +4.31 MAE20  -2.23 P<=-3  35.2% P<=-5  13.1% worst -14.0  (24.9/yr)
+  W<40                 n= 128 hit  84.4% fwd20  +3.21 med  +3.39 fwd60  +5.15 MAE20  -1.73 P<=-3  28.1% P<=-5   9.4% worst -12.8  (16.0/yr)
+  W<43.9 (matched)     n= 208 hit  76.0% fwd20  +2.48 med  +2.90 fwd60  +4.49 MAE20  -2.33 P<=-3  37.5% P<=-5  15.4% worst -13.8  (26.0/yr)
+--- SBX 2018+   base n=2151 hit  67.2% fwd20  +1.06 med  +1.77 fwd60  +3.19 MAE20  -2.69 P<=-3  33.2% P<=-5  18.1% worst -31.4
+  SMA<50 (live)        n= 331 hit  65.3% fwd20  +1.07 med  +1.93 fwd60  +3.67 MAE20  -3.11 P<=-3  39.9% P<=-5  22.1% worst -15.0  (38.4/yr)
+  W<50                 n= 313 hit  62.0% fwd20  +0.99 med  +1.93 fwd60  +3.42 MAE20  -3.23 P<=-3  43.8% P<=-5  25.2% worst -13.7  (36.3/yr)
+  W<51.0 (matched)     n= 338 hit  61.5% fwd20  +0.85 med  +1.74 fwd60  +3.34 MAE20  -3.28 P<=-3  44.1% P<=-5  25.7% worst -13.7  (39.2/yr)
+  SMA<40 (PR9)         n= 162 hit  71.6% fwd20  +1.81 med  +2.74 fwd60  +3.46 MAE20  -2.77 P<=-3  36.4% P<=-5  19.1% worst -12.5  (18.8/yr)
+  W<40                 n=  81 hit  69.1% fwd20  +2.19 med  +2.73 fwd60  +3.77 MAE20  -2.72 P<=-3  40.7% P<=-5  17.3% worst -11.1  (9.4/yr)
+  W<43.9 (matched)     n= 155 hit  67.7% fwd20  +1.71 med  +2.43 fwd60  +3.87 MAE20  -3.09 P<=-3  41.3% P<=-5  23.9% worst -12.5  (18.0/yr)
+
+===== 3. Disagreement days (SMA<40 vs matched Wilder), and raw W<40 =====
+--- SB 2010-17
+  both (<40 & W<43.9)      n=   6 hit  66.7% fwd20  +1.20 med  +1.62 fwd60  +4.56 MAE20  -1.49 P<=-3  33.3% P<=-5   0.0% worst -4.3
+  SMA only                 n=   0
+  Wilder only              n=   1 hit   0.0% fwd20  -5.40 med  -5.40 fwd60  +2.24 MAE20  -7.65 P<=-3 100.0% P<=-5 100.0% worst -7.6
+  SMA<50, neither          n=   3 hit  66.7% fwd20  +0.41 med  +3.58 fwd60  +1.75 MAE20  -5.34 P<=-3 100.0% P<=-5  33.3% worst -7.9
+  raw: SMA<40 & W>=40      n=   2 hit 100.0% fwd20  +3.37 med  +3.37 fwd60  -1.42 MAE20  +0.69 P<=-3   0.0% P<=-5   0.0% worst -0.3
+--- SB 2018+
+  both (<40 & W<43.9)      n=  40 hit  87.5% fwd20  +3.45 med  +4.00 fwd60  +6.84 MAE20  -2.12 P<=-3  30.0% P<=-5  20.0% worst -12.2
+  SMA only                 n=  11 hit  90.9% fwd20  +2.20 med  +2.35 fwd60  +4.57 MAE20  -1.70 P<=-3  36.4% P<=-5   0.0% worst -3.4
+  Wilder only              n=   9 hit  33.3% fwd20  -0.72 med  -1.87 fwd60  +8.11 MAE20  -4.68 P<=-3  55.6% P<=-5  55.6% worst -12.4
+  SMA<50, neither          n=  73 hit  60.3% fwd20  +0.45 med  +1.36 fwd60  +4.34 MAE20  -2.76 P<=-3  31.5% P<=-5  19.2% worst -13.7
+  raw: SMA<40 & W>=40      n=  37 hit  86.5% fwd20  +2.37 med  +3.32 fwd60  +5.50 MAE20  -1.90 P<=-3  27.0% P<=-5  16.2% worst -12.2
+--- SB all
+  both (<40 & W<43.9)      n=  46 hit  84.8% fwd20  +3.16 med  +3.92 fwd60  +6.54 MAE20  -2.04 P<=-3  30.4% P<=-5  17.4% worst -12.2
+  SMA only                 n=  11 hit  90.9% fwd20  +2.20 med  +2.35 fwd60  +4.57 MAE20  -1.70 P<=-3  36.4% P<=-5   0.0% worst -3.4
+  Wilder only              n=  10 hit  30.0% fwd20  -1.19 med  -1.93 fwd60  +7.45 MAE20  -4.97 P<=-3  60.0% P<=-5  60.0% worst -12.4
+  SMA<50, neither          n=  76 hit  60.5% fwd20  +0.45 med  +1.37 fwd60  +4.23 MAE20  -2.87 P<=-3  34.2% P<=-5  19.7% worst -13.7
+  raw: SMA<40 & W>=40      n=  39 hit  87.2% fwd20  +2.42 med  +3.32 fwd60  +5.09 MAE20  -1.76 P<=-3  25.6% P<=-5  15.4% worst -12.2
+--- SBX pre2010
+  both (<40 & W<43.9)      n= 171 hit  70.2% fwd20  +1.61 med  +2.41 fwd60  +1.48 MAE20  -2.58 P<=-3  36.3% P<=-5  18.7% worst -11.3
+  SMA only                 n=  36 hit  55.6% fwd20  +0.86 med  +1.16 fwd60  +2.16 MAE20  -3.59 P<=-3  47.2% P<=-5  41.7% worst -11.3
+  Wilder only              n=  59 hit  72.9% fwd20  +0.93 med  +2.33 fwd60  +0.48 MAE20  -2.56 P<=-3  33.9% P<=-5  11.9% worst -21.2
+  SMA<50, neither          n= 217 hit  57.1% fwd20  -0.13 med  +0.74 fwd60  +1.10 MAE20  -3.55 P<=-3  44.7% P<=-5  27.6% worst -29.8
+  raw: SMA<40 & W>=40      n=  93 hit  64.5% fwd20  +1.11 med  +2.27 fwd60  +2.22 MAE20  -3.04 P<=-3  41.9% P<=-5  28.0% worst -11.3
+--- SBX 2010-17
+  both (<40 & W<43.9)      n= 160 hit  78.1% fwd20  +2.62 med  +2.98 fwd60  +4.67 MAE20  -2.12 P<=-3  34.4% P<=-5  12.5% worst -13.8
+  SMA only                 n=  39 hit  66.7% fwd20  +1.43 med  +2.60 fwd60  +2.86 MAE20  -2.71 P<=-3  38.5% P<=-5  15.4% worst -14.0
+  Wilder only              n=  48 hit  68.8% fwd20  +2.03 med  +2.76 fwd60  +3.90 MAE20  -3.04 P<=-3  47.9% P<=-5  25.0% worst -12.8
+  SMA<50, neither          n= 106 hit  70.8% fwd20  +1.43 med  +2.16 fwd60  +3.48 MAE20  -2.66 P<=-3  44.3% P<=-5  19.8% worst -15.8
+  raw: SMA<40 & W>=40      n=  81 hit  61.7% fwd20  +0.99 med  +1.54 fwd60  +2.80 MAE20  -3.12 P<=-3  46.9% P<=-5  21.0% worst -14.0
+--- SBX 2018+
+  both (<40 & W<43.9)      n= 121 hit  74.4% fwd20  +2.32 med  +3.06 fwd60  +4.22 MAE20  -2.56 P<=-3  34.7% P<=-5  17.4% worst -12.5
+  SMA only                 n=  41 hit  63.4% fwd20  +0.30 med  +1.89 fwd60  +1.01 MAE20  -3.37 P<=-3  41.5% P<=-5  24.4% worst -11.9
+  Wilder only              n=  34 hit  44.1% fwd20  -0.45 med  -0.44 fwd60  +2.59 MAE20  -4.95 P<=-3  64.7% P<=-5  47.1% worst -12.5
+  SMA<50, neither          n= 142 hit  60.6% fwd20  +0.40 med  +1.44 fwd60  +4.01 MAE20  -3.22 P<=-3  40.1% P<=-5  21.8% worst -15.0
+  raw: SMA<40 & W>=40      n=  86 hit  72.1% fwd20  +1.39 med  +2.69 fwd60  +3.24 MAE20  -2.90 P<=-3  33.7% P<=-5  23.3% worst -12.5
+--- SBX all
+  both (<40 & W<43.9)      n= 452 hit  74.1% fwd20  +2.16 med  +2.81 fwd60  +3.34 MAE20  -2.41 P<=-3  35.2% P<=-5  16.2% worst -13.8
+  SMA only                 n= 116 hit  62.1% fwd20  +0.85 med  +2.04 fwd60  +2.02 MAE20  -3.21 P<=-3  42.2% P<=-5  26.7% worst -14.0
+  Wilder only              n= 141 hit  64.5% fwd20  +0.98 med  +1.90 fwd60  +2.15 MAE20  -3.30 P<=-3  46.1% P<=-5  24.8% worst -21.2
+  SMA<50, neither          n= 465 hit  61.3% fwd20  +0.39 med  +1.33 fwd60  +2.51 MAE20  -3.24 P<=-3  43.2% P<=-5  24.1% worst -29.8
+  raw: SMA<40 & W>=40      n= 260 hit  66.2% fwd20  +1.17 med  +2.39 fwd60  +2.73 MAE20  -3.02 P<=-3  40.8% P<=-5  24.2% worst -14.0
+
+===== 4. Episode level (union of SMA<50 and matched W<50 fires; gap 10d) =====
+--- SB 2010-17: episodes 5
+  SMA<40   reach   5  beats rest of same episode    3/3  first fire fwd20 2.31 hit 80.0% MAE -0.92
+  W<43.9   reach   5  beats rest of same episode    3/3  first fire fwd20 1.92 hit 80.0% MAE -1.75
+  W<40     reach   3  beats rest of same episode    2/2  first fire fwd20 1.6 hit 66.7% MAE -1.99
+  paired first fires n=5 (same day 4, Wilder earlier 1, later 0): Wilder-SMA fwd20 -0.39 [95% boot -1.16,+0.00], MAE -0.83
+  SMA-only episodes []
+  Wilder-only episodes []
+--- SB 2018+: episodes 31
+  SMA<40   reach  16  beats rest of same episode  10/12  first fire fwd20 2.35 hit 87.5% MAE -1.5
+  W<43.9   reach  16  beats rest of same episode  12/12  first fire fwd20 2.53 hit 87.5% MAE -1.29
+  W<40     reach   5  beats rest of same episode    5/5  first fire fwd20 1.07 hit 60.0% MAE -2.7
+  paired first fires n=15 (same day 13, Wilder earlier 1, later 1): Wilder-SMA fwd20 +0.14 [95% boot +0.00,+0.35], MAE +0.05
+  SMA-only episodes [('2026-07-24', np.float64(3.63), np.float64(-1.28))]
+  Wilder-only episodes [('2021-05-12', np.float64(4.49), np.float64(1.2))]
+--- SBX pre2010: episodes 40
+  SMA<40   reach  27  beats rest of same episode  20/25  first fire fwd20 0.98 hit 66.7% MAE -2.3
+  W<43.9   reach  28  beats rest of same episode  21/23  first fire fwd20 1.1 hit 67.9% MAE -2.12
+  W<40     reach  19  beats rest of same episode  12/18  first fire fwd20 1.26 hit 73.7% MAE -2.02
+  paired first fires n=26 (same day 13, Wilder earlier 6, later 7): Wilder-SMA fwd20 +0.30 [95% boot -0.36,+0.98], MAE +0.17
+  SMA-only episodes [('1997-12-19', np.float64(2.27), np.float64(-2.6))]
+  Wilder-only episodes [('2000-01-24', np.float64(-3.83), np.float64(-3.83)), ('2007-06-07', np.float64(2.6), np.float64(-0.54))]
+--- SBX 2010-17: episodes 31
+  SMA<40   reach  23  beats rest of same episode  17/19  first fire fwd20 0.97 hit 69.6% MAE -2.88
+  W<43.9   reach  25  beats rest of same episode  16/19  first fire fwd20 1.62 hit 80.0% MAE -2.37
+  W<40     reach  22  beats rest of same episode  17/18  first fire fwd20 2.46 hit 81.8% MAE -1.79
+  paired first fires n=22 (same day 12, Wilder earlier 4, later 6): Wilder-SMA fwd20 +0.39 [95% boot -0.03,+0.92], MAE +0.34
+  SMA-only episodes [('2010-11-26', np.float64(5.77), np.float64(-0.26))]
+  Wilder-only episodes [('2012-12-28', np.float64(7.59), np.float64(1.7)), ('2014-04-11', np.float64(4.56), np.float64(0.79)), ('2016-01-28', np.float64(3.16), np.float64(-3.3))]
+--- SBX 2018+: episodes 39
+  SMA<40   reach  23  beats rest of same episode  15/20  first fire fwd20 2.0 hit 82.6% MAE -2.25
+  W<43.9   reach  23  beats rest of same episode  20/20  first fire fwd20 1.58 hit 78.3% MAE -2.25
+  W<40     reach  13  beats rest of same episode  13/13  first fire fwd20 1.82 hit 69.2% MAE -2.03
+  paired first fires n=21 (same day 14, Wilder earlier 3, later 4): Wilder-SMA fwd20 -0.11 [95% boot -0.54,+0.24], MAE +0.14
+  SMA-only episodes [('2020-06-25', np.float64(4.4), np.float64(-2.38)), ('2026-07-24', np.float64(3.63), np.float64(-1.28))]
+  Wilder-only episodes [('2020-01-31', np.float64(-3.93), np.float64(-7.92)), ('2021-05-12', np.float64(4.49), np.float64(1.2))]
+
+===== 5. Window roll-off: SMA gate flips on a quiet day =====
+  |SPY 1d| < 0.5%, SMA RSI crosses the line while Wilder moves < 3 pts (SBX leg on)
+  line 40: crossings 296, quiet-day 57 (19%)
+    switched OFF     n=  22 hit  54.5% fwd20  +0.24 med  +0.87 fwd60  +0.56 MAE20  -3.76 P<=-3  54.5% P<=-5  31.8% worst -12.8
+    switched ON      n=  34 hit  58.8% fwd20  +0.01 med  +1.28 fwd60  +1.29 MAE20  -3.56 P<=-3  41.2% P<=-5  29.4% worst -12.2
+    ON, all others   n= 120 hit  67.5% fwd20  +1.31 med  +2.12 fwd60  +2.66 MAE20  -2.83 P<=-3  38.3% P<=-5  20.8% worst -14.0
+  line 50: crossings 339, quiet-day 69 (20%)
+    switched OFF     n=  37 hit  70.3% fwd20  +2.20 med  +2.81 fwd60  +2.82 MAE20  -2.02 P<=-3  37.8% P<=-5  10.8% worst -8.6
+    switched ON      n=  32 hit  75.0% fwd20  +1.36 med  +2.22 fwd60  +5.63 MAE20  -2.23 P<=-3  31.2% P<=-5   9.4% worst -15.8
+    ON, all others   n= 144 hit  56.9% fwd20  +0.30 med  +0.91 fwd60  +1.92 MAE20  -3.20 P<=-3  43.8% P<=-5  28.5% worst -13.5
+
+===== 6. Threshold neighbours (fwd20 / MAE20 / n) =====
+  SB 2010-17  SMA    <30.0 +5.22/-0.11/1  <35.0 +1.40/-1.72/5  <40.0 +1.20/-1.49/6  <45.0 +0.60/-2.59/8  <50.0 +0.30/-3.26/10
+  SB 2010-17  Wilder <35.0 -0.86/-2.64/3  <37.5 +0.12/-2.58/4  <40.0 +0.12/-2.58/4  <43.9 +0.26/-2.37/7  <45.0 +0.58/-2.58/8  <47.5 +0.50/-3.32/11  <50.0 +0.76/-3.40/12
+  SB 2018+    SMA    <30.0 +4.46/-2.29/8  <35.0 +4.68/-1.94/24  <40.0 +3.18/-2.03/51  <45.0 +2.10/-2.42/87  <50.0 +1.42/-2.61/133
+  SB 2018+    Wilder <35.0 +4.77/-2.55/5  <37.5 +5.41/-2.79/10  <40.0 +4.83/-2.62/15  <43.9 +2.69/-2.59/49  <45.0 +2.13/-2.96/57  <47.5 +1.78/-2.92/77  <50.0 +1.34/-3.00/113
+  SBX pre2010  SMA    <30.0 +2.03/-2.52/57  <35.0 +1.35/-2.95/121  <40.0 +1.48/-2.75/207  <45.0 +0.90/-3.03/339  <50.0 +0.72/-3.09/474
+  SBX pre2010  Wilder <35.0 +2.22/-2.37/62  <37.5 +2.04/-2.28/89  <40.0 +1.77/-2.36/128  <43.9 +1.44/-2.57/230  <45.0 +1.35/-2.69/259  <47.5 +1.17/-2.79/329  <50.0 +0.83/-3.07/425
+  SBX 2010-17  SMA    <30.0 +4.50/-0.97/54  <35.0 +3.51/-1.57/116  <40.0 +2.38/-2.23/199  <45.0 +2.03/-2.49/272  <50.0 +1.99/-2.47/345
+  SBX 2010-17  Wilder <35.0 +3.79/-1.44/58  <37.5 +3.77/-1.42/89  <40.0 +3.21/-1.73/128  <43.9 +2.48/-2.33/208  <45.0 +2.26/-2.42/233  <47.5 +2.04/-2.55/297  <50.0 +1.98/-2.61/351
+  SBX 2018+    SMA    <30.0 +1.54/-2.53/42  <35.0 +2.39/-2.38/82  <40.0 +1.81/-2.77/162  <45.0 +1.29/-3.08/246  <50.0 +1.07/-3.11/331
+  SBX 2018+    Wilder <35.0 +1.95/-2.58/32  <37.5 +2.15/-2.73/58  <40.0 +2.19/-2.72/81  <43.9 +1.71/-3.09/155  <45.0 +1.31/-3.30/181  <47.5 +1.02/-3.35/246  <50.0 +0.99/-3.23/313
+
+===== 7. Live replay (regime_log legs; RSI from flow_history closes 1999+) =====
+  last full close used 2026-12-15 688.57
+  median |regime_log spy_rsi - SMA from closes| 0.00 (n=178)
+  date 2026-06-05  sig STRONG_BUY  spy 737.55  comp 6.0  gex -12.8  skew 152.25  sma 48.6  wil 49.4  fwd20 1.38  mae -1.64  todate -6.64
+  date 2026-06-09  sig BUY_WATCH  spy 737.05  comp 8.0  gex -13.2  skew 141.97  sma 52.9  wil 49.0  fwd20 1.99  mae -1.58  todate -6.58
+  date 2026-06-10  sig STRONG_BUY  spy 725.43  comp 4.8  gex -18.8  skew 143.08  sma 37.2  wil 40.7  fwd20 4.07  mae 0.49  todate -5.08
+  date 2026-06-23  sig STRONG_BUY  spy 733.58  comp 6.2  gex -12.8  skew 143.14  sma 37.7  wil 45.9  fwd20 1.89  mae -0.63  todate -6.14
+  date 2026-06-26  sig STRONG_BUY  spy 728.99  comp 6.2  gex -11.8  skew 139.4  sma 44.9  wil 43.2  fwd20 1.39  mae 1.26  todate -5.54
+  date 2026-07-17  sig STRONG_HOLD  spy 743.29  comp 6.2  gex -18.0  skew 147.28  sma 61.1  wil 48.4  fwd20 4.45  mae -1.86  todate -7.36
+  date 2026-07-20  sig BUY_WATCH  spy 742.09  comp 6.2  gex -13.6  skew 146.05  sma 51.0  wil 47.5  fwd20 4.12  mae -1.7  todate -7.21
+  date 2026-07-23  sig STRONG_BUY  spy 738.18  comp 6.2  gex -18.3  skew 145.95  sma 44.7  wil 44.6  fwd20 3.31  mae -1.18  todate -6.72
+  date 2026-07-24  sig STRONG_BUY  spy 738.93  comp 6.2  gex -15.0  skew 147.28  sma 39.1  wil 45.2  fwd20 3.63  mae -1.28  todate -6.82
+  date 2026-07-27  sig STRONG_BUY  spy 739.09  comp 6.2  gex -13.4  skew 146.6  sma 41.9  wil 45.4  fwd20 3.3  mae -1.3  todate -6.84
+  date 2026-07-28  sig STRONG_BUY  spy 740.86  comp 6.2  gex -12.4  skew 142.98  sma 45.7  wil 47.1  fwd20 3.38  mae -1.54  todate -7.06
+  date 2026-07-29  sig STRONG_BUY  spy 729.46  comp 5.0  gex -22.8  skew 139.55  sma 30.7  wil 38.6  fwd20 5.02  mae 1.68  todate -5.61
+  date 2026-07-30  sig STRONG_BUY  spy 741.69  comp 7.2  gex -11.6  skew 139.9  sma 40.1  wil 49.2  fwd20 3.97  mae 0.72  todate -7.16
+  date 2026-09-14  sig STRONG_BUY  spy 760.88  comp 6.7  gex -12.0  skew 152.09  sma 47.6  wil 47.3  fwd20 2.26  mae -0.9  todate -9.5
+  date 2026-09-15  sig STRONG_BUY  spy 757.39  comp 6.7  gex -23.9  skew 146.61  sma 42.2  wil 44.4  fwd20 2.72  mae -0.44  todate -9.09
+  date 2026-09-16  sig STRONG_BUY  spy 754.05  comp 4.7  gex -19.3  skew 145.95  sma 39.6  wil 41.8  fwd20 2.06  mae 1.01  todate -8.68
+  date 2026-10-16  sig STRONG_BUY  spy 763.25  comp 4.7  gex -22.9  skew 168.59  sma 47.6  wil 43.8  fwd20 -1.16  mae -3.96  todate -9.78
+  date 2026-10-19  sig BUY_WATCH  spy 766.48  comp 4.7  gex -12.9  skew 161.86  sma 52.2  wil 47.1  fwd20 -3.46  mae -4.37  todate -10.16
+  date 2026-10-22  sig STRONG_BUY  spy 763.96  comp 4.7  gex -14.7  skew 152.39  sma 45.1  wil 45.2  fwd20 -6.29  mae -6.29  todate -9.87
+  date 2026-10-26  sig STRONG_BUY  spy 765.37  comp 4.7  gex -13.7  skew 150.97  sma 38.1  wil 47.3  fwd20 -5.63  mae -9.87  todate -10.03
+  date 2026-10-30  sig STRONG_BUY  spy 755.72  comp 4.7  gex -18.7  skew 149.76  sma 34.3  wil 40.2  fwd20 -3.02  mae -8.72  todate -8.89
+  date 2026-11-02  sig STRONG_BUY  spy 752.1  comp 4.5  gex -14.5  skew 152.78  sma 32.6  wil 38.0  fwd20 -1.74  mae -8.28  todate -8.45
+  date 2026-11-03  sig STRONG_BUY  spy 754.35  comp 4.5  gex -11.2  skew 150.01  sma 38.9  wil 40.2  fwd20 -2.05  mae -8.56  todate -8.72
+  date 2026-11-06  sig STRONG_BUY  spy 735.29  comp 2.1  gex -16.2  skew 153.55  sma 34.9  wil 35.1  fwd20 -1.92  mae -6.19  todate -6.35
+  date 2026-11-10  sig STRONG_BUY  spy 749.92  comp 4.7  gex -10.3  skew 151.12  sma 40.1  wil 44.6  fwd20 -3.36  mae -8.02  todate -8.18
+  date 2026-11-13  sig STRONG_BUY  spy 754.37  comp 3.7  gex -12.3  skew 147.14  sma 45.2  wil 47.1  fwd20 -7.55  mae -8.56  todate -8.72
+  date 2026-11-16  sig STRONG_BUY  spy 739.95  comp 2.5  gex -16.5  skew 146.33  sma 38.0  wil 40.4  fwd20 -6.94  mae -6.94  todate -6.94
+  date 2026-12-04  sig STRONG_BUY  spy 728.08  comp 2.5  gex -11.5  skew 152.23  sma 40.4  wil 44.7  fwd20 None  mae -5.43  todate -5.43
+  date 2026-12-07  sig STRONG_BUY  spy 721.14  comp 1.5  gex -15.0  skew 146.93  sma 42.7  wil 42.0  fwd20 None  mae -4.52  todate -4.52
+  date 2026-12-11  sig HOLD  spy 705.29  comp 1.5  gex -11.9  skew 140.92  sma 57.3  wil 36.8  fwd20 None  mae -2.37  todate -2.37
+  date 2026-12-14  sig STRONG_BUY  spy 697.43  comp 1.5  gex -14.4  skew 143.61  sma 34.6  wil 34.1  fwd20 None  mae -1.27  todate -1.27
+  resolved 20d, signal legs on:
+    SMA<50 (live rule)   n=23 hit  56.5% avg -0.06 MAE -3.44 worst -7.55
+    SMA<40 (PR9)         n=11 hit  45.5% avg -0.42 MAE -4.30 worst -6.94
+    W<50                 n=27 hit  59.3% avg +0.22 MAE -3.28 worst -7.55
+    W<51.0               n=27 hit  59.3% avg +0.22 MAE -3.28 worst -7.55
+    W<43.9               n=10 hit  40.0% avg -0.43 MAE -3.82 worst -6.94
+    W<40                 n= 3 hit  33.3% avg +0.45 MAE -4.26 worst -1.92
+    SMA 40-50            n=12 hit  66.7% avg +0.28 MAE -2.65 worst -7.55
+    W 43.9-51.0          n=17 hit  70.6% avg +0.59 MAE -2.97 worst -7.55
+  live days with |SMA-Wilder| >= 15: 2026-04-17 97/73, 2026-04-20 98/72, 2026-04-21 90/67, 2026-04-22 91/70, 2026-04-23 87/68, 2026-04-24 87/70, 2026-04-27 88/71, 2026-08-18 77/57, 2026-08-19 73/58, 2026-09-02 36/52, 2026-12-11 57/37
+  last 10 sessions SMA/Wilder: 2026-12-03 43.0/49.6, 2026-12-04 40.4/44.7, 2026-12-07 42.7/42.0, 2026-12-08 46.8/43.7, 2026-12-09 47.8/43.9, 2026-12-10 45.2/35.7, 2026-12-11 57.3/36.8, 2026-12-14 34.7/34.1, 2026-12-15 32.5/31.3, 2026-12-16 39.6/36.8
+
+===== 8. POST-HOC follow-ups =====
+  (a) is raw W<40 just a tighter cut? SMA threshold with the same all-days frequency as W<40: 35.1
+    SB 2010-17  SMA<35.1  n=   5 hit  60.0% fwd20  +1.40 med  +3.05 fwd60  +7.41 MAE20  -1.72 P<=-3  40.0% P<=-5   0.0% worst -4.3
+    SB 2010-17  W<40      n=   4 hit  50.0% fwd20  +0.12 med  -0.21 fwd60  +7.54 MAE20  -2.58 P<=-3  50.0% P<=-5   0.0% worst -4.3
+    SB 2018+    SMA<35.1  n=  24 hit  95.8% fwd20  +4.68 med  +4.29 fwd60  +7.07 MAE20  -1.94 P<=-3  29.2% P<=-5  12.5% worst -5.8
+    SB 2018+    W<40      n=  15 hit  86.7% fwd20  +4.83 med  +5.13 fwd60  +9.06 MAE20  -2.62 P<=-3  46.7% P<=-5  20.0% worst -6.0
+    SBX pre2010  SMA<35.1  n= 123 hit  65.0% fwd20  +1.29 med  +1.96 fwd60  +0.67 MAE20  -2.97 P<=-3  42.3% P<=-5  22.8% worst -11.3
+    SBX pre2010  W<40      n= 128 hit  71.1% fwd20  +1.77 med  +2.45 fwd60  +1.36 MAE20  -2.36 P<=-3  33.6% P<=-5  16.4% worst -10.2
+    SBX 2010-17  SMA<35.1  n= 118 hit  86.4% fwd20  +3.49 med  +3.89 fwd60  +5.64 MAE20  -1.59 P<=-3  23.7% P<=-5   8.5% worst -14.0
+    SBX 2010-17  W<40      n= 128 hit  84.4% fwd20  +3.21 med  +3.39 fwd60  +5.15 MAE20  -1.73 P<=-3  28.1% P<=-5   9.4% worst -12.8
+    SBX 2018+    SMA<35.1  n=  82 hit  74.4% fwd20  +2.39 med  +3.07 fwd60  +3.71 MAE20  -2.38 P<=-3  36.6% P<=-5  13.4% worst -10.4
+    SBX 2018+    W<40      n=  81 hit  69.1% fwd20  +2.19 med  +2.73 fwd60  +3.77 MAE20  -2.72 P<=-3  40.7% P<=-5  17.3% worst -11.1
+  (b) BOTH must agree, neighbours (SMA<a & Wilder<b) vs SMA<a alone
+    S<40 W<42.0 SB 2018+    alone +3.18/-2.03 n=51  both +3.36/-2.30 n=31  dropped n=20 hit 90.0 +2.90/-1.61
+    S<40 W<42.0 SBX pre2010  alone +1.48/-2.75 n=207  both +1.75/-2.61 n=144  dropped n=63 hit 58.7 +0.88/-3.07
+    S<40 W<42.0 SBX 2010-17  alone +2.38/-2.23 n=199  both +3.04/-1.80 n=140  dropped n=59 hit 62.7 +0.83/-3.25
+    S<40 W<42.0 SBX 2018+    alone +1.81/-2.77 n=162  both +2.15/-2.69 n=106  dropped n=56 hit 69.6 +1.16/-2.91
+    S<40 W<43.9 SB 2018+    alone +3.18/-2.03 n=51  both +3.45/-2.12 n=40  dropped n=11 hit 90.9 +2.20/-1.70
+    S<40 W<43.9 SBX pre2010  alone +1.48/-2.75 n=207  both +1.61/-2.58 n=171  dropped n=36 hit 55.6 +0.86/-3.59
+    S<40 W<43.9 SBX 2010-17  alone +2.38/-2.23 n=199  both +2.62/-2.12 n=160  dropped n=39 hit 66.7 +1.43/-2.71
+    S<40 W<43.9 SBX 2018+    alone +1.81/-2.77 n=162  both +2.32/-2.56 n=121  dropped n=41 hit 63.4 +0.30/-3.37
+    S<40 W<46.0 SB 2018+    alone +3.18/-2.03 n=51  both +3.27/-2.03 n=46  dropped n=5 hit 100.0 +2.38/-2.03
+    S<40 W<46.0 SBX pre2010  alone +1.48/-2.75 n=207  both +1.61/-2.65 n=193  dropped n=14 hit 50.0 -0.31/-4.22
+    S<40 W<46.0 SBX 2010-17  alone +2.38/-2.23 n=199  both +2.37/-2.26 n=180  dropped n=19 hit 78.9 +2.48/-1.94
+    S<40 W<46.0 SBX 2018+    alone +1.81/-2.77 n=162  both +2.01/-2.67 n=138  dropped n=24 hit 70.8 +0.67/-3.33
+    S<37.5 W<43.9 SB 2018+    alone +4.32/-1.83 n=36  both +4.38/-1.78 n=34  dropped n=2 hit 100.0 +3.17/-2.56
+    S<37.5 W<43.9 SBX pre2010  alone +1.43/-2.85 n=160  both +1.53/-2.73 n=145  dropped n=15 hit 60.0 +0.48/-4.00
+    S<37.5 W<43.9 SBX 2010-17  alone +2.74/-2.02 n=166  both +2.83/-1.97 n=144  dropped n=22 hit 72.7 +2.12/-2.34
+    S<37.5 W<43.9 SBX 2018+    alone +2.14/-2.67 n=116  both +2.81/-2.22 n=103  dropped n=13 hit 30.8 -3.17/-6.22
+    S<42.5 W<43.9 SB 2018+    alone +2.44/-2.15 n=65  both +3.08/-2.26 n=44  dropped n=21 hit 71.4 +1.09/-1.92
+    S<42.5 W<43.9 SBX pre2010  alone +1.06/-2.98 n=279  both +1.53/-2.59 n=199  dropped n=80 hit 56.2 -0.09/-3.93
+    S<42.5 W<43.9 SBX 2010-17  alone +2.12/-2.44 n=241  both +2.57/-2.21 n=181  dropped n=60 hit 61.7 +0.78/-3.11
+    S<42.5 W<43.9 SBX 2018+    alone +1.31/-3.05 n=201  both +2.06/-2.71 n=132  dropped n=69 hit 56.5 -0.12/-3.70
+    S<45 W<45.0 SB 2018+    alone +2.10/-2.42 n=87  both +2.39/-2.70 n=53  dropped n=34 hit 79.4 +1.65/-1.98
+    S<45 W<45.0 SBX pre2010  alone +0.90/-3.03 n=339  both +1.54/-2.63 n=231  dropped n=108 hit 56.5 -0.47/-3.88
+    S<45 W<45.0 SBX 2010-17  alone +2.03/-2.49 n=272  both +2.32/-2.35 n=207  dropped n=65 hit 64.6 +1.09/-2.91
+    S<45 W<45.0 SBX 2018+    alone +1.29/-3.08 n=246  both +1.61/-3.08 n=155  dropped n=91 hit 65.9 +0.75/-3.08
+  (c) cluster (episode) bootstrap of BOTH minus SMA-only mean fwd20 / MAE20, SMA<40 fires
+    SB 2018+    episodes 17 (with an SMA-only day 7): fwd20 +1.25 [-1.93,+3.58]  MAE -0.41 [-2.22,+1.45]
+    SB all      episodes 22 (with an SMA-only day 7): fwd20 +0.96 [-2.14,+3.20]  MAE -0.33 [-2.04,+1.33]
+    SBX pre2010  episodes 37 (with an SMA-only day 21): fwd20 +0.75 [-0.76,+2.45]  MAE +1.01 [-0.35,+2.43]
+    SBX 2010-17  episodes 30 (with an SMA-only day 19): fwd20 +1.19 [-0.59,+3.04]  MAE +0.59 [-0.45,+1.78]
+    SBX 2018+    episodes 27 (with an SMA-only day 17): fwd20 +2.02 [-0.99,+4.59]  MAE +0.81 [-1.57,+2.91]
+    SBX all      episodes 94 (with an SMA-only day 57): fwd20 +1.30 [+0.10,+2.65]  MAE +0.80 [-0.14,+1.81]
+  (d) roll-off 'switched ON' at 40, by era
+    pre2010  roll-off ON n=  13 hit  46.2% fwd20  -0.99 med  -1.19 fwd60  -1.03 MAE20  -4.03 P<=-3  46.2% P<=-5  46.2% worst -11.3
+    pre2010  other ON    n=  49 hit  65.3% fwd20  +1.26 med  +2.05 fwd60  +2.88 MAE20  -2.66 P<=-3  34.7% P<=-5  18.4% worst -10.2
+    2010-17  roll-off ON n=  12 hit  83.3% fwd20  +2.45 med  +2.61 fwd60  +2.62 MAE20  -2.19 P<=-3  25.0% P<=-5   0.0% worst -4.6
+    2010-17  other ON    n=  39 hit  59.0% fwd20  +0.68 med  +0.18 fwd60  +1.52 MAE20  -3.45 P<=-3  48.7% P<=-5  25.6% worst -14.0
+    2018+    roll-off ON n=   9 hit  44.4% fwd20  -1.81 med  -1.77 fwd60  +3.07 MAE20  -4.72 P<=-3  55.6% P<=-5  44.4% worst -12.2
+    2018+    other ON    n=  32 hit  81.2% fwd20  +2.15 med  +2.81 fwd60  +3.77 MAE20  -2.35 P<=-3  31.2% P<=-5  18.8% worst -11.1
+  (e) live, resolved: both n=8 hit 37.5% avg -0.56 MAE -4.44 | SMA-only n=3 hit 66.7% avg -0.04 MAE -3.93: ['2026-06-23', '2026-07-24', '2026-10-26']
+  (f) worst fires, matched Wilder vs SMA<40, SBX 2018+ (one per episode):
+    SMA<40: 2022-04-20 S37/W51 -11.9 MAE -11.9; 2018-11-23 S38/W36 -11.0 MAE -11.0; 2025-03-21 S39/W41 -8.9 MAE -12.0; 2022-02-04 S39/W46 -6.5 MAE -6.5; 2026-03-03 S39/W43 -4.4 MAE -7.1
+    Wilder: 2018-11-23 S38/W36 -11.0 MAE -11.0; 2025-03-21 S39/W41 -8.9 MAE -12.0; 2022-04-22 S29/W37 -8.5 MAE -8.6; 2022-02-11 S50/W41 -5.3 MAE -5.5; 2026-03-03 S39/W43 -4.4 MAE -7.1

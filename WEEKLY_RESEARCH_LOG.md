@@ -1,5 +1,55 @@
 # Weekly Research Log
 
+## 2026-12-16 — P11: which RSI should gate STRONG_BUY, simple-average or Wilder?
+
+**VERDICT: REJECTED (switching the gate to Wilder). Keep the simple-average RSI. No signal change, no PR.** The two RSIs do disagree often, but at the same firing frequency Wilder isn't a better gate: in the live-like proxy since 2018 it was worse on hit rate, return and drawdown. Raw Wilder < 40 looks better on return, but that is mostly a stricter cut, not a better definition. Both readings' edge sits on the days they **agree**. That is a hypothesis (P11b), not a rule, because the live-like proxy and the live record don't support it.
+
+**Data and method** (`research/p11_rsi_definition.py`; `p11_rsi_definition_output.txt`, `p11_rsi_definition_results.json`):
+- Same proxies, forward windows and eras as P8(c): deep_history_backtest_log.csv 1995-10..2026-08-21, closes only, no GEX leg. **SB** = composite ≥ 1, VIX > 17, SKEW > 138. **SBX** = the same without SKEW. First 100 days dropped for Wilder warm-up, so pre-2010 counts differ slightly from P8(c).
+- Fixed before running: Wilder is less spread out (std 11.2 vs 15.9), so "< 40" is not the same cut. I tested raw 40/50 and **frequency-matched** thresholds (SMA 40 = Wilder 43.9, SMA 50 = Wilder 51.0), matched on RSI only, never on returns. Bar to switch: Wilder at least as good on fwd20 AND MAE20 in all SBX eras and SB 2018+, and no worse within episodes.
+
+**1. How different they are (7,662 days).** Correlation 0.886, median gap 5.2 points, ≥ 15 points on 6.0% of days. The simple average moved *against* that day's price on 24.7% of days (Wilder 0%), because an old day leaves the 14-day window. Below 40: SMA 18.9% of days, Wilder 11.3%.
+
+**2. Gate results** (hit / fwd20 / MAE20 / P(MAE20 ≤ −5)):
+
+| Set | base | SMA < 50 (live) | SMA < 40 (PR #9) | Wilder < 43.9 (matched) | Wilder < 40 (raw) |
+|---|---|---|---|---|---|
+| SB 2018+ | 67.2% / +1.06 / −2.69 / 18.1% | n=133, 69.2% / +1.42 / −2.61 / 20.3% | **n=51, 88.2% / +3.18 / −2.03 / 15.7%** | n=49, 77.6% / +2.69 / −2.59 / 26.5% | n=15, 86.7% / +4.83 / −2.62 / 20.0% |
+| SBX 2018+ | same | n=331, 65.3% / +1.07 / −3.11 / 22.1% | n=162, 71.6% / +1.81 / −2.77 / 19.1% | n=155, 67.7% / +1.71 / −3.09 / 23.9% | n=81, 69.1% / +2.19 / −2.72 / 17.3% |
+| SBX 2010–17 | 67.3% / +0.97 / −2.05 / 12.1% | n=345, 72.8% / +1.99 / −2.47 / 16.8% | n=199, 75.9% / +2.38 / −2.23 / 13.1% | n=208, 76.0% / +2.48 / −2.33 / 15.4% | n=128, 84.4% / +3.21 / −1.73 / 9.4% |
+| SBX pre-2010 | 59.1% / +0.44 / −3.23 / 22.2% | n=474, 64.1% / +0.72 / −3.09 / 23.8% | n=207, 67.6% / +1.48 / −2.75 / 22.7% | n=230, 70.9% / +1.44 / −2.57 / 17.0% | n=128, 71.1% / +1.77 / −2.36 / 16.4% |
+
+Fires per year, SB 2018+: 15.4 (SMA < 50), 5.9 (SMA < 40), 5.7 (matched Wilder), 1.7 (raw Wilder < 40). SB 2010–17 has n=10 or fewer and isn't usable.
+
+- **Matched Wilder fails the bar** in SB 2018+ and SBX 2018+, on both sides.
+- **Raw Wilder < 40** beats SMA < 40 on both sides in all three SBX eras, but fails on drawdown in SB 2018+, with only 15 days in 5 episodes. It also reaches far fewer episodes (SBX 2018+: 13 of 39, vs 23). An SMA cut with the same frequency (< 35.1, post-hoc) gives similar numbers: SBX 2018+ +2.39 / −2.38 and 2010–17 +3.49 / −1.59 are slightly better than Wilder, pre-2010 +1.29 / −2.97 is worse. So the gain comes from being stricter.
+
+**3. Episode level (upside missed vs drawdown avoided).** The first fire under SMA < 40 and under matched Wilder is the same day in 13 of 15 SB 2018+ episodes and 14 of 21 SBX 2018+. Wilder minus SMA on the first fire, SBX: pre-2010 +0.30 [95% −0.36, +0.98], 2010–17 +0.39 [−0.03, +0.92], 2018+ −0.11 [−0.54, +0.24]. No measurable difference. Within episodes, matched Wilder days beat the other fires in 20/20 SBX 2018+ episodes (SMA 15/20) and 12/12 SB (SMA 10/12), but 16/19 vs 17/19 in 2010–17. Part of that is mechanical: Wilder tracks price more closely, so it picks the lower closes in an episode.
+
+**4. When they disagree.** SBX, all eras: both low (SMA < 40 and Wilder < 43.9) n=452, 74.1% / +2.16 / MAE −2.41. SMA only n=116, 62.1% / +0.85 / −3.21. Wilder only n=141, 64.5% / +0.98 / −3.30. "Both" beat SMA < 40 alone on return and drawdown in all three SBX eras (+1.61 vs +1.48, +2.62 vs +2.38, +2.32 vs +1.81). Why it isn't wired in:
+- In the live-like SB 2018+ proxy, the 11 days it would drop were **winners** (90.9%, +2.20, MAE −1.70), and drawdown doesn't improve (−2.12 vs −2.03).
+- Episode bootstrap (post-hoc) of both minus SMA-only: pooled +1.30 [+0.10, +2.65], but every single era's interval includes zero (2018+ +2.02 [−0.99, +4.59]), and so does drawdown.
+- Live disagrees too: both n=8, 37.5% / −0.56; SMA-only n=3, 66.7% / −0.04.
+
+**5. Roll-off artifacts.** 57 of 296 crossings of the 40 line (19%) came on quiet days (SPY < 0.5%, Wilder moving < 3 points). When such a day switched the SMA gate ON, the result was n=34, 58.8%, +0.01, MAE −3.56, vs +1.31 / −2.83 for other switch-ons (n=120). But 2010–17 reverses (+2.45 vs +0.68), and it's 9–13 cases per era. Suggestive only.
+
+**Failure cases.** SMA < 40: 2022-04-20 (SMA 37, Wilder 51: −11.9, the case "both" would have skipped), 2018-11-23 (−11.0), 2025-03-21 (−8.9, MAE −12.0). Matched Wilder: 2018-11-23 and 2025-03-21 again, 2022-04-22 (−8.5), 2022-02-11 (−5.3). Neither definition avoids the big failures.
+
+**Through Simon's rule:** neither RSI shows where the whales are moving. Both only say how far price has fallen. Changing the RSI formula doesn't add confirmation.
+
+**Caveats:** day-level rows overlap. No GEX leg in the deep proxy. SB is effectively 2015+. Section 8 of the output (SMA 35.1 match, "both" neighbours, bootstrap, roll-off by era) was run after seeing the first results. The deep log stops 2026-08-21, so the Oct–Dec 2026 losers are only in the live replay.
+
+**Display fix: proposed, NOT done.** The dashboard still shows two unlabelled RSIs (12-11: 57.3 vs 36.8). Proposal: Quick Action's RSI row says "RSI(14, Wilder)" and adds the gate's simple-average value when the gap is ≥ 10 points; the RSI tile and chart legend say "simple avg". The session's privacy plugin refused the command that wrote this change because it named a file holding the account email, so I left it. No code or branch was pushed.
+
+**Live check (signal_performance_log.csv, exits through 12-15; event tracking_log through 12-15; the 12-16 rows are a 2pm ET pull, so not scored):**
+- **STRONG_BUY 20d n=23, 56.5%, +0.03, worst −6.41.** Two different records: 13/13 winners, +2.88 avg through September, then **0/10, −3.69 avg** for every fire from 10-16 to 11-16 (11-16 resolved −5.53). 10d n=23, 56.5%, +0.61. 5d n=25, 64.0%, +0.44 (12-04 −3.18, 12-07 −3.04).
+- BUY_WATCH 20d n=32, 65.6%, −0.04, worst −10.05 (11-17 resolved −5.82). HOLD 20d n=14, 21.4%, −1.35.
+- **Live still contradicts PR #9, and by more than before.** RSI < 40: n=11, 45.5%, −0.37. RSI 40–50: n=12, 66.7%, +0.39. On 11-28 it was +0.98 (n=7) vs +1.44 (n=10), so the live figures in the PR text are out of date. Both groups are negative since October; RSI depth didn't separate winners from losers in this drawdown. Weigh this before merging #9.
+- **New STRONG_BUY 12-14** (698.40 pull, RSI 34.65 simple / 34.1 Wilder, so it fires under every version). The next close, 688.57, was a new low for the drawdown, under 689.81 from 11-20, and the regime fell to HOLD (composite 1.5 → −0.7). Quick Action said "HOLD: WAIT FOR A DIP LOW" on both days, so its dip filter handled this better than the raw label (n=1).
+- A Wilder gate would also have fired on 12-11 (HOLD live, Wilder 36.8; 705.29, −2.37% to 12-15) and on 10-19 (−3.46% 20d). It would have helped nothing in this drawdown.
+- P8e flags: V_QC, V_RC and V_OR were all OFF on 12-04, 12-07 and 12-14. Only credit (HYG/IEF 10d −1.11) was on, on 12-14. The whale-flow vetoes missed these three fires, which are −5.4%, −4.5% and −1.3% to the 12-15 close.
+- Event 2026-11-05: ESCALATING 3/6, stabilization 1/6. Every ledger entry is now under water and at its worst: H/I −0.22%, A/G −6.20%, B/C/F −8.52%, D/E −9.31%. The RSI < 30 entry's zero-drawdown record ended 12-15.
+
 ## 2026-12-12 — P9: tier the stress flags by trigger (backwardation / regime = de-risk; credit / flow = no-adds only)
 
 **VERDICT: REJECTED as proposed. No code change, no PR.** The proposed tiering puts the wrong triggers in the "de-risk" tier. T4 (regime DEFENSIVE/CRISIS) days have had the best forward returns of any stress flag since 2018 (fwd20 +4.08%, P(−10% in 60d) 5.2% vs 13.8% base), and going to cash on T4 cut 2018+ CAGR from 12.93% to 6.09% while max drawdown got *worse* (−34.1 → −35.9). The T1 level filter (count credit breaking only when HYG is below its 50d MA) also fails: 87% of T1 days are already below the 50d MA, and the few above it were the *worse* ones (20d 47.1% / −1.88%, n=34 days, 12 episodes, mostly 2007-09). **What the test does support is the rule already on main:** "no new adds while VIX is in backwardation 3+ days, add once contango is back" roughly halves drawdown for almost no return cost, in all three eras. Nothing to wire in; current quick_action.py (NO RUSH on any of T1-T4) stays as it is.
