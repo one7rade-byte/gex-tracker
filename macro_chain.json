@@ -29,32 +29,32 @@
     "gauges": {
       "ovx": {
         "label": "Oil volatility (OVX) jumping",
-        "move_10d": -3.3400000000000034,
-        "percentile": 32.804232804232804,
+        "move_10d": -3.5900000000000034,
+        "percentile": 30.82010582010582,
         "turning": false
       },
       "curve": {
         "label": "Crude curve tightening (front month beating the 12-month strip)",
-        "move_10d": -0.00456984053039311,
-        "percentile": 33.73015873015873,
+        "move_10d": -0.00199220723582616,
+        "percentile": 40.07936507936508,
         "turning": false
       },
       "rbob": {
         "label": "Gasoline futures surging",
-        "move_10d": 0.00036520045447163696,
-        "percentile": 51.851851851851855,
+        "move_10d": -0.00012173348482380497,
+        "percentile": 51.71957671957672,
         "turning": false
       },
       "xle_qqq": {
         "label": "Money rotating from tech into energy",
-        "move_10d": -0.0784991843491768,
+        "move_10d": -0.07853761295302442,
         "percentile": 7.142857142857143,
         "turning": false
       },
       "breakeven": {
         "label": "5-year inflation expectations rising",
-        "move_10d": -0.010000000000000231,
-        "percentile": 41.26984126984127,
+        "move_10d": 0.009999999999999787,
+        "percentile": 50.3968253968254,
         "turning": false
       }
     }
@@ -69,9 +69,9 @@
       "fed_futures": true
     },
     "y2": 4.81,
-    "y10": 4.99,
+    "y10": 4.98,
     "y2_change_10d_bp": 2.0,
-    "fed_futures_implied": 4.535004000000001
+    "fed_futures_implied": 4.529999000000004
   },
   "derisk": [
     {
@@ -104,19 +104,19 @@
       },
       {
         "pair": "dollar",
-        "move_20d": 0.027,
+        "move_20d": 0.029,
         "toward": "the dollar",
         "away_from": null
       },
       {
         "pair": "gold_vs_stocks",
-        "move_20d": -0.0156,
+        "move_20d": -0.0193,
         "toward": "stocks",
         "away_from": "gold"
       },
       {
         "pair": "stocks_vs_bonds",
-        "move_20d": 0.0155,
+        "move_20d": 0.0162,
         "toward": "stocks",
         "away_from": "long Treasuries"
       },
@@ -149,7 +149,7 @@
       "Consumer Staples",
       "Energy"
     ],
-    "risk_appetite_percentile": 8.2,
+    "risk_appetite_percentile": 7.8,
     "money_flow_state": "RISK-OFF FLOWS",
     "money_flow_strong_pairs_toward": [
       "Treasuries",
@@ -179,7 +179,7 @@
     },
     "oil_alert_to_next_hike": null
   },
-  "generated_at": "2026-12-18T19:01:18+00:00",
+  "generated_at": "2026-12-18T23:01:20+00:00",
   "summary_lines": [
     "Oil shock: CALM (0 of 5)",
     "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.81%, 2.0bp in 10 days",
