@@ -36,6 +36,7 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+YH = {"User-Agent": "Mozilla/5.0"}  # the header Yahoo accepted in research/mag7_rank
 START = datetime(2007, 1, 1, tzinfo=timezone.utc)
 STUDY_FROM = "2011-01-01"
 ACKMAN = [  # from a fan video, unverified; weekend/evening posts use the prior close
@@ -61,7 +62,7 @@ def yahoo(tk):
         for base in ("query1", "query2"):
             try:
                 r = requests.get(f"https://{base}.finance.yahoo.com/v8/finance/chart/{tk}"
-                                 f"?interval=1d&period1={p1}&period2={p2}&events=div,split", headers=UA, timeout=25)
+                                 f"?interval=1d&period1={p1}&period2={p2}&events=div,split", headers=YH, timeout=25)
                 res = (r.json().get("chart") or {}).get("result")
                 if not res:
                     continue
@@ -124,6 +125,11 @@ def main():
     sq = squeeze()
     log("data", "prices loaded", "Yahoo chart API",
         f"SPY {len(spy)} VIX {len(vix)} VIX3M {len(vix3m)} HYG {len(hyg)} IEF {len(ief)}", "")
+    if min(len(spy), len(vix), len(vix3m), len(hyg), len(ief)) < 3000:
+        log("data", "stopped", "a price series came back short or empty; results would be meaningless", "", "no results written")
+        with open(os.path.join(HERE, "decision_log.tsv"), "a", newline="") as fh:
+            csv.writer(fh, delimiter="\t").writerows(log_rows)
+        raise SystemExit("price data missing")
     D = sorted(spy)
     n = len(D)
     A = [spy[d]["a"] for d in D]
