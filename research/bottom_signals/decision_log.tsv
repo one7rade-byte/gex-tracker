@@ -9,3 +9,13 @@ ts	phase	decision	why	evidence	result
 2026-12-19T03:02:33+00:00	signal	gex_div	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
 2026-12-19T03:02:33+00:00	signal	panic_rev	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
 2026-12-19T03:02:33+00:00	signal	any2	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
+2026-12-19T03:03:45+00:00	data	DIX/GEX loaded	SqueezeMetrics public CSV	3933 rows, 2011-05-02 to 2026-12-18	
+2026-12-19T03:03:45+00:00	data	prices loaded	Yahoo chart API	SPY 5023 VIX 5023 VIX3M 5023 HYG 4956 IEF 5023	
+2026-12-19T03:03:46+00:00	setup	episodes defined	SPY 8%+ below 252-day high, runs merged across gaps <= 20 sessions	17 episodes since 2011 (1 open)	
+2026-12-19T03:03:46+00:00	signal	cap	preregistered bar vs baseline	"{""n_fires"": 8, ""episodes_fired"": 6, ""near_low_pct"": 43, ""fwd60_median"": 11.3, ""further_drop_median"": -1.7}"	PASS
+2026-12-19T03:03:46+00:00	signal	vix_flip	preregistered bar vs baseline	"{""n_fires"": 7, ""episodes_fired"": 5, ""near_low_pct"": 0, ""fwd60_median"": 7.8, ""further_drop_median"": -3.3}"	fail: fwd60, near_low, episodes
+2026-12-19T03:03:46+00:00	signal	credit	preregistered bar vs baseline	"{""n_fires"": 16, ""episodes_fired"": 8, ""near_low_pct"": 38, ""fwd60_median"": 7.3, ""further_drop_median"": -2.6}"	fail: fwd60, near_low
+2026-12-19T03:03:46+00:00	signal	dix45	preregistered bar vs baseline	"{""n_fires"": 57, ""episodes_fired"": 12, ""near_low_pct"": 11, ""fwd60_median"": 7.8, ""further_drop_median"": -4.0}"	fail: fwd60, near_low, further_drop
+2026-12-19T03:03:46+00:00	signal	gex_div	preregistered bar vs baseline	"{""n_fires"": 28, ""episodes_fired"": 13, ""near_low_pct"": 25, ""fwd60_median"": 6.9, ""further_drop_median"": -4.2}"	fail: fwd60, near_low, further_drop
+2026-12-19T03:03:46+00:00	signal	panic_rev	preregistered bar vs baseline	"{""n_fires"": 6, ""episodes_fired"": 5, ""near_low_pct"": 50, ""fwd60_median"": 9.0, ""further_drop_median"": -2.5}"	fail: episodes
+2026-12-19T03:03:46+00:00	signal	any2	preregistered bar vs baseline	"{""n_fires"": 35, ""episodes_fired"": 12, ""near_low_pct"": 29, ""fwd60_median"": 9.9, ""further_drop_median"": -1.7}"	fail: near_low
