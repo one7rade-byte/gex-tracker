@@ -1,0 +1,11 @@
+ts	phase	decision	why	evidence	result
+2026-12-19T03:02:33+00:00	data	DIX/GEX loaded	SqueezeMetrics public CSV	3933 rows, 2011-05-02 to 2026-12-18	
+2026-12-19T03:02:33+00:00	data	prices loaded	Yahoo chart API	SPY 0 VIX 0 VIX3M 0 HYG 0 IEF 0	
+2026-12-19T03:02:33+00:00	setup	episodes defined	SPY 8%+ below 252-day high, runs merged across gaps <= 20 sessions	0 episodes since 2011 (0 open)	
+2026-12-19T03:02:33+00:00	signal	cap	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
+2026-12-19T03:02:33+00:00	signal	vix_flip	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
+2026-12-19T03:02:33+00:00	signal	credit	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
+2026-12-19T03:02:33+00:00	signal	dix45	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
+2026-12-19T03:02:33+00:00	signal	gex_div	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
+2026-12-19T03:02:33+00:00	signal	panic_rev	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
+2026-12-19T03:02:33+00:00	signal	any2	preregistered bar vs baseline	"{""n_fires"": 0, ""episodes_fired"": 0, ""near_low_pct"": null, ""fwd60_median"": null, ""further_drop_median"": null}"	never fired / no data
