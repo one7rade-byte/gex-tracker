@@ -1,0 +1,214 @@
+flow window 2010-02-09 .. 2026-12-18  days 4236
+
+===== A1. Day-level cells: curve caution (C) x flow bottom 20% (F) =====
+--- 2010+  on-share C 15.2%  F 24.5%  both 3.3%  corr(C,F) -0.031
+  all      n= 4116 fwd20 +1.02 med120  +6.62 up  78.7% drop10  20.5% MAE120  -5.86
+  C&F      n=  130 fwd20 +3.99 med120  +8.07 up  74.6% drop10  28.5% MAE120  -6.39
+  C only   n=  496 fwd20 +0.55 med120  +4.98 up  70.6% drop10  37.9% MAE120  -7.74
+  F only   n=  879 fwd20 +0.89 med120  +5.79 up  74.3% drop10  30.4% MAE120  -7.06
+  neither  n= 2611 fwd20 +1.00 med120  +7.08 up  82.0% drop10  13.4% MAE120  -5.07
+  -> F-only vs neither drop10 ratio 2.27x
+--- 2010-17  on-share C 4.7%  F 29.8%  both 1.2%  corr(C,F) -0.019
+  all      n= 1984 fwd20 +0.99 med120  +6.19 up  83.5% drop10  15.4% MAE120  -4.56
+  C&F      n=   24 fwd20 -0.55 med120  +2.41 up  75.0% drop10  25.0% MAE120  -6.09
+  C only   n=   69 fwd20 -0.04 med120  +3.48 up  87.0% drop10  20.3% MAE120  -5.18
+  F only   n=  567 fwd20 +0.97 med120  +5.55 up  76.5% drop10  23.5% MAE120  -6.22
+  neither  n= 1324 fwd20 +1.08 med120  +6.73 up  86.5% drop10  11.5% MAE120  -3.79
+  -> F-only vs neither drop10 ratio 2.04x
+--- 2018+  on-share C 24.5%  F 19.9%  both 5.1%  corr(C,F) 0.011
+  all      n= 2132 fwd20 +1.05 med120  +7.44 up  74.2% drop10  25.2% MAE120  -7.07
+  C&F      n=  106 fwd20 +5.02 med120 +12.06 up  74.5% drop10  29.2% MAE120  -6.45
+  C only   n=  427 fwd20 +0.64 med120  +5.86 up  67.9% drop10  40.7% MAE120  -8.16
+  F only   n=  312 fwd20 +0.77 med120  +6.82 up  70.2% drop10  42.9% MAE120  -8.58
+  neither  n= 1287 fwd20 +0.92 med120  +7.94 up  77.3% drop10  15.4% MAE120  -6.39
+  -> F-only vs neither drop10 ratio 2.79x
+
+===== A2. Overlays (half exposure while on) =====
+--- 2010+
+  always   CAGR  12.05%  maxDD  -34.1%  on   0.0%
+  C        CAGR  11.95%  maxDD  -27.7%  on  15.2%
+  F        CAGR  11.07%  maxDD  -24.1%  on  24.5%
+  C or F   CAGR  11.23%  maxDD  -22.7%  on  36.4%
+  C and F  CAGR  11.79%  maxDD  -27.7%  on   3.3%
+--- 2010-17
+  always   CAGR  12.26%  maxDD  -19.4%  on   0.0%
+  C        CAGR  12.57%  maxDD  -19.4%  on   4.6%
+  F        CAGR  10.59%  maxDD  -12.4%  on  29.7%
+  C or F   CAGR  10.80%  maxDD  -12.4%  on  33.2%
+  C and F  CAGR  12.36%  maxDD  -19.4%  on   1.2%
+--- 2018+
+  always   CAGR  11.78%  maxDD  -34.1%  on   0.0%
+  C        CAGR  11.37%  maxDD  -27.7%  on  24.5%
+  F        CAGR  11.41%  maxDD  -24.1%  on  19.8%
+  C or F   CAGR  11.57%  maxDD  -22.7%  on  39.3%
+  C and F  CAGR  11.21%  maxDD  -27.7%  on   5.1%
+A verdict per era (ratio>=1.5x, overlay bar): [('2010-17', np.True_, np.False_), ('2018+', np.True_, np.True_)]
+
+===== B. Drawdown episodes >= 8% from ATH (2010+): Buy1 / deep switch / risk-on trigger =====
+ATH 2007-10-09 low 2009-03-09 (-56.5%)
+   buy1    2010-02-09 dd -31.5 vs low +57.4% after  low  fwd60 5.33 fwd120 5.17 MAE60 -0.2 flowpct 3.6
+   switch  2008-07-02 dd -19.4 vs low +85.3% BEFORE low  fwd60 -4.22 fwd120 -31.0 MAE60 -7.58 flowpct None
+   riskon  2010-07-29 dd -29.5 vs low +61.9% after  low  fwd60 7.31 fwd120 16.28 MAE60 -4.59 flowpct 15.5
+ATH 2015-05-21 low 2016-02-11 (-14.4%)
+   buy1    2015-08-24 dd -11.2 vs low  +3.6% BEFORE low  fwd60 8.43 fwd120 0.15 MAE60 -1.18 flowpct 4.4
+   switch  2015-08-25 dd -12.3 vs low  +2.4% BEFORE low  fwd60 11.46 fwd120 3.0 MAE60 0.4 flowpct 5.5
+   riskon  -
+ATH 2018-01-26 low 2018-04-02 (-10.2%)
+   buy1    2018-02-08 dd -10.1 vs low  +0.1% BEFORE low  fwd60 3.61 fwd120 9.02 MAE60 -0.06 flowpct 43.4
+   switch  -
+   riskon  -
+ATH 2018-09-20 low 2018-12-24 (-20.2%)
+   buy1    2018-10-24 dd  -9.6 vs low +13.2% BEFORE low  fwd60 -0.72 fwd120 9.31 MAE60 -11.68 flowpct 2.7
+   switch  2018-10-29 dd -10.1 vs low +12.6% BEFORE low  fwd60 -0.04 fwd120 10.75 MAE60 -11.19 flowpct 3.4
+   riskon  2019-01-09 dd -12.1 vs low +10.1% after  low  fwd60 11.86 fwd120 14.91 MAE60 -0.22 flowpct 12.1
+ATH 2020-02-19 low 2020-03-23 (-34.1%)
+   buy1    2020-02-27 dd -12.1 vs low +33.4% BEFORE low  fwd60 -0.7 fwd120 13.82 MAE60 -25.06 flowpct 17.3
+   switch  2020-02-28 dd -12.4 vs low +32.9% BEFORE low  fwd60 0.95 fwd120 13.83 MAE60 -24.75 flowpct 18.3
+   riskon  2020-04-14 dd -16.1 vs low +27.3% after  low  fwd60 10.78 fwd120 17.64 MAE60 -3.79 flowpct 1.9
+ATH 2020-09-02 low 2020-09-23 (-9.8%)
+   buy1    2020-09-21 dd  -8.6 vs low  +1.3% BEFORE low  fwd60 13.03 fwd120 21.24 MAE60 -1.32 flowpct 82.9
+   switch  -
+   riskon  -
+ATH 2022-01-03 low 2022-10-12 (-25.4%)
+   buy1    2022-01-21 dd  -8.3 vs low +22.8% BEFORE low  fwd60 1.61 fwd120 -12.07 MAE60 -4.96 flowpct 16.0
+   switch  2022-04-29 dd -13.8 vs low +15.5% BEFORE low  fwd60 -2.66 fwd120 -11.31 MAE60 -11.2 flowpct 9.3
+   riskon  2022-05-31 dd -13.6 vs low +15.8% BEFORE low  fwd60 1.59 fwd120 -4.09 MAE60 -11.4 flowpct 38.0
+ATH 2024-07-16 low 2024-08-05 (-8.4%)
+   buy1    2024-08-05 dd  -8.4 vs low  +0.0% after  low  fwd60 12.45 fwd120 16.84 MAE60 0.25 flowpct 5.8
+   switch  -
+   riskon  -
+ATH 2025-02-19 low 2025-04-08 (-19.0%)
+   buy1    2025-03-10 dd  -8.5 vs low +12.9% BEFORE low  fwd60 6.31 fwd120 15.07 MAE60 -11.43 flowpct 19.5
+   switch  2025-04-04 dd -17.6 vs low  +1.8% BEFORE low  fwd60 22.79 fwd120 30.98 MAE60 -1.74 flowpct 3.2
+   riskon  2025-05-05 dd  -8.1 vs low +13.5% after  low  fwd60 12.17 fwd120 20.18 MAE60 -0.84 flowpct 23.3
+ATH 2026-01-27 low 2026-03-30 (-9.1%)
+   buy1    2026-03-27 dd  -8.8 vs low  +0.3% BEFORE low  fwd60 15.64 fwd120 20.12 MAE60 -0.33 flowpct 32.7
+   switch  -
+   riskon  -
+ATH 2026-10-06 low 2026-12-15 (-11.6%)
+   buy1    2026-11-19 dd  -8.1 vs low  +4.0% BEFORE low  fwd60 None fwd120 None MAE60 None flowpct 13.1
+   switch  -
+   riskon  -
+
+===== C. STRONG_BUY proxies split by flow (deep log 2010+, closes, no GEX) =====
+--- SB50 2010-17  (base n=1984 (95 mo) hit  67.5% fwd20 +0.99 MAE20 -2.02 P<=-5  11.6% fwd60 +2.75)
+  all        n=  10 ( 6 mo) hit  60.0% fwd20 +0.30 MAE20 -3.26 P<=-5  20.0% fwd60 +3.48
+  pct<20     n=   3 ( 2 mo) hit  33.3% fwd20 -1.59 MAE20 -3.40 P<=-5   0.0% fwd60 +7.05
+  pct20-50   n=   5 ( 3 mo) hit  60.0% fwd20 +0.47 MAE20 -4.40 P<=-5  40.0% fwd60 +2.87
+  pct<50     n=   8 ( 4 mo) hit  50.0% fwd20 -0.30 MAE20 -4.02 P<=-5  25.0% fwd60 +4.44
+  pct>=50    n=   2 ( 2 mo) hit 100.0% fwd20 +2.70 MAE20 -0.22 P<=-5   0.0% fwd60 -0.35
+  dscore<0   n=   9 ( 5 mo) hit  55.6% fwd20 +0.32 MAE20 -3.59 P<=-5  22.2% fwd60 +4.95
+  dscore>=0  n=   1 ( 1 mo) hit 100.0% fwd20 +0.18 MAE20 -0.33 P<=-5   0.0% fwd60 -9.72
+--- SB50 2018+  (base n=2169 (104 mo) hit  67.0% fwd20 +1.05 MAE20 -2.67 P<=-5  17.9% fwd60 +3.16)
+  all        n= 137 (33 mo) hit  70.1% fwd20 +1.49 MAE20 -2.54 P<=-5  19.7% fwd60 +5.23
+  pct<20     n=  11 ( 5 mo) hit  90.9% fwd20 +2.47 MAE20 -0.98 P<=-5   9.1% fwd60 +6.56
+  pct20-50   n=  80 (16 mo) hit  67.5% fwd20 +1.38 MAE20 -3.38 P<=-5  30.0% fwd60 +4.86
+  pct<50     n=  91 (19 mo) hit  70.3% fwd20 +1.52 MAE20 -3.09 P<=-5  27.5% fwd60 +5.06
+  pct>=50    n=  46 (15 mo) hit  69.6% fwd20 +1.44 MAE20 -1.45 P<=-5   4.3% fwd60 +5.57
+  dscore<0   n=  93 (24 mo) hit  64.5% fwd20 +1.38 MAE20 -2.93 P<=-5  25.8% fwd60 +5.26
+  dscore>=0  n=  44 (15 mo) hit  81.8% fwd20 +1.71 MAE20 -1.72 P<=-5   6.8% fwd60 +5.18
+--- SBX50 2010-17  (base n=1984 (95 mo) hit  67.5% fwd20 +0.99 MAE20 -2.02 P<=-5  11.6% fwd60 +2.75)
+  all        n= 332 (54 mo) hit  72.0% fwd20 +1.95 MAE20 -2.47 P<=-5  17.2% fwd60 +3.71
+  pct<20     n= 198 (27 mo) hit  74.7% fwd20 +2.10 MAE20 -2.60 P<=-5  16.2% fwd60 +2.89
+  pct20-50   n=  64 (18 mo) hit  53.1% fwd20 +0.35 MAE20 -3.54 P<=-5  35.9% fwd60 +4.41
+  pct<50     n= 262 (38 mo) hit  69.5% fwd20 +1.67 MAE20 -2.83 P<=-5  21.0% fwd60 +3.26
+  pct>=50    n=  70 (21 mo) hit  81.4% fwd20 +3.02 MAE20 -1.13 P<=-5   2.9% fwd60 +5.38
+  dscore<0   n= 239 (44 mo) hit  68.2% fwd20 +1.69 MAE20 -2.46 P<=-5  18.8% fwd60 +3.11
+  dscore>=0  n=  92 (25 mo) hit  81.5% fwd20 +2.62 MAE20 -2.53 P<=-5  13.0% fwd60 +5.22
+--- SBX50 2018+  (base n=2169 (104 mo) hit  67.0% fwd20 +1.05 MAE20 -2.67 P<=-5  17.9% fwd60 +3.16)
+  all        n= 334 (55 mo) hit  65.6% fwd20 +1.10 MAE20 -3.08 P<=-5  21.9% fwd60 +3.67
+  pct<20     n= 113 (22 mo) hit  55.8% fwd20 +0.28 MAE20 -3.89 P<=-5  29.2% fwd60 +2.01
+  pct20-50   n= 140 (30 mo) hit  68.6% fwd20 +1.27 MAE20 -3.29 P<=-5  25.7% fwd60 +3.31
+  pct<50     n= 253 (41 mo) hit  62.8% fwd20 +0.83 MAE20 -3.56 P<=-5  27.3% fwd60 +2.73
+  pct>=50    n=  81 (17 mo) hit  74.1% fwd20 +1.93 MAE20 -1.60 P<=-5   4.9% fwd60 +6.60
+  dscore<0   n= 246 (46 mo) hit  61.4% fwd20 +0.92 MAE20 -3.18 P<=-5  24.4% fwd60 +3.70
+  dscore>=0  n=  88 (26 mo) hit  77.3% fwd20 +1.58 MAE20 -2.81 P<=-5  14.8% fwd60 +3.60
+--- SB40 2010-17  (base n=1984 (95 mo) hit  67.5% fwd20 +0.99 MAE20 -2.02 P<=-5  11.6% fwd60 +2.75)
+  all        n=   6 ( 5 mo) hit  66.7% fwd20 +1.20 MAE20 -1.49 P<=-5   0.0% fwd60 +4.56
+  pct<20     n=   3 ( 2 mo) hit  33.3% fwd20 -1.59 MAE20 -3.40 P<=-5   0.0% fwd60 +7.05
+  pct20-50   n=   1 ( 1 mo) hit 100.0% fwd20 +6.56 MAE20 +1.70 P<=-5   0.0% fwd60 +6.88
+  pct<50     n=   4 ( 3 mo) hit  50.0% fwd20 +0.45 MAE20 -2.12 P<=-5   0.0% fwd60 +7.01
+  pct>=50    n=   2 ( 2 mo) hit 100.0% fwd20 +2.70 MAE20 -0.22 P<=-5   0.0% fwd60 -0.35
+  dscore<0   n=   5 ( 4 mo) hit  60.0% fwd20 +1.40 MAE20 -1.72 P<=-5   0.0% fwd60 +7.41
+  dscore>=0  n=   1 ( 1 mo) hit 100.0% fwd20 +0.18 MAE20 -0.33 P<=-5   0.0% fwd60 -9.72
+--- SB40 2018+  (base n=2169 (104 mo) hit  67.0% fwd20 +1.05 MAE20 -2.67 P<=-5  17.9% fwd60 +3.16)
+  all        n=  52 (20 mo) hit  88.5% fwd20 +3.22 MAE20 -1.96 P<=-5  15.4% fwd60 +6.28
+  pct<20     n=   5 ( 3 mo) hit 100.0% fwd20 +3.93 MAE20 +0.07 P<=-5   0.0% fwd60 +8.62
+  pct20-50   n=  32 ( 9 mo) hit  84.4% fwd20 +3.12 MAE20 -3.04 P<=-5  25.0% fwd60 +5.78
+  pct<50     n=  37 (11 mo) hit  86.5% fwd20 +3.23 MAE20 -2.62 P<=-5  21.6% fwd60 +6.16
+  pct>=50    n=  15 ( 9 mo) hit  93.3% fwd20 +3.19 MAE20 -0.32 P<=-5   0.0% fwd60 +6.58
+  dscore<0   n=  30 (13 mo) hit  80.0% fwd20 +3.38 MAE20 -2.81 P<=-5  26.7% fwd60 +6.87
+  dscore>=0  n=  22 ( 9 mo) hit 100.0% fwd20 +2.99 MAE20 -0.80 P<=-5   0.0% fwd60 +5.48
+--- SBX40 2010-17  (base n=1984 (95 mo) hit  67.5% fwd20 +0.99 MAE20 -2.02 P<=-5  11.6% fwd60 +2.75)
+  all        n= 189 (39 mo) hit  74.6% fwd20 +2.32 MAE20 -2.24 P<=-5  13.8% fwd60 +3.98
+  pct<20     n= 123 (23 mo) hit  72.4% fwd20 +2.16 MAE20 -2.55 P<=-5  16.3% fwd60 +3.28
+  pct20-50   n=  33 (13 mo) hit  69.7% fwd20 +2.52 MAE20 -1.95 P<=-5  18.2% fwd60 +5.67
+  pct<50     n= 156 (31 mo) hit  71.8% fwd20 +2.23 MAE20 -2.43 P<=-5  16.7% fwd60 +3.78
+  pct>=50    n=  33 (12 mo) hit  87.9% fwd20 +2.71 MAE20 -1.37 P<=-5   0.0% fwd60 +4.93
+  dscore<0   n= 147 (34 mo) hit  72.8% fwd20 +2.33 MAE20 -2.07 P<=-5  14.3% fwd60 +4.00
+  dscore>=0  n=  42 (13 mo) hit  81.0% fwd20 +2.27 MAE20 -2.86 P<=-5  11.9% fwd60 +3.93
+--- SBX40 2018+  (base n=2169 (104 mo) hit  67.0% fwd20 +1.05 MAE20 -2.67 P<=-5  17.9% fwd60 +3.16)
+  all        n= 163 (37 mo) hit  71.8% fwd20 +1.83 MAE20 -2.74 P<=-5  19.0% fwd60 +3.51
+  pct<20     n=  68 (15 mo) hit  57.4% fwd20 +0.80 MAE20 -3.38 P<=-5  25.0% fwd60 +1.55
+  pct20-50   n=  66 (19 mo) hit  80.3% fwd20 +2.38 MAE20 -2.99 P<=-5  21.2% fwd60 +4.06
+  pct<50     n= 134 (28 mo) hit  68.7% fwd20 +1.58 MAE20 -3.19 P<=-5  23.1% fwd60 +2.79
+  pct>=50    n=  29 (10 mo) hit  86.2% fwd20 +3.00 MAE20 -0.66 P<=-5   0.0% fwd60 +6.83
+  dscore<0   n= 119 (30 mo) hit  64.7% fwd20 +1.43 MAE20 -3.15 P<=-5  24.4% fwd60 +3.54
+  dscore>=0  n=  44 (17 mo) hit  90.9% fwd20 +2.91 MAE20 -1.62 P<=-5   4.5% fwd60 +3.43
+
+--- C2. failure cases (SBX40 2010+, fwd20 <= -5) with flow pct / dscore20
+  2010-05-04 fwd20 -6.12 MAE20 -8.81 pct 46.4 dscore20 +0.18
+  2010-06-02 fwd20 -6.44 MAE20 -6.44 pct 0.3 dscore20 -0.71
+  2011-07-27 fwd20 -9.59 MAE20 -14.04 pct 4.7 dscore20 +0.10
+  2015-08-28 fwd20 -5.66 MAE20 -5.66 pct 8.5 dscore20 -0.45
+  2015-12-18 fwd20 -7.18 MAE20 -7.18 pct 40.7 dscore20 -0.28
+  2018-11-21 fwd20 -9.18 MAE20 -9.18 pct 3.2 dscore20 +0.03
+  2022-01-14 fwd20 -5.53 MAE20 -7.20 pct 20.7 dscore20 -0.02
+  2022-02-04 fwd20 -6.52 MAE20 -6.52 pct 21.1 dscore20 -0.15
+  2022-04-14 fwd20 -8.24 MAE20 -10.38 pct 16.3 dscore20 -0.37
+  2025-03-20 fwd20 -6.91 MAE20 -12.20 pct 37.2 dscore20 -0.21
+
+--- C4. (post-hoc robustness) flow-pct threshold sweep and month-block bootstrap of (pct>=T) - (pct<T)
+  SB50 2018+: T30: n88/49 dfwd -1.14 dMAE -1.33 P5 23/14% | T40: n56/81 dfwd +0.53 dMAE +1.13 P5 9/27% | T50: n46/91 dfwd -0.08 dMAE +1.64 P5 4/27% | T60: n36/101 dfwd +0.55 dMAE +1.93 P5 3/26% | T70: n24/113 dfwd +0.78 dMAE +1.78 P5 4/23%
+     T50 month-bootstrap 95%: dfwd20 (-2.46, 3.06)  dMAE20 (-0.29, 3.95)
+  SB40 2018+: T30: n33/19 dfwd -0.29 dMAE -1.37 P5 21/5% | T40: n22/30 dfwd +2.07 dMAE +1.35 P5 5/23% | T50: n15/37 dfwd -0.04 dMAE +2.30 P5 0/22% | T60: n14/38 dfwd -0.21 dMAE +2.05 P5 0/21% | T70: n10/42 dfwd +0.13 dMAE +2.05 P5 0/19%
+     T50 month-bootstrap 95%: dfwd20 (-2.17, 3.37)  dMAE20 (0.17, 4.06)
+  SBX50 2010-17: T30: n98/234 dfwd -0.15 dMAE +0.71 P5 14/18% | T40: n84/248 dfwd +0.45 dMAE +1.08 P5 10/20% | T50: n70/262 dfwd +1.35 dMAE +1.70 P5 3/21% | T60: n53/279 dfwd +1.38 dMAE +1.49 P5 4/20% | T70: n30/302 dfwd +1.11 dMAE +1.80 P5 3/19%
+     T50 month-bootstrap 95%: dfwd20 (-0.44, 3.14)  dMAE20 (0.42, 2.96)
+  SBX50 2018+: T30: n145/189 dfwd +0.79 dMAE +0.72 P5 17/25% | T40: n100/234 dfwd +1.36 dMAE +1.68 P5 8/28% | T50: n81/253 dfwd +1.11 dMAE +1.95 P5 5/27% | T60: n68/266 dfwd +1.62 dMAE +2.05 P5 4/26% | T70: n51/283 dfwd +2.02 dMAE +1.91 P5 4/25%
+     T50 month-bootstrap 95%: dfwd20 (-1.23, 3.25)  dMAE20 (0.55, 3.45)
+  SBX40 2010-17: T30: n48/141 dfwd -0.51 dMAE +0.67 P5 12/14% | T40: n40/149 dfwd -0.25 dMAE +0.69 P5 8/15% | T50: n33/156 dfwd +0.48 dMAE +1.06 P5 0/17% | T60: n22/167 dfwd -0.03 dMAE +0.70 P5 0/16% | T70: n10/179 dfwd -1.66 dMAE +0.20 P5 0/15%
+     T50 month-bootstrap 95%: dfwd20 (-1.56, 2.68)  dMAE20 (-0.38, 2.43)
+  SBX40 2018+: T30: n58/105 dfwd +2.02 dMAE +1.27 P5 12/23% | T40: n39/124 dfwd +2.42 dMAE +2.10 P5 3/24% | T50: n29/134 dfwd +1.42 dMAE +2.53 P5 0/23% | T60: n26/137 dfwd +1.72 dMAE +2.46 P5 0/23% | T70: n19/144 dfwd +2.36 dMAE +2.47 P5 0/22%
+     T50 month-bootstrap 95%: dfwd20 (-0.91, 4.01)  dMAE20 (1.36, 3.96)
+
+===== C3. Live signals (signal_performance_log.csv) split by flow =====
+--- STRONG_BUY 10d  all n=24 hit 54.2% avg +0.57
+  pct<20     n=  5 hit 0.0% avg -2.58
+  pct20-50   n=  9 hit 33.3% avg -1.11
+  pct>=50    n= 10 hit 100.0% avg 3.66
+  dscore<0   n= 19 hit 52.6% avg 0.66
+  dscore>=0  n=  5 hit 60.0% avg 0.24
+--- STRONG_BUY 20d  all n=23 hit 56.5% avg +0.03
+  pct<20     n=  4 hit 0.0% avg -3.02
+  pct20-50   n=  9 hit 33.3% avg -1.96
+  pct>=50    n= 10 hit 100.0% avg 3.03
+  dscore<0   n= 19 hit 52.6% avg 0.05
+  dscore>=0  n=  4 hit 75.0% avg -0.11
+  STRONG_BUY 20d rows: 2026-06-05 +1.42 pct 93 d +0.40; 2026-06-10 +2.73 pct 95 d +0.35; 2026-06-23 +1.81 pct 93 d +0.10; 2026-06-26 +1.00 pct 94 d -0.26; 2026-07-23 +3.01 pct 68 d -0.80; 2026-07-24 +3.67 pct 66 d -1.01; 2026-07-27 +3.75 pct 65 d -0.80; 2026-07-28 +3.30 pct 55 d -0.96; 2026-07-29 +5.04 pct 52 d -1.12; 2026-07-30 +4.53 pct 64 d -0.79; 2026-09-14 +2.10 pct 38 d -0.47; 2026-09-15 +2.50 pct 31 d -0.55; 2026-09-16 +2.61 pct 27 d -0.49; 2026-10-16 -1.01 pct 21 d -0.40; 2026-10-22 -6.22 pct 28 d -0.18; 2026-10-26 -5.35 pct 21 d -0.55; 2026-10-30 -3.66 pct 21 d -0.48; 2026-11-02 -2.32 pct 19 d -0.60; 2026-11-03 -2.16 pct 21 d -0.53; 2026-11-06 -0.89 pct 12 d -0.67; 2026-11-10 -3.34 pct 14 d -0.52; 2026-11-13 -6.41 pct 22 d +0.02; 2026-11-16 -5.53 pct 15 d -0.33
+--- BUY_WATCH 10d  all n=33 hit 63.6% avg +0.07
+  pct<20     n=  3 hit 66.7% avg -0.11
+  pct20-50   n= 19 hit 57.9% avg -0.19
+  pct>=50    n= 11 hit 72.7% avg 0.58
+  dscore<0   n= 26 hit 57.7% avg -0.2
+  dscore>=0  n=  7 hit 85.7% avg 1.07
+--- BUY_WATCH 20d  all n=33 hit 63.6% avg -0.18
+  pct<20     n=  3 hit 33.3% avg -3.34
+  pct20-50   n= 19 hit 57.9% avg -0.64
+  pct>=50    n= 11 hit 81.8% avg 1.48
+  dscore<0   n= 26 hit 61.5% avg -0.45
+  dscore>=0  n=  7 hit 71.4% avg 0.83
+  BUY_WATCH 20d rows: 2026-06-08 +1.87 pct 96 d +0.55; 2026-06-09 +1.47 pct 97 d +0.42; 2026-06-17 +1.61 pct 92 d +0.06; 2026-06-22 -0.34 pct 95 d +0.33; 2026-06-24 +1.18 pct 94 d -0.08; 2026-06-25 +0.74 pct 97 d +0.07; 2026-07-02 -1.07 pct 92 d -0.44; 2026-07-08 +3.55 pct 86 d -0.56; 2026-07-13 +2.76 pct 78 d -0.80; 2026-07-20 +4.08 pct 68 d -0.77; 2026-08-24 +1.00 pct 35 d -0.49; 2026-08-25 +1.59 pct 39 d -0.27; 2026-08-26 +0.40 pct 34 d -0.32; 2026-08-31 -0.21 pct 39 d -0.32; 2026-09-01 +0.38 pct 51 d -0.25; 2026-09-04 -0.02 pct 49 d -0.12; 2026-09-08 +1.76 pct 44 d -0.11; 2026-09-09 +1.68 pct 41 d -0.19; 2026-09-10 +2.11 pct 37 d -0.40; 2026-09-17 +0.92 pct 37 d -0.20; 2026-09-18 +0.36 pct 39 d -0.00; 2026-09-28 -0.39 pct 47 d +0.21; 2026-09-29 +0.83 pct 41 d +0.06; 2026-09-30 +0.86 pct 45 d -0.10; 2026-10-01 +1.02 pct 41 d -0.07; 2026-10-14 -1.83 pct 24 d -0.05; 2026-10-15 -1.49 pct 25 d -0.24; 2026-10-19 -3.50 pct 29 d -0.24; 2026-10-23 -10.05 pct 23 d -0.38; 2026-11-05 +0.48 pct 10 d -0.68; 2026-11-12 -7.18 pct 25 d -0.02; 2026-11-17 -5.82 pct 17 d -0.33; 2026-11-18 -4.69 pct 15 d -0.45
+
+===== Now =====
+2026-12-18 score -1.01 pct 7.8 dscore20 -0.25 curve BULL FLATTENER caution False SPY 727.39 vs ATH -6.6%

@@ -1,5 +1,67 @@
 # Weekly Research Log
 
+## 2026-12-19 — P0g(b): does the cross-asset money-flow score add anything on top of curve caution / the deep-drop switch, and does it grade STRONG_BUY?
+
+**VERDICT: inconclusive as a de-risk add-on and as a STRONG_BUY filter. No signal change, no PR.** One real finding, held as a hypothesis (new **P12**): when the flow score is in its top half (percentile ≥ 50), STRONG_BUY-type fires have had much shallower drawdowns at the same average return. P(MAE20 ≤ −5) was 0–5% vs 21–27% for fires with flows in the bottom half, in every proxy and both eras. That makes it a **risk grade** for a STRONG_BUY, not a return filter. It failed the pre-set filter bar on return in SB 2018+ by 0.04–0.08 pp, and the live data since 12-14 runs against it so far.
+
+**Data and method** (`research/p0g_flow_overlap.py`; `p0g_flow_overlap_output.txt`, `p0g_flow_overlap_results.json`). Flow score = `research/money_flow/flow_study.compute` (8 pairs, trailing 2y z-scores, expanding percentile, no look-ahead), flow_history.csv 2010-02-09..2026-12-18, 4,236 days. Curve caution copies `quick_action.curve_read` (yield_curve.csv). The STRONG_BUY proxies are the same as P8(c)/P11, from deep_history_backtest_log.csv (2010..2026-08-21, closes, no GEX leg), with outcomes from flow_history so windows resolve. All three tests and their bars were fixed before running. Section C4 (threshold sweep + month bootstrap) was run after seeing section C.
+
+**A. De-risk overlap: flow bottom 20% (F) vs curve caution (C).** The two flags are unrelated (corr −0.03; both on 3.3% of days 2010+).
+
+| Era | cell | n | fwd20 | med120 | P(−10% in 120d) | MAE120 |
+|---|---|---|---|---|---|---|
+| 2010-17 | C&F / C only / F only / neither | 24 / 69 / 567 / 1324 | −0.55 / −0.04 / +0.97 / +1.08 | +2.41 / +3.48 / +5.55 / +6.73 | 25.0 / 20.3 / **23.5** / 11.5% | −6.09 / −5.18 / −6.22 / −3.79 |
+| 2018+ | C&F / C only / F only / neither | 106 / 427 / 312 / 1287 | **+5.02** / +0.64 / +0.77 / +0.92 | +12.06 / +5.86 / +6.82 / +7.94 | 29.2 / 40.7 / **42.9** / 15.4% | −6.45 / −8.16 / −8.58 / −6.39 |
+
+On days when curve caution is off, F still doubles to triples the chance of a 10%+ drop (2.04x in 2010-17, 2.79x in 2018+). So the information is real and separate from curve caution. As a sizing rule it doesn't clear the bar. Overlays (half exposure while on; CAGR / max DD):
+
+| Rule | 2010+ | 2010-17 | 2018+ |
+|---|---|---|---|
+| always | 12.05 / −34.1 | 12.26 / −19.4 | 11.78 / −34.1 |
+| C (live rule) | 11.95 / −27.7 | 12.57 / −19.4 | 11.37 / −27.7 |
+| F | 11.07 / −24.1 | 10.59 / −12.4 | 11.41 / −24.1 |
+| C or F | 11.23 / −22.7 | **10.80 / −12.4** | **11.57 / −22.7** |
+
+2018+ passes (DD 5pp better than C, CAGR +0.2). 2010-17 fails on cost: −1.77 pp/yr for the DD gain. In that era C is on only 4.7% of days, so "C or F" is really just F. Same trade-off as FINDINGS.md (about 1 pt/yr). When both flags are on in 2018+, fwd20 is +5.02. That's the panic low, so "half size when both" would have been the worst cell to cut. **Not proposed.**
+
+**B. Risk-on trigger vs the deep-drop switch** (ATH drawdowns ≥ 8% since 2010; descriptive, n is small). In the episodes where both fired:
+- 2018-Q4: switch 10-29 → MAE60 −11.19, fwd120 +10.75. Risk-on 2019-01-09 (after the low) → MAE60 −0.22, fwd120 +14.91.
+- 2020: switch 02-28 → MAE60 −24.75, fwd120 +13.83. Risk-on 04-14 → MAE60 −3.79, fwd120 +17.64.
+- 2022: switch 04-29 → −11.2 / −11.31. Risk-on 05-31 (before the low) → −11.4 / −4.09. Both bad.
+- 2025: switch 04-04 → −1.74 / **+30.98**. Risk-on 05-05 → −0.84 / +20.18. Here the switch was right and waiting cost 10.8 pp.
+
+The risk-on trigger came after the low in 3 of 4 of these episodes (2022 the exception). It gave the better 120d result in 3 of 4 and less MAE60 in 3 of 4. That fits "don't be first", but it's 4 episodes. The 2015, 2018-Q1, 2020-09, 2024 and 2026-03 dips never triggered it: they were too short, so Buy 1 alone was right. The current drawdown (ATH 10-06, low 12-15 −11.6%) has no switch yet (first RSI<30 was 11-20, so the switch level is 655.3) and no risk-on trigger (percentile 7.8, 20d change −0.25 on 12-18).
+
+**C. STRONG_BUY split by flow percentile** (hit / fwd20 / MAE20 / P(MAE20 ≤ −5)):
+
+| Proxy | era | flow pct ≥ 50 | flow pct < 50 |
+|---|---|---|---|
+| SB (RSI<50, SKEW) | 2018+ | n=46 (15 mo) 69.6% / +1.44 / **−1.45 / 4.3%** | n=91 (19 mo) 70.3% / +1.52 / −3.09 / 27.5% |
+| SB40 (PR #9) | 2018+ | n=15 (9 mo) 93.3% / +3.19 / **−0.32 / 0.0%** | n=37 (11 mo) 86.5% / +3.23 / −2.62 / 21.6% |
+| SBX50 | 2010-17 | n=70 81.4% / +3.02 / −1.13 / 2.9% | n=262 69.5% / +1.67 / −2.83 / 21.0% |
+| SBX50 | 2018+ | n=81 74.1% / +1.93 / −1.60 / 4.9% | n=253 62.8% / +0.83 / −3.56 / 27.3% |
+| SBX40 | 2010-17 | n=33 87.9% / +2.71 / −1.37 / 0.0% | n=156 71.8% / +2.23 / −2.43 / 16.7% |
+| SBX40 | 2018+ | n=29 86.2% / +3.00 / −0.66 / 0.0% | n=134 68.7% / +1.58 / −3.19 / 23.1% |
+
+(SB 2010-17 has n ≤ 10, not usable.) The 20d score change (dscore ≥ 0) split was weaker and mixed on MAE in 2010-17.
+- **Robustness (post-hoc, C4).** The MAE gap has the same sign at thresholds 40/50/60/70 in all six cuts. At 30 it reverses for SB 2018+. Month-block bootstrap of the MAE20 gap at 50: the 95% CI excludes zero in SB40 2018+ [+0.17, +4.06], SBX50 2010-17 [+0.42, +2.96], SBX50 2018+ [+0.55, +3.45] and SBX40 2018+ [+1.36, +3.96]. It includes zero in SB50 2018+ [−0.29, +3.95] and SBX40 2010-17 [−0.38, +2.43]. The fwd20 gap includes zero everywhere.
+- **Why it isn't a filter.** It would drop about two-thirds of fires (SB 2018+: 91 of 137) that returned the same on average. The bar needed better fwd20 AND MAE20 in SBX 2010-17, SBX 2018+ and SB 2018+, and SB 2018+ fwd20 is −0.08 (SB50) / −0.04 (SB40).
+- **Failure cases** (SBX40 2010+, fwd20 ≤ −5, first per month): 2011-07-27 (pct 4.7), 2015-08-28 (8.5), 2018-11-21 (3.2), 2022-04-14 (16.3), 2022-01-14/02-04 (~21), 2025-03-20 (37.2), 2010-06-02 (0.3), 2015-12-18 (40.7), 2010-05-04 (46.4). None was at pct ≥ 50. The bottom-band fires include 2018-11 and 2011-07, but also the best SB 2018+ fires (pct < 20: n=11, 90.9% / +2.47).
+
+**Through Simon's rule:** this is the "whales" read. A dip-buy while money across assets is still moving toward risk has been a shallow dip. A dip-buy while money is hiding in bonds, gold and the dollar has paid the same on average, but about 1 in 4 went 5%+ against you first. That supports full size vs staged size. It doesn't support skipping the buy.
+
+**Live check** (signal_performance_log.csv through 12-18 exits; event tracking_log through 12-18):
+- **STRONG_BUY 20d n=23, 56.5%, +0.03.** Split by flow percentile on the fire date: **≥ 50: 10/10, +3.03** (June–July). **< 50: 3/13, −2.28** (the 3 winners were 09-14..16 at pct 27–38; all 10 Oct–Nov losers were at pct 12–28). 10d: ≥ 50 10/10 +3.66; < 20 0/5 −2.58. This is the P12 hypothesis in live form, but it's 2 regimes (summer bull vs fall drawdown), so treat it as 3–4 clusters, not 23 tests.
+- **Counter-evidence starting now:** STRONG_BUYs on 12-14 (697.43, pct 5.9) and 12-16 (696.15, pct 5.2) are both deep "defensive-flow" fires. To the 12-18 close they're +4.3% / +4.5%. 12-07 (pct 8.4) is 5d −3.04; 12-04 (pct 11.3) is 10d −0.23. If 12-14/12-16 resolve 20d positive, the live split weakens.
+- BUY_WATCH 20d n=33, 63.6%, −0.18 (pct ≥ 50 81.8% / +1.48 vs pct 20–50 57.9% / −0.64).
+- Regime 12-17/12-18 HOLD (composite 1.5 → 3.9; GEX +10.2B on triple witching). Quick Action still "HOLD: WAIT FOR A DIP LOW" and flow "RISK-OFF FLOWS" at percentile 7.8, even though SPY is +5.6% off the 12-15 low. That's the confirmation lag Simon accepts: the risk-on trigger needs the score up 0.5 in 20d, and it's at −0.25.
+- Event 2026-11-05: UNRESOLVED 2/6 escalation, 5/6 stabilization. Ledger H/I (RSI<30, 690.43) +5.32%; A/G −0.99%; confirmation entries B/C/F −3.43%, D/E −4.27%. Early entries still beat confirmation entries in this event.
+- **Contradiction to flag:** none against a live rule. PR #9 (RSI<40) is still contradicted live (see 12-16 entry). The two new RSI<40 STRONG_BUYs (12-14 RSI 34.65, 12-16 38.81) are both up so far, which is the first live support for it.
+
+**Caveats:** day-level rows overlap. Flow-score history starts 2010, so there's no pre-2010 check. Deep proxies stop 2026-08-21, so the Oct–Dec 2026 fires are only in the live table. "Pct ≥ 50" was one of three pre-set bins; the 40/60/70 sweep and the bootstrap were done after seeing the results. Episode counts in section B are 4.
+
+**P0g remaining:** (a) daily log vs backtest, (c) BTC/oil pairs, (d) TQQQ sizing. (b) done here.
+
 ## 2026-12-16 — P11: which RSI should gate STRONG_BUY, simple-average or Wilder?
 
 **VERDICT: REJECTED (switching the gate to Wilder). Keep the simple-average RSI. No signal change, no PR.** The two RSIs do disagree often, but at the same firing frequency Wilder isn't a better gate: in the live-like proxy since 2018 it was worse on hit rate, return and drawdown. Raw Wilder < 40 looks better on return, but that is mostly a stricter cut, not a better definition. Both readings' edge sits on the days they **agree**. That is a hypothesis (P11b), not a rule, because the live-like proxy and the live record don't support it.

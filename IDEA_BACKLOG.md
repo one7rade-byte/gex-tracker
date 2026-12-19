@@ -19,9 +19,17 @@ P0g. (new 2026-11-28) CROSS-ASSET MONEY FLOW, forward track + refine. money_flow
     Standing principle from Simon: nothing goes on the dashboard untested; every addition must show where money is moving
     across assets (stocks, bonds, gold, credit, dollar, commodities, crypto) and be backtested for de-risk / add-risk value.
     Score bottom 20% -> 30.1% chance of a 10%+ drop in 120d vs 12.2% top 20% (2010+). Risk-on trigger fired after the
-    low in 6/6 drops. To do: (a) log the score daily and compare live vs backtest monthly; (b) does it add anything on
-    top of curve caution and the deep-drop switch (overlap test)?; (c) add BTC and oil as pairs only if they improve the
-    out-of-sample result; (d) test the trigger for sizing TQQQ adds.
+    low in 6/6 drops. (b) [TESTED 2026-12-19 — inconclusive, see log] independent of curve caution (corr -0.03; F-only
+    drop10 2.0-2.8x neither), but "half on C or F" costs 1.77pp/yr in 2010-17 -> no sizing rule. Spun off P12.
+    Still to do: (a) log the score daily and compare live vs backtest monthly; (c) add BTC and oil as pairs only if they
+    improve the out-of-sample result; (d) test the trigger for sizing TQQQ adds.
+P12. (new 2026-12-19, from P0g(b)) FLOW SCORE AS A STRONG_BUY RISK GRADE, hypothesis. Flow pct >= 50 at the fire:
+    P(MAE20<=-5) 0-5% vs 21-27% for pct<50 in SB/SB40 2018+ and SBX50/SBX40 both eras, same avg fwd20 (SB 2018+ +1.44 vs
+    +1.52). Live 20d: pct>=50 10/10 +3.03, pct<50 3/13 -2.28 (2 regimes only). Counter-case: 12-14/12-16 STRONG_BUYs at
+    pct ~5-6 are +4.3/+4.5% at 12-18. Proposed use if it holds: label only ("flows supportive: full size" vs "flows
+    defensive: stage the entry"), never a veto. Pass bar (fixed now): by ~Mar 2027, live STRONG_BUY 20d fires at pct<50
+    show P(MAE20<=-3) >= 2x the pct>=50 fires AND 12-14/12-16-type fires (pct<20, RSI<40) don't resolve better than
+    pct>=50 fires; and the deep re-run through Dec 2026 keeps the MAE gap's bootstrap CI above zero in SB 2018+.
 P0f. (new 2026-11-27) YIELD CURVE REGIME, forward track and refine. yield_curve.csv (Treasury 2y/3m/10y, 1990+, daily) and
     research/yield_curve/FINDINGS.md: since 2010 the bear flattener is the weakest SPY regime (+3.3% 120d, 32% chance of a
     10%+ drop); the bull steepener flips by era (pre-2010 -4.9% / 56%, 2010+ +11.0% / 12.8%). Ideas: (a) does credit
