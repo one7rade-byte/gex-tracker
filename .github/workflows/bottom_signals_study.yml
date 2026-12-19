@@ -1,0 +1,29 @@
+name: Bottom Signals Study
+# Research only: runs on claude/research, never on main.
+on:
+  push:
+    branches: [claude/research]
+    paths: [research/bottom_signals/bottom_signals_study.py, .github/workflows/bottom_signals_study.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python research/bottom_signals/bottom_signals_study.py
+      - name: Commit results to the research branch
+        run: |
+          git config user.name "GEX Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/bottom_signals/results.json research/bottom_signals/decision_log.tsv
+          git diff --staged --quiet && exit 0
+          git commit -m "Bottom signals study results"
+          git pull --rebase origin claude/research
+          git push origin HEAD:claude/research
