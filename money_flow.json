@@ -4,7 +4,7 @@
  "percentile": 10.3,
  "score_20d_change": -0.06,
  "state": "RISK-OFF FLOWS",
- "spy_vs_high_pct": -6.6,
+ "spy_vs_high_pct": -6.5,
  "risk_on_trigger_today": false,
  "last_risk_on_trigger": null,
  "pairs": [
@@ -13,34 +13,34 @@
    "name": "EM vs US",
    "toward": "US stocks",
    "risk_on": false,
-   "rel_60d_pct": -11.45,
-   "detail": "emerging markets lagged US stocks by 11.5% over 60 days",
-   "z": -2.08
+   "rel_60d_pct": -11.37,
+   "detail": "emerging markets lagged US stocks by 11.4% over 60 days",
+   "z": -2.07
   },
   {
    "key": "credit_vs_treasury",
    "name": "Junk vs Treasuries",
    "toward": "Treasuries",
    "risk_on": false,
-   "rel_60d_pct": -3.22,
+   "rel_60d_pct": -3.16,
    "detail": "junk bonds lagged Treasuries by 3.2% over 60 days",
-   "z": -1.67
+   "z": -1.64
   },
   {
    "key": "stocks_vs_bonds",
    "name": "Stocks vs bonds",
    "toward": "bonds",
    "risk_on": false,
-   "rel_60d_pct": -6.47,
-   "detail": "stocks lagged bonds by 6.5% over 60 days",
-   "z": -1.54
+   "rel_60d_pct": -6.32,
+   "detail": "stocks lagged bonds by 6.3% over 60 days",
+   "z": -1.52
   },
   {
    "key": "cyclical_vs_defens",
    "name": "Cyclicals vs defensives",
    "toward": "defensive sectors",
    "risk_on": false,
-   "rel_60d_pct": -13.57,
+   "rel_60d_pct": -13.59,
    "detail": "cyclicals/tech lagged defensive sectors by 13.6% over 60 days",
    "z": -1.49
   },
@@ -49,7 +49,7 @@
    "name": "Dollar",
    "toward": "the dollar",
    "risk_on": false,
-   "rel_60d_pct": -3.32,
+   "rel_60d_pct": -3.3,
    "detail": "dollar +3.4% over 60 days",
    "z": -0.97
   },
@@ -67,18 +67,18 @@
    "name": "Small vs large caps",
    "toward": "large caps",
    "risk_on": false,
-   "rel_60d_pct": -0.18,
-   "detail": "small caps lagged large caps by 0.2% over 60 days",
-   "z": 0.11
+   "rel_60d_pct": -0.35,
+   "detail": "small caps lagged large caps by 0.4% over 60 days",
+   "z": 0.07
   },
   {
    "key": "stocks_vs_gold",
    "name": "Stocks vs gold",
    "toward": "stocks",
    "risk_on": true,
-   "rel_60d_pct": 9.32,
-   "detail": "stocks beat gold by 9.3% over 60 days",
-   "z": 0.75
+   "rel_60d_pct": 9.1,
+   "detail": "stocks beat gold by 9.1% over 60 days",
+   "z": 0.73
   }
  ],
  "history_for_this_quintile": {
