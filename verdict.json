@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "call": "HOLD: WAIT FOR A DIP LOW",
  "tone": "amber",
  "strong_buy": false,
@@ -8,7 +8,7 @@
   {
    "label": "Buy plan",
    "tone": "amber",
-   "text": "SPY -6.6% from its Oct 6 high. Normal correction, 1 buy; 1 of 1 done"
+   "text": "SPY -6.1% from its Oct 6 high. Normal correction, 1 buy; 1 of 1 done"
   },
   {
    "label": "Dip filter",
@@ -23,12 +23,12 @@
   {
    "label": "Fear and credit",
    "tone": "gray",
-   "text": "No stress; 3 of 5 confirmations to add more (enough)"
+   "text": "No stress; 5 of 5 confirmations to add more (enough)"
   },
   {
    "label": "Money flow",
    "tone": "amber",
-   "text": "Risk-Off Flows, risk appetite 8th percentile; be patient on adds"
+   "text": "Risk-Off Flows, risk appetite 12th percentile; be patient on adds"
   },
   {
    "label": "Oil and rates",
@@ -37,8 +37,8 @@
   },
   {
    "label": "Yield curve",
-   "tone": "gray",
-   "text": "Bull Flattener; caution off"
+   "tone": "amber",
+   "text": "Bear Flattener; caution on, half size"
   }
  ],
  "inputs": {
@@ -52,7 +52,7 @@
   "oil": "CALM",
   "rate": "RATE PRESSURE",
   "money_flow": "RISK-OFF FLOWS",
-  "curve_caution": false
+  "curve_caution": true
  },
  "note": "Rules-based read, not financial advice. Long or cash only."
 }
