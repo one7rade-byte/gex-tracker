@@ -1,5 +1,46 @@
 # Weekly Research Log
 
+## 2026-12-23 — P8e: whale-flow vetoes (V_OR / V_QC / V_RC / V_C) on RSI<40 STRONG_BUY fires, re-tested with the proxy extended through 2026-12-23
+
+**VERDICT: REJECTED as vetoes (all four fail the pre-set bar). No signal change, no PR.** V_OR and V_C reverse in at least one era. V_RC is too rare to test (2 proxy days ever, both 2026-10). V_QC is the only one that looks good, and it looks good only in 2018+: there, the fires it would have blocked lost. But it reverses in 2010-17, and everything it added since the 12-02 test comes from the Oct-Nov 2026 fires that V_QC was designed to catch. It stays a **live-log hypothesis**. It has had zero out-of-sample fires since it was defined (12-04..12-22 STRONG_BUYs were all V_QC-off).
+
+**What changed vs 12-02 / 11-28:** the deep log still ends 2026-08-21, so I spliced it. New `research/deep_proxy_extend.py` appends 2026-08-24..12-23 (86 rows): spy_close and vix from flow_history.csv, skew and composite from regime_log.csv. Checked on the 97-day overlap (2026-03-30..08-21): SPY/VIX identical (max diff 5e-08), SKEW identical, composite corr 0.9954, median diff 0.00, max |diff| 1.0, composite>=1 agreement 100%. Output `research/deep_proxy_extended.csv`. **This lifts the "deep log ends 2026-08-21" block for P11b and P12 too** (see Known open items). It is not a substitute for re-running deep_history_backtest.yml (live composite is computed intraday), but it's close enough to locate gate crossings.
+
+**Method** (`research/p8e_whale_veto_retest.py`; `_output.txt`, `_results.json`). Fire sets as P8(c): SB40 = composite≥1 & VIX>17 & SKEW>138 & simple-avg RSI14<40 (PR #9 rule, no GEX leg); SBX40 = no SKEW; SB (RSI<50, live rule) for reference. Vetoes from flow_history 10d ratio changes. Days without flow data are never vetoed (so SBX40 here starts 2007-04). Bar fixed before running: (1) suppressed fires worse on fwd20 AND MAE20 in SBX40 2007-09, 2010-17, 2018+ and SB40 2018+; (2) month-block bootstrap 95% CI of kept−suppressed fwd20 > 0 in SBX40 2018+; (3) ≥60% of suppressed months losing (SBX40 2018+). Fallback "label" bar: MAE worse in all 4 cuts and MAE CI > 0. 2018+ includes the splice; fires whose 20d window is still open are excluded (2 in SBX40/SB40: 12-14, 12-16).
+
+**Results** (kept vs suppressed: n / hit / fwd20 / MAE20 / P(MAE20≤−5); base 2018+ = 66.0% / +0.97 / −2.72 / 18.6%):
+
+| Veto | cut | % fires suppressed | kept | suppressed | CI fwd20 (kept−supp) |
+|---|---|---|---|---|---|
+| V_OR | SBX40 2007-09 | 48.4% | 47 / 42.6% / −1.47 / −4.68 / 44.7% | 44 / 54.5% / **−0.15** / −4.07 / 38.6% | [−4.66, +2.73] |
+| V_OR | SBX40 2010-17 | 29.6% | 140 / 77.9% / +2.22 / −2.28 / 11.4% | 59 / 71.2% / **+2.78** / −2.11 / 16.9% | [−3.11, +1.95] |
+| V_OR | SBX40 2018+ | 52.0% | 81 / 80.2% / +2.93 / −2.56 / 17.3% | 90 / 58.9% / +0.36 / −3.29 / 26.7% | [−0.01, +4.84] |
+| V_OR | SB40 2018+ | 37.1% | 37 / 89.2% / +3.33 / −2.61 / 18.9% | 23 / 60.9% / +0.68 / −2.69 / 34.8% | [−1.07, +5.69] |
+| V_QC | SBX40 2007-09 | 20.9% | 72 / 50.0% / −0.58 / −4.35 / 41.7% | 19 / 42.1% / −1.76 / −4.52 / 42.1% | [−2.46, +7.08] |
+| V_QC | SBX40 2010-17 | 2.5% | 194 / 75.3% / +2.36 / −2.29 / 13.4% | 5 / **100% / +3.29 / −0.03** / 0.0% | [−2.15, +0.35] |
+| V_QC | SBX40 2018+ | 8.7% | 156 / 72.4% / +1.92 / −2.77 / 19.9% | 15 / 33.3% / −1.93 / −4.77 / 46.7% | **[+0.20, +7.07]** |
+| V_QC | SB40 2018+ | 8.1% | 55 / 85.5% / +2.91 / −2.23 / 20.0% | 5 / 0.0% / −4.29 / −7.23 / 80.0% | [+3.64, +9.99] |
+| V_RC | SBX40/SB40 2018+ | 1.2% / 3.2% | — | 2 days, 1 month (2026-10) | n/a |
+| V_C | SBX40 2010-17 | 77.4% | 45 / 64.4% / +1.09 / −3.02 | 154 / 79.2% / **+2.76** / −2.00 | [−4.26, +0.87] |
+| V_C | SBX40 2018+ | 39.9% | 104 / 67.3% / +1.30 / −3.11 | 67 / 71.6% / **+2.02** / −2.69 | [−3.33, +1.75] |
+
+Pass bar: V_OR fails (1) (reverses 2007-09 and 2010-17), (2) (CI touches zero), (3) (29.6% losing months). V_QC fails (1) (2010-17 reverses, n=5 in 2 months) and (3) (54.5% of 11 months losing); passes (2). V_C reverses in 2010-17 and 2018+. V_RC untestable. Label fallback fails for all four (2010-17 MAE reverses for V_QC and V_OR).
+
+- **V_QC's 2018+ edge is in-sample.** On 12-02 (deep log to 08-21) SBX40 2018+ suppressed was n=12, −1.03 vs kept +2.04, and SB40 had 2 suppressed days (2018-11). The splice added 3 suppressed days, 10-23, 10-26 and 11-02 (−9.23 / −5.63 / −1.74), which are the Oct-Nov 2026 losers V_QC was built from. SB40's 0/5 and its tight CI rest on 2018-11 plus those 3 days. Suppressed months, SBX40 2018+: 2018-04 +2.73, 2018-10 +3.06, 2018-11 −10.08, 2019-05 +2.86, 2019-06 +7.68, 2022-01 +0.15, 2022-02 −3.23, 2025-02 −3.07, 2026-02 −1.27, 2026-10 −7.43, 2026-11 −1.74. That's 6 losers and 5 winners.
+- **V_OR blocks half of 2018+ fires.** In the live record it would have vetoed 6 of the 10 June–July 2026 winners (06-10, 07-23..07-29, avg 20d +3.79) along with 9 of the Oct–Nov losers. Live split: V_OR on n=15, 40.0% / −0.93 / MAE −4.65; off n=8 (20d), 87.5% / +1.58 / −1.17. That's 2 regimes, not 23 tests.
+- **Failure cases.** Suppressed winners: V_QC 2019-06 (+7.68), 2010-17's 5 days (all +); V_OR 2019-08 (7 days, +3.91), 2022-03 (+6.05), 2021-03 (+6.37). Kept losers: V_QC kept 10-30 (−3.02), 11-03 (−2.05), 11-06 (−1.92), 11-16 (−6.94); V_OR kept 10-30 (−3.02).
+- **Splice period on its own** (SBX40 fires 08-24..11-23, n=8 resolved): all fires 12.5% / −3.56 / MAE −7.10. V_QC-suppressed 3 at −5.53; kept 5 at −2.38. Every RSI<40 fire in this drawdown lost; a veto that hits some of them looks good mechanically.
+
+**Through Simon's rule:** V_QC is the closest thing to "follow the whales": it says don't buy the dip while money is leaving tech and junk credit at the same time. In 2018+ that mostly held. In 2010-17 the same flag fired 5 times and all 5 were winners. The test can't tell which era the next fire belongs to, and its 2018+ support was mostly written after the fact. Keep it as a logged flag on every STRONG_BUY. Don't let it block one.
+
+**Live check** (signal_performance_log.csv exits through 12-22; event tracking_log through 12-22; flow_history close 12-23 732.86):
+- **STRONG_BUY 20d n=23, 56.5%, +0.03 (unchanged since 12-15).** 10d n=25, 56.0%, +0.61. 5d n=26, 65.4%, +0.61. New results: 12-14 5d **+4.74%**, 12-07 10d +1.55%, 12-04 10d −0.23%. To the 12-23 close: 12-14 +5.08%, 12-16 +5.27%, 12-04 +0.66%, 12-07 +1.63%. The four December STRONG_BUYs are all in profit so far. None resolve 20d before 2027-01-05.
+- BUY_WATCH 20d n=33, 63.6%, −0.18. HOLD 20d n=17, 35.3%, −0.93 (HOLD is still the worst-resolving label).
+- **Contradictions to flag:** (1) Quick Action said "HOLD: WAIT FOR A DIP LOW" on 12-14 and 12-16, which so far are the two best fires of the drawdown (+5.1/+5.3%). That's one cluster, but it's the second time "wait" has cost money in this event (see P9 T2 note). (2) The 12-14/12-16 fires came at flow percentile ~5-6 and are winning, which is the counter-case to P12. (3) Both are RSI<40 and V_QC-off (only V_C was on), so they support PR #9 and say nothing against V_QC.
+- Event 2026-11-05: UNRESOLVED; stabilization 6/6 since 12-21, the first 6/6 of the event. Drawdown tracker moved to BASING on 12-22. Ledger: H/I (RSI<30, 690.43) +5.57%, A/G −0.75%, B/C/F −3.20%, D/E −4.04%. Entries that waited for confirmation are still the worst in this event, 7 weeks in.
+
+**Caveats:** day-level rows overlap. Splice composite is the live intraday value (one 1.0-point difference on the overlap). SBX40 has no GEX leg. Flow data starts 2007-04 for HYG/IEF, so there's no pre-2007 check. All vetoes were defined before this run; the bar was fixed before running. V_QC's design used the same Oct-Nov 2026 fires that now sit in the 2018+ sample.
+
 ## 2026-12-19 — P0g(b): does the cross-asset money-flow score add anything on top of curve caution / the deep-drop switch, and does it grade STRONG_BUY?
 
 **VERDICT: inconclusive as a de-risk add-on and as a STRONG_BUY filter. No signal change, no PR.** One real finding, held as a hypothesis (new **P12**): when the flow score is in its top half (percentile ≥ 50), STRONG_BUY-type fires have had much shallower drawdowns at the same average return. P(MAE20 ≤ −5) was 0–5% vs 21–27% for fires with flows in the bottom half, in every proxy and both eras. That makes it a **risk grade** for a STRONG_BUY, not a return filter. It failed the pre-set filter bar on return in SB 2018+ by 0.04–0.08 pp, and the live data since 12-14 runs against it so far.

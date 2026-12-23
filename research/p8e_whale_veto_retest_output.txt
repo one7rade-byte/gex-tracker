@@ -1,0 +1,313 @@
+P8e re-test: whale-flow vetoes on STRONG_BUY proxies, deep log + live splice through 2026-12-23 (splice rows: 86)
+
+===== V_OR =====
+  --- SBX40 2007-09  (suppressed 48.4% of fires; open windows excluded 0)
+    base             n= 679 ( 33 mo) hit  54.1% fwd10  -0.27 fwd20  -0.62 (med  +0.45) MAE20  -4.95 P(<=-3)  53.0% P(<=-5)  35.3%
+    all              n=  91 ( 15 mo) hit  48.4% fwd10  -0.85 fwd20  -0.83 (med  -0.12) MAE20  -4.38 P(<=-3)  62.6% P(<=-5)  41.8%
+    kept             n=  47 ( 15 mo) hit  42.6% fwd10  -1.13 fwd20  -1.47 (med  -1.37) MAE20  -4.68 P(<=-3)  61.7% P(<=-5)  44.7%
+    supp             n=  44 (  8 mo) hit  54.5% fwd10  -0.55 fwd20  -0.15 (med  +0.29) MAE20  -4.07 P(<=-3)  63.6% P(<=-5)  38.6%
+    CI(kept-supp) fwd20 [-4.66, 2.73]  MAE20 [-2.96, 2.34]  supp months losing 50.0% of 8
+  --- SBX40 2010-17  (suppressed 29.6% of fires; open windows excluded 0)
+    base             n=2013 ( 96 mo) hit  67.3% fwd10  +0.47 fwd20  +0.97 (med  +1.39) MAE20  -2.05 P(<=-3)  26.5% P(<=-5)  12.1%
+    all              n= 199 ( 40 mo) hit  75.9% fwd10  +1.38 fwd20  +2.38 (med  +2.90) MAE20  -2.23 P(<=-3)  35.2% P(<=-5)  13.1%
+    kept             n= 140 ( 37 mo) hit  77.9% fwd10  +1.41 fwd20  +2.22 (med  +2.67) MAE20  -2.28 P(<=-3)  34.3% P(<=-5)  11.4%
+    supp             n=  59 ( 18 mo) hit  71.2% fwd10  +1.31 fwd20  +2.78 (med  +3.59) MAE20  -2.11 P(<=-3)  37.3% P(<=-5)  16.9%
+    CI(kept-supp) fwd20 [-3.11, 1.95]  MAE20 [-1.68, 1.25]  supp months losing 22.2% of 18
+  --- SBX40 2018+  (suppressed 52.0% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 171 ( 40 mo) hit  69.0% fwd10  +0.61 fwd20  +1.58 (med  +2.49) MAE20  -2.94 P(<=-3)  38.6% P(<=-5)  22.2%
+    kept             n=  81 ( 26 mo) hit  80.2% fwd10  +0.76 fwd20  +2.93 (med  +3.91) MAE20  -2.56 P(<=-3)  32.1% P(<=-5)  17.3%
+    supp             n=  90 ( 27 mo) hit  58.9% fwd10  +0.47 fwd20  +0.36 (med  +1.66) MAE20  -3.29 P(<=-3)  44.4% P(<=-5)  26.7%
+    CI(kept-supp) fwd20 [-0.01, 4.84]  MAE20 [-1.2, 2.55]  supp months losing 29.6% of 27
+  --- SB40 2018+  (suppressed 37.1% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n=  60 ( 23 mo) hit  78.3% fwd10  +0.84 fwd20  +2.31 (med  +3.18) MAE20  -2.64 P(<=-3)  38.3% P(<=-5)  25.0%
+    kept             n=  37 ( 15 mo) hit  89.2% fwd10  +0.77 fwd20  +3.33 (med  +3.80) MAE20  -2.61 P(<=-3)  37.8% P(<=-5)  18.9%
+    supp             n=  23 ( 12 mo) hit  60.9% fwd10  +0.97 fwd20  +0.68 (med  +1.98) MAE20  -2.69 P(<=-3)  39.1% P(<=-5)  34.8%
+    CI(kept-supp) fwd20 [-1.07, 5.69]  MAE20 [-2.81, 3.2]  supp months losing 33.3% of 12
+  --- SB 2018+  (suppressed 41.2% of fires; open windows excluded 13)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 157 ( 36 mo) hit  63.7% fwd10  +0.22 fwd20  +0.86 (med  +1.82) MAE20  -3.06 P(<=-3)  38.2% P(<=-5)  26.8%
+    kept             n=  89 ( 31 mo) hit  69.7% fwd10  +0.21 fwd20  +1.74 (med  +2.12) MAE20  -3.03 P(<=-3)  38.2% P(<=-5)  23.6%
+    supp             n=  68 ( 16 mo) hit  55.9% fwd10  +0.23 fwd20  -0.29 (med  +1.39) MAE20  -3.10 P(<=-3)  38.2% P(<=-5)  30.9%
+    CI(kept-supp) fwd20 [-0.73, 4.59]  MAE20 [-2.45, 2.8]  supp months losing 31.2% of 16
+  --- SBX40 splice  (suppressed 60.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   2 (  2 mo) hit  50.0% fwd10  +0.48 fwd20  -0.48 (med  -0.48) MAE20  -3.85 P(<=-3)  50.0% P(<=-5)  50.0%
+    supp             n=   6 (  2 mo) hit   0.0% fwd10  -2.62 fwd20  -4.59 (med  -3.84) MAE20  -8.18 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB40 splice  (suppressed 60.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   2 (  2 mo) hit  50.0% fwd10  +0.48 fwd20  -0.48 (med  -0.48) MAE20  -3.85 P(<=-3)  50.0% P(<=-5)  50.0%
+    supp             n=   6 (  2 mo) hit   0.0% fwd10  -2.62 fwd20  -4.59 (med  -3.84) MAE20  -8.18 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB splice  (suppressed 48.5% of fires; open windows excluded 13)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=  20 (  3 mo) hit  20.0% fwd10  -2.09 fwd20  -3.48 (med  -3.56) MAE20  -6.63 P(<=-3)  80.0% P(<=-5)  75.0%
+    kept             n=   6 (  2 mo) hit  66.7% fwd10  +0.35 fwd20  +0.14 (med  +2.09) MAE20  -3.31 P(<=-3)  33.3% P(<=-5)  33.3%
+    supp             n=  14 (  2 mo) hit   0.0% fwd10  -3.13 fwd20  -5.04 (med  -5.96) MAE20  -8.05 P(<=-3) 100.0% P(<=-5)  92.9%
+
+===== V_QC =====
+  --- SBX40 2007-09  (suppressed 20.9% of fires; open windows excluded 0)
+    base             n= 679 ( 33 mo) hit  54.1% fwd10  -0.27 fwd20  -0.62 (med  +0.45) MAE20  -4.95 P(<=-3)  53.0% P(<=-5)  35.3%
+    all              n=  91 ( 15 mo) hit  48.4% fwd10  -0.85 fwd20  -0.83 (med  -0.12) MAE20  -4.38 P(<=-3)  62.6% P(<=-5)  41.8%
+    kept             n=  72 ( 14 mo) hit  50.0% fwd10  -0.95 fwd20  -0.58 (med  -0.01) MAE20  -4.35 P(<=-3)  62.5% P(<=-5)  41.7%
+    supp             n=  19 (  4 mo) hit  42.1% fwd10  -0.46 fwd20  -1.76 (med  -0.49) MAE20  -4.52 P(<=-3)  63.2% P(<=-5)  42.1%
+    CI(kept-supp) fwd20 [-2.46, 7.08]  MAE20 [-2.33, 4.68]  supp months losing 75.0% of 4
+  --- SBX40 2010-17  (suppressed 2.5% of fires; open windows excluded 0)
+    base             n=2013 ( 96 mo) hit  67.3% fwd10  +0.47 fwd20  +0.97 (med  +1.39) MAE20  -2.05 P(<=-3)  26.5% P(<=-5)  12.1%
+    all              n= 199 ( 40 mo) hit  75.9% fwd10  +1.38 fwd20  +2.38 (med  +2.90) MAE20  -2.23 P(<=-3)  35.2% P(<=-5)  13.1%
+    kept             n= 194 ( 40 mo) hit  75.3% fwd10  +1.30 fwd20  +2.36 (med  +2.85) MAE20  -2.29 P(<=-3)  36.1% P(<=-5)  13.4%
+    supp             n=   5 (  2 mo) hit 100.0% fwd10  +4.36 fwd20  +3.29 (med  +3.35) MAE20  -0.03 P(<=-3)   0.0% P(<=-5)   0.0%
+    CI(kept-supp) fwd20 [-2.15, 0.35]  MAE20 [-3.34, -1.36]  supp months losing 0.0% of 2
+  --- SBX40 2018+  (suppressed 8.7% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 171 ( 40 mo) hit  69.0% fwd10  +0.61 fwd20  +1.58 (med  +2.49) MAE20  -2.94 P(<=-3)  38.6% P(<=-5)  22.2%
+    kept             n= 156 ( 37 mo) hit  72.4% fwd10  +0.67 fwd20  +1.92 (med  +2.83) MAE20  -2.77 P(<=-3)  35.9% P(<=-5)  19.9%
+    supp             n=  15 ( 11 mo) hit  33.3% fwd10  -0.08 fwd20  -1.93 (med  -1.74) MAE20  -4.77 P(<=-3)  66.7% P(<=-5)  46.7%
+    CI(kept-supp) fwd20 [0.2, 7.07]  MAE20 [-0.72, 4.54]  supp months losing 54.5% of 11
+  --- SB40 2018+  (suppressed 8.1% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n=  60 ( 23 mo) hit  78.3% fwd10  +0.84 fwd20  +2.31 (med  +3.18) MAE20  -2.64 P(<=-3)  38.3% P(<=-5)  25.0%
+    kept             n=  55 ( 22 mo) hit  85.5% fwd10  +1.15 fwd20  +2.91 (med  +3.63) MAE20  -2.23 P(<=-3)  32.7% P(<=-5)  20.0%
+    supp             n=   5 (  4 mo) hit   0.0% fwd10  -2.53 fwd20  -4.29 (med  -3.07) MAE20  -7.23 P(<=-3) 100.0% P(<=-5)  80.0%
+    CI(kept-supp) fwd20 [3.64, 9.99]  MAE20 [1.75, 7.54]  supp months losing 100.0% of 4
+  --- SB 2018+  (suppressed 5.9% of fires; open windows excluded 13)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 157 ( 36 mo) hit  63.7% fwd10  +0.22 fwd20  +0.86 (med  +1.82) MAE20  -3.06 P(<=-3)  38.2% P(<=-5)  26.8%
+    kept             n= 147 ( 36 mo) hit  67.3% fwd10  +0.39 fwd20  +1.15 (med  +1.98) MAE20  -2.88 P(<=-3)  35.4% P(<=-5)  24.5%
+    supp             n=  10 (  5 mo) hit  10.0% fwd10  -2.31 fwd20  -3.41 (med  -2.93) MAE20  -5.72 P(<=-3)  80.0% P(<=-5)  60.0%
+    CI(kept-supp) fwd20 [0.73, 6.69]  MAE20 [-0.11, 4.98]  supp months losing 80.0% of 5
+  --- SBX40 splice  (suppressed 30.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   5 (  3 mo) hit  20.0% fwd10  -1.65 fwd20  -2.38 (med  -2.05) MAE20  -5.88 P(<=-3)  80.0% P(<=-5)  80.0%
+    supp             n=   3 (  2 mo) hit   0.0% fwd10  -2.17 fwd20  -5.53 (med  -5.63) MAE20  -9.13 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB40 splice  (suppressed 30.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   5 (  3 mo) hit  20.0% fwd10  -1.65 fwd20  -2.38 (med  -2.05) MAE20  -5.88 P(<=-3)  80.0% P(<=-5)  80.0%
+    supp             n=   3 (  2 mo) hit   0.0% fwd10  -2.17 fwd20  -5.53 (med  -5.63) MAE20  -9.13 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB splice  (suppressed 15.2% of fires; open windows excluded 13)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=  20 (  3 mo) hit  20.0% fwd10  -2.09 fwd20  -3.48 (med  -3.56) MAE20  -6.63 P(<=-3)  80.0% P(<=-5)  75.0%
+    kept             n=  15 (  3 mo) hit  26.7% fwd10  -2.01 fwd20  -3.04 (med  -3.36) MAE20  -6.33 P(<=-3)  73.3% P(<=-5)  73.3%
+    supp             n=   5 (  2 mo) hit   0.0% fwd10  -2.31 fwd20  -4.81 (med  -5.63) MAE20  -7.53 P(<=-3) 100.0% P(<=-5)  80.0%
+
+===== V_RC =====
+  --- SBX40 2007-09  (suppressed 0.0% of fires; open windows excluded 0)
+    base             n= 679 ( 33 mo) hit  54.1% fwd10  -0.27 fwd20  -0.62 (med  +0.45) MAE20  -4.95 P(<=-3)  53.0% P(<=-5)  35.3%
+    all              n=  91 ( 15 mo) hit  48.4% fwd10  -0.85 fwd20  -0.83 (med  -0.12) MAE20  -4.38 P(<=-3)  62.6% P(<=-5)  41.8%
+    kept             n=  91 ( 15 mo) hit  48.4% fwd10  -0.85 fwd20  -0.83 (med  -0.12) MAE20  -4.38 P(<=-3)  62.6% P(<=-5)  41.8%
+    supp             n=0
+    CI(kept-supp) fwd20 None  MAE20 None  supp months losing None% of None
+  --- SBX40 2010-17  (suppressed 0.0% of fires; open windows excluded 0)
+    base             n=2013 ( 96 mo) hit  67.3% fwd10  +0.47 fwd20  +0.97 (med  +1.39) MAE20  -2.05 P(<=-3)  26.5% P(<=-5)  12.1%
+    all              n= 199 ( 40 mo) hit  75.9% fwd10  +1.38 fwd20  +2.38 (med  +2.90) MAE20  -2.23 P(<=-3)  35.2% P(<=-5)  13.1%
+    kept             n= 199 ( 40 mo) hit  75.9% fwd10  +1.38 fwd20  +2.38 (med  +2.90) MAE20  -2.23 P(<=-3)  35.2% P(<=-5)  13.1%
+    supp             n=0
+    CI(kept-supp) fwd20 None  MAE20 None  supp months losing None% of None
+  --- SBX40 2018+  (suppressed 1.2% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 171 ( 40 mo) hit  69.0% fwd10  +0.61 fwd20  +1.58 (med  +2.49) MAE20  -2.94 P(<=-3)  38.6% P(<=-5)  22.2%
+    kept             n= 169 ( 40 mo) hit  69.8% fwd10  +0.64 fwd20  +1.68 (med  +2.54) MAE20  -2.86 P(<=-3)  37.9% P(<=-5)  21.3%
+    supp             n=   2 (  1 mo) hit   0.0% fwd10  -2.45 fwd20  -7.43 (med  -7.43) MAE20  -9.55 P(<=-3) 100.0% P(<=-5) 100.0%
+    CI(kept-supp) fwd20 None  MAE20 None  supp months losing 100.0% of 1
+  --- SB40 2018+  (suppressed 3.2% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n=  60 ( 23 mo) hit  78.3% fwd10  +0.84 fwd20  +2.31 (med  +3.18) MAE20  -2.64 P(<=-3)  38.3% P(<=-5)  25.0%
+    kept             n=  58 ( 23 mo) hit  81.0% fwd10  +0.96 fwd20  +2.65 (med  +3.41) MAE20  -2.41 P(<=-3)  36.2% P(<=-5)  22.4%
+    supp             n=   2 (  1 mo) hit   0.0% fwd10  -2.45 fwd20  -7.43 (med  -7.43) MAE20  -9.55 P(<=-3) 100.0% P(<=-5) 100.0%
+    CI(kept-supp) fwd20 None  MAE20 None  supp months losing 100.0% of 1
+  --- SB 2018+  (suppressed 2.9% of fires; open windows excluded 13)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 157 ( 36 mo) hit  63.7% fwd10  +0.22 fwd20  +0.86 (med  +1.82) MAE20  -3.06 P(<=-3)  38.2% P(<=-5)  26.8%
+    kept             n= 153 ( 36 mo) hit  65.4% fwd10  +0.29 fwd20  +1.02 (med  +1.89) MAE20  -2.95 P(<=-3)  36.6% P(<=-5)  25.5%
+    supp             n=   4 (  1 mo) hit   0.0% fwd10  -2.49 fwd20  -5.58 (med  -5.96) MAE20  -7.34 P(<=-3) 100.0% P(<=-5)  75.0%
+    CI(kept-supp) fwd20 [5.12, 8.02]  MAE20 [3.04, 5.69]  supp months losing 100.0% of 1
+  --- SBX40 splice  (suppressed 20.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   6 (  3 mo) hit  16.7% fwd10  -1.64 fwd20  -2.27 (med  -1.99) MAE20  -6.28 P(<=-3)  83.3% P(<=-5)  83.3%
+    supp             n=   2 (  1 mo) hit   0.0% fwd10  -2.45 fwd20  -7.43 (med  -7.43) MAE20  -9.55 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB40 splice  (suppressed 20.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   6 (  3 mo) hit  16.7% fwd10  -1.64 fwd20  -2.27 (med  -1.99) MAE20  -6.28 P(<=-3)  83.3% P(<=-5)  83.3%
+    supp             n=   2 (  1 mo) hit   0.0% fwd10  -2.45 fwd20  -7.43 (med  -7.43) MAE20  -9.55 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB splice  (suppressed 15.2% of fires; open windows excluded 13)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=  20 (  3 mo) hit  20.0% fwd10  -2.09 fwd20  -3.48 (med  -3.56) MAE20  -6.63 P(<=-3)  80.0% P(<=-5)  75.0%
+    kept             n=  16 (  3 mo) hit  25.0% fwd10  -1.99 fwd20  -2.96 (med  -3.19) MAE20  -6.45 P(<=-3)  75.0% P(<=-5)  75.0%
+    supp             n=   4 (  1 mo) hit   0.0% fwd10  -2.49 fwd20  -5.58 (med  -5.96) MAE20  -7.34 P(<=-3) 100.0% P(<=-5)  75.0%
+
+===== V_C =====
+  --- SBX40 2007-09  (suppressed 74.7% of fires; open windows excluded 0)
+    base             n= 679 ( 33 mo) hit  54.1% fwd10  -0.27 fwd20  -0.62 (med  +0.45) MAE20  -4.95 P(<=-3)  53.0% P(<=-5)  35.3%
+    all              n=  91 ( 15 mo) hit  48.4% fwd10  -0.85 fwd20  -0.83 (med  -0.12) MAE20  -4.38 P(<=-3)  62.6% P(<=-5)  41.8%
+    kept             n=  23 (  7 mo) hit  43.5% fwd10  -1.49 fwd20  -1.87 (med  -2.33) MAE20  -4.88 P(<=-3)  60.9% P(<=-5)  52.2%
+    supp             n=  68 ( 12 mo) hit  50.0% fwd10  -0.63 fwd20  -0.48 (med  -0.01) MAE20  -4.22 P(<=-3)  63.2% P(<=-5)  38.2%
+    CI(kept-supp) fwd20 [-5.28, 3.44]  MAE20 [-3.56, 2.95]  supp months losing 50.0% of 12
+  --- SBX40 2010-17  (suppressed 77.4% of fires; open windows excluded 0)
+    base             n=2013 ( 96 mo) hit  67.3% fwd10  +0.47 fwd20  +0.97 (med  +1.39) MAE20  -2.05 P(<=-3)  26.5% P(<=-5)  12.1%
+    all              n= 199 ( 40 mo) hit  75.9% fwd10  +1.38 fwd20  +2.38 (med  +2.90) MAE20  -2.23 P(<=-3)  35.2% P(<=-5)  13.1%
+    kept             n=  45 ( 22 mo) hit  64.4% fwd10  +0.64 fwd20  +1.09 (med  +0.83) MAE20  -3.02 P(<=-3)  51.1% P(<=-5)  15.6%
+    supp             n= 154 ( 36 mo) hit  79.2% fwd10  +1.59 fwd20  +2.76 (med  +3.26) MAE20  -2.00 P(<=-3)  30.5% P(<=-5)  12.3%
+    CI(kept-supp) fwd20 [-4.26, 0.87]  MAE20 [-3.08, 0.74]  supp months losing 19.4% of 36
+  --- SBX40 2018+  (suppressed 39.9% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 171 ( 40 mo) hit  69.0% fwd10  +0.61 fwd20  +1.58 (med  +2.49) MAE20  -2.94 P(<=-3)  38.6% P(<=-5)  22.2%
+    kept             n= 104 ( 30 mo) hit  67.3% fwd10  +0.55 fwd20  +1.30 (med  +2.07) MAE20  -3.11 P(<=-3)  39.4% P(<=-5)  23.1%
+    supp             n=  67 ( 23 mo) hit  71.6% fwd10  +0.69 fwd20  +2.02 (med  +3.06) MAE20  -2.69 P(<=-3)  37.3% P(<=-5)  20.9%
+    CI(kept-supp) fwd20 [-3.33, 1.75]  MAE20 [-2.26, 1.53]  supp months losing 26.1% of 23
+  --- SB40 2018+  (suppressed 22.6% of fires; open windows excluded 2)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n=  60 ( 23 mo) hit  78.3% fwd10  +0.84 fwd20  +2.31 (med  +3.18) MAE20  -2.64 P(<=-3)  38.3% P(<=-5)  25.0%
+    kept             n=  48 ( 18 mo) hit  85.4% fwd10  +1.11 fwd20  +2.89 (med  +3.47) MAE20  -2.40 P(<=-3)  35.4% P(<=-5)  20.8%
+    supp             n=  12 (  8 mo) hit  50.0% fwd10  -0.22 fwd20  +0.02 (med  +0.51) MAE20  -3.63 P(<=-3)  50.0% P(<=-5)  41.7%
+    CI(kept-supp) fwd20 [-1.33, 6.92]  MAE20 [-1.96, 4.56]  supp months losing 50.0% of 8
+  --- SB 2018+  (suppressed 22.9% of fires; open windows excluded 13)
+    base             n=2237 (107 mo) hit  66.0% fwd10  +0.50 fwd20  +0.97 (med  +1.67) MAE20  -2.72 P(<=-3)  33.5% P(<=-5)  18.6%
+    all              n= 157 ( 36 mo) hit  63.7% fwd10  +0.22 fwd20  +0.86 (med  +1.82) MAE20  -3.06 P(<=-3)  38.2% P(<=-5)  26.8%
+    kept             n= 122 ( 31 mo) hit  68.9% fwd10  +0.28 fwd20  +1.22 (med  +1.91) MAE20  -3.03 P(<=-3)  35.2% P(<=-5)  25.4%
+    supp             n=  35 ( 12 mo) hit  45.7% fwd10  +0.01 fwd20  -0.42 (med  -1.16) MAE20  -3.15 P(<=-3)  48.6% P(<=-5)  31.4%
+    CI(kept-supp) fwd20 [-2.07, 4.41]  MAE20 [-2.7, 2.56]  supp months losing 33.3% of 12
+  --- SBX40 splice  (suppressed 50.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   5 (  3 mo) hit  20.0% fwd10  -1.65 fwd20  -2.38 (med  -2.05) MAE20  -5.88 P(<=-3)  80.0% P(<=-5)  80.0%
+    supp             n=   3 (  2 mo) hit   0.0% fwd10  -2.17 fwd20  -5.53 (med  -5.63) MAE20  -9.13 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB40 splice  (suppressed 50.0% of fires; open windows excluded 2)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=   8 (  3 mo) hit  12.5% fwd10  -1.85 fwd20  -3.56 (med  -2.54) MAE20  -7.10 P(<=-3)  87.5% P(<=-5)  87.5%
+    kept             n=   5 (  3 mo) hit  20.0% fwd10  -1.65 fwd20  -2.38 (med  -2.05) MAE20  -5.88 P(<=-3)  80.0% P(<=-5)  80.0%
+    supp             n=   3 (  2 mo) hit   0.0% fwd10  -2.17 fwd20  -5.53 (med  -5.63) MAE20  -9.13 P(<=-3) 100.0% P(<=-5) 100.0%
+  --- SB splice  (suppressed 30.3% of fires; open windows excluded 13)
+    base             n=  66 (  4 mo) hit  34.8% fwd10  -0.75 fwd20  -1.71 (med  -1.22) MAE20  -4.11 P(<=-3)  53.0% P(<=-5)  39.4%
+    all              n=  20 (  3 mo) hit  20.0% fwd10  -2.09 fwd20  -3.48 (med  -3.56) MAE20  -6.63 P(<=-3)  80.0% P(<=-5)  75.0%
+    kept             n=  14 (  3 mo) hit  28.6% fwd10  -1.97 fwd20  -2.79 (med  -3.19) MAE20  -6.04 P(<=-3)  71.4% P(<=-5)  71.4%
+    supp             n=   6 (  2 mo) hit   0.0% fwd10  -2.35 fwd20  -5.11 (med  -5.96) MAE20  -8.00 P(<=-3) 100.0% P(<=-5)  83.3%
+
+===== PASS BAR =====
+  V_OR: (1) both sides all cuts False  (2) fwd20 CI>0 False [-0.01, 4.84]  (3) >=60% losing months False  -> VETO FAIL;  label fallback (MAE all cuts False, CI [-1.2, 2.55]) -> FAIL
+  V_QC: (1) both sides all cuts False  (2) fwd20 CI>0 True [0.2, 7.07]  (3) >=60% losing months False  -> VETO FAIL;  label fallback (MAE all cuts False, CI [-0.72, 4.54]) -> FAIL
+  V_RC: (1) both sides all cuts False  (2) fwd20 CI>0 False None  (3) >=60% losing months True  -> VETO FAIL;  label fallback (MAE all cuts False, CI None) -> FAIL
+  V_C: (1) both sides all cuts False  (2) fwd20 CI>0 False [-3.33, 1.75]  (3) >=60% losing months False  -> VETO FAIL;  label fallback (MAE all cuts False, CI [-2.26, 1.53]) -> FAIL
+
+SBX40 2018+ (incl. splice) V_OR SUPPRESSED by month:
+          n  fwd20  mae20
+date                     
+2018-03   2   1.89  -1.53
+2018-04   4   1.66  -0.12
+2018-06   2   4.55  -0.02
+2018-10  14  -0.56  -3.58
+2018-11   2 -10.08 -10.08
+2018-12   2   2.65  -8.18
+2019-05   5   3.45  -2.06
+2019-06   1   7.68   2.17
+2019-08   7   3.91  -0.75
+2019-10   2   4.49  -0.80
+2020-09   1   3.47  -3.93
+2021-03   2   6.37   1.38
+2021-12   1   5.36   0.34
+2022-01  11  -2.04  -3.91
+2022-02   3   5.01  -2.42
+2022-03   2   6.05  -4.07
+2022-04   6  -9.44 -10.70
+2024-09   2   4.98   0.78
+2025-02   2  -3.72  -6.50
+2025-10   1   2.75   1.17
+2025-11   6   2.55  -0.84
+2026-01   1   1.29   0.01
+2026-02   2  -1.27  -1.89
+2026-06   1   4.07   0.49
+2026-07   2   4.32   0.20
+2026-10   2  -7.43  -9.55
+2026-11   4  -3.16  -7.49
+
+SBX40 2018+ (incl. splice) V_QC SUPPRESSED by month:
+         n  fwd20  mae20
+date                    
+2018-04  1   2.73   0.87
+2018-10  1   3.06  -3.05
+2018-11  2 -10.08 -10.08
+2019-05  1   2.86  -2.24
+2019-06  1   7.68   2.17
+2022-01  2   0.15  -3.34
+2022-02  1  -3.23  -5.52
+2025-02  1  -3.07  -5.75
+2026-02  2  -1.27  -1.89
+2026-10  2  -7.43  -9.55
+2026-11  1  -1.74  -8.28
+
+===== Splice period (2026-08-24..) SB / SB40 / SBX40 fire days =====
+  {'date': '2026-09-10', 'close': 757.83, 'rsi': 45.1, 'comp': 6.7, 'skew': 147.02, 'sets': ['SB'], 'vetoes': [], 'fwd10': 1.23, 'fwd20': 2.12, 'mae20': -0.5}
+  {'date': '2026-09-14', 'close': 760.88, 'rsi': 47.6, 'comp': 6.7, 'skew': 152.09, 'sets': ['SB'], 'vetoes': [], 'fwd10': 0.62, 'fwd20': 2.26, 'mae20': -0.9}
+  {'date': '2026-09-15', 'close': 757.39, 'rsi': 42.2, 'comp': 6.7, 'skew': 146.61, 'sets': ['SB'], 'vetoes': [], 'fwd10': 0.9, 'fwd20': 2.72, 'mae20': -0.44}
+  {'date': '2026-09-16', 'close': 754.05, 'rsi': 39.6, 'comp': 4.7, 'skew': 145.95, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': [], 'fwd10': 1.14, 'fwd20': 2.06, 'mae20': 1.01}
+  {'date': '2026-10-16', 'close': 763.25, 'rsi': 47.6, 'comp': 4.7, 'skew': 168.59, 'sets': ['SB'], 'vetoes': ['V_OR', 'V_QC', 'V_RC', 'V_C'], 'fwd10': -0.99, 'fwd20': -1.16, 'mae20': -3.96}
+  {'date': '2026-10-22', 'close': 763.96, 'rsi': 45.1, 'comp': 4.7, 'skew': 152.39, 'sets': ['SB'], 'vetoes': ['V_OR', 'V_QC', 'V_RC', 'V_C'], 'fwd10': -4.05, 'fwd20': -6.29, 'mae20': -6.29}
+  {'date': '2026-10-23', 'close': 759.97, 'rsi': 36.9, 'comp': 4.7, 'skew': 151.8, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_OR', 'V_QC', 'V_RC', 'V_C'], 'fwd10': -3.25, 'fwd20': -9.23, 'mae20': -9.23}
+  {'date': '2026-10-26', 'close': 765.37, 'rsi': 38.1, 'comp': 4.7, 'skew': 150.97, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_OR', 'V_QC', 'V_RC', 'V_C'], 'fwd10': -1.66, 'fwd20': -5.63, 'mae20': -9.87}
+  {'date': '2026-10-27', 'close': 769.66, 'rsi': 43.7, 'comp': 4.7, 'skew': 149.22, 'sets': ['SB'], 'vetoes': ['V_OR', 'V_C'], 'fwd10': -2.56, 'fwd20': -6.61, 'mae20': -10.37}
+  {'date': '2026-10-29', 'close': 769.36, 'rsi': 42.1, 'comp': 4.7, 'skew': 151.03, 'sets': ['SB'], 'vetoes': [], 'fwd10': -1.59, 'fwd20': -5.33, 'mae20': -10.34}
+  {'date': '2026-10-30', 'close': 755.72, 'rsi': 34.3, 'comp': 4.7, 'skew': 149.76, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': [], 'fwd10': -0.18, 'fwd20': -3.02, 'mae20': -8.72}
+  {'date': '2026-11-02', 'close': 752.1, 'rsi': 32.6, 'comp': 4.5, 'skew': 152.78, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_OR', 'V_QC', 'V_C'], 'fwd10': -1.62, 'fwd20': -1.74, 'mae20': -8.28}
+  {'date': '2026-11-03', 'close': 754.35, 'rsi': 38.9, 'comp': 4.5, 'skew': 150.01, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_OR'], 'fwd10': -2.9, 'fwd20': -2.05, 'mae20': -8.56}
+  {'date': '2026-11-06', 'close': 735.29, 'rsi': 34.9, 'comp': 2.1, 'skew': 153.55, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_OR'], 'fwd10': -6.19, 'fwd20': -1.92, 'mae20': -6.19}
+  {'date': '2026-11-09', 'close': 752.69, 'rsi': 43.1, 'comp': 4.7, 'skew': 150.34, 'sets': ['SB'], 'vetoes': ['V_OR'], 'fwd10': -4.04, 'fwd20': -3.76, 'mae20': -8.35}
+  {'date': '2026-11-10', 'close': 749.92, 'rsi': 40.1, 'comp': 4.7, 'skew': 151.12, 'sets': ['SB'], 'vetoes': ['V_OR'], 'fwd10': -4.15, 'fwd20': -3.36, 'mae20': -8.02}
+  {'date': '2026-11-11', 'close': 759.81, 'rsi': 48.2, 'comp': 4.7, 'skew': 149.09, 'sets': ['SB'], 'vetoes': ['V_OR'], 'fwd10': -5.67, 'fwd20': -7.41, 'mae20': -9.21}
+  {'date': '2026-11-12', 'close': 757.12, 'rsi': 48.8, 'comp': 3.7, 'skew': 150.16, 'sets': ['SB'], 'vetoes': ['V_OR'], 'fwd10': -3.8, 'fwd20': -6.85, 'mae20': -8.89}
+  {'date': '2026-11-13', 'close': 754.37, 'rsi': 45.2, 'comp': 3.7, 'skew': 147.14, 'sets': ['SB'], 'vetoes': ['V_OR'], 'fwd10': -2.84, 'fwd20': -7.55, 'mae20': -8.56}
+  {'date': '2026-11-16', 'close': 739.95, 'rsi': 38.0, 'comp': 2.5, 'skew': 146.33, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_OR'], 'fwd10': -0.12, 'fwd20': -6.94, 'mae20': -6.94}
+  {'date': '2026-11-27', 'close': 728.32, 'rsi': 47.7, 'comp': 1.5, 'skew': 145.9, 'sets': ['SB'], 'vetoes': ['V_OR', 'V_RC', 'V_C'], 'fwd10': -3.16, 'fwd20': None, 'mae20': None}
+  {'date': '2026-11-30', 'close': 732.92, 'rsi': 42.8, 'comp': 2.5, 'skew': 148.46, 'sets': ['SB'], 'vetoes': ['V_C'], 'fwd10': -4.84, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-01', 'close': 739.05, 'rsi': 46.1, 'comp': 2.7, 'skew': 152.58, 'sets': ['SB'], 'vetoes': [], 'fwd10': -6.83, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-02', 'close': 738.86, 'rsi': 42.0, 'comp': 2.7, 'skew': 152.8, 'sets': ['SB'], 'vetoes': [], 'fwd10': -5.78, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-03', 'close': 739.18, 'rsi': 43.0, 'comp': 2.7, 'skew': 155.07, 'sets': ['SB'], 'vetoes': [], 'fwd10': -2.71, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-04', 'close': 728.08, 'rsi': 40.4, 'comp': 2.5, 'skew': 152.23, 'sets': ['SB'], 'vetoes': [], 'fwd10': -0.09, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-07', 'close': 721.14, 'rsi': 42.7, 'comp': 1.5, 'skew': 146.93, 'sets': ['SB'], 'vetoes': [], 'fwd10': 1.43, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-08', 'close': 724.36, 'rsi': 46.8, 'comp': 1.5, 'skew': 145.27, 'sets': ['SB'], 'vetoes': ['V_OR'], 'fwd10': 0.6, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-14', 'close': 697.43, 'rsi': 34.7, 'comp': 1.5, 'skew': 143.61, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_C'], 'fwd10': None, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-16', 'close': 696.15, 'rsi': 38.8, 'comp': 1.5, 'skew': 139.52, 'sets': ['SB', 'SB40', 'SBX40'], 'vetoes': ['V_C'], 'fwd10': None, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-17', 'close': 719.14, 'rsi': 45.6, 'comp': 1.5, 'skew': 141.01, 'sets': ['SB'], 'vetoes': [], 'fwd10': None, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-18', 'close': 727.39, 'rsi': 47.4, 'comp': 3.9, 'skew': 147.39, 'sets': ['SB'], 'vetoes': [], 'fwd10': None, 'fwd20': None, 'mae20': None}
+  {'date': '2026-12-22', 'close': 728.7, 'rsi': 45.3, 'comp': 2.7, 'skew': 152.34, 'sets': ['SB'], 'vetoes': [], 'fwd10': None, 'fwd20': None, 'mae20': None}
+
+===== Live STRONG_BUY days (regime_log.csv) =====
+  V_OR ON : n=15  20d n=15 hit 40.0% avg -0.93 MAE20 -4.65 | 10d n=15 avg -0.00
+  V_OR off: n=12  20d n=8 hit 87.5% avg +1.58 MAE20 -1.17 | 10d n=10 avg +1.40
+  V_QC ON : n=4  20d n=4 hit 0.0% avg -3.71 MAE20 -7.10 | 10d n=4 avg -2.08
+  V_QC off: n=23  20d n=19 hit 68.4% avg +0.71 MAE20 -2.67 | 10d n=21 avg +1.06
+  V_RC ON : n=3  20d n=3 hit 0.0% avg -4.36 MAE20 -6.71 | 10d n=3 avg -2.23
+  V_RC off: n=24  20d n=20 hit 65.0% avg +0.59 MAE20 -2.95 | 10d n=22 avg +0.94
+  V_C ON : n=6  20d n=4 hit 0.0% avg -3.71 MAE20 -7.10 | 10d n=4 avg -2.08
+  V_C off: n=21  20d n=19 hit 68.4% avg +0.71 MAE20 -2.67 | 10d n=21 avg +1.06
+  2026-06-05 rsi 48.6 vetoes -              fwd10 0.93 fwd20 1.38 MAE20 -1.64
+  2026-06-10 rsi 37.2 vetoes V_OR           fwd10 1.22 fwd20 4.07 MAE20 0.49
+  2026-06-23 rsi 37.7 vetoes -              fwd10 1.61 fwd20 1.89 MAE20 -0.63
+  2026-06-26 rsi 44.9 vetoes -              fwd10 2.77 fwd20 1.39 MAE20 1.26
+  2026-07-23 rsi 44.7 vetoes V_OR           fwd10 4.12 fwd20 3.31 MAE20 -1.18
+  2026-07-24 rsi 39.1 vetoes V_OR           fwd10 4.65 fwd20 3.63 MAE20 -1.28
+  2026-07-27 rsi 41.9 vetoes V_OR           fwd10 4.59 fwd20 3.3 MAE20 -1.3
+  2026-07-28 rsi 45.7 vetoes V_OR           fwd10 4.01 fwd20 3.38 MAE20 -1.54
+  2026-07-29 rsi 30.7 vetoes V_OR           fwd10 5.9 fwd20 5.02 MAE20 1.68
+  2026-07-30 rsi 40.1 vetoes -              fwd10 4.88 fwd20 3.97 MAE20 0.72
+  2026-09-14 rsi 47.6 vetoes -              fwd10 0.62 fwd20 2.26 MAE20 -0.9
+  2026-09-15 rsi 42.2 vetoes -              fwd10 0.9 fwd20 2.72 MAE20 -0.44
+  2026-09-16 rsi 39.6 vetoes -              fwd10 1.14 fwd20 2.06 MAE20 1.01
+  2026-10-16 rsi 47.6 vetoes V_OR,V_QC,V_RC,V_C fwd10 -0.99 fwd20 -1.16 MAE20 -3.96
+  2026-10-22 rsi 45.1 vetoes V_OR,V_QC,V_RC,V_C fwd10 -4.05 fwd20 -6.29 MAE20 -6.29
+  2026-10-26 rsi 38.1 vetoes V_OR,V_QC,V_RC,V_C fwd10 -1.66 fwd20 -5.63 MAE20 -9.87
+  2026-10-30 rsi 34.3 vetoes -              fwd10 -0.18 fwd20 -3.02 MAE20 -8.72
+  2026-11-02 rsi 32.6 vetoes V_OR,V_QC,V_C  fwd10 -1.62 fwd20 -1.74 MAE20 -8.28
+  2026-11-03 rsi 38.9 vetoes V_OR           fwd10 -2.9 fwd20 -2.05 MAE20 -8.56
+  2026-11-06 rsi 34.9 vetoes V_OR           fwd10 -6.19 fwd20 -1.92 MAE20 -6.19
+  2026-11-10 rsi 40.1 vetoes V_OR           fwd10 -4.15 fwd20 -3.36 MAE20 -8.02
+  2026-11-13 rsi 45.1 vetoes V_OR           fwd10 -2.84 fwd20 -7.55 MAE20 -8.56
+  2026-11-16 rsi 38.0 vetoes V_OR           fwd10 -0.12 fwd20 -6.94 MAE20 -6.94
+  2026-12-04 rsi 40.4 vetoes -              fwd10 -0.09 fwd20 None MAE20 None
+  2026-12-07 rsi 42.7 vetoes -              fwd10 1.43 fwd20 None MAE20 None
+  2026-12-14 rsi 34.6 vetoes V_C            fwd10 None fwd20 None MAE20 None
+  2026-12-16 rsi 38.8 vetoes V_C            fwd10 None fwd20 None MAE20 None

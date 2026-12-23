@@ -30,6 +30,7 @@ P12. (new 2026-12-19, from P0g(b)) FLOW SCORE AS A STRONG_BUY RISK GRADE, hypoth
     defensive: stage the entry"), never a veto. Pass bar (fixed now): by ~Mar 2027, live STRONG_BUY 20d fires at pct<50
     show P(MAE20<=-3) >= 2x the pct>=50 fires AND 12-14/12-16-type fires (pct<20, RSI<40) don't resolve better than
     pct>=50 fires; and the deep re-run through Dec 2026 keeps the MAE gap's bootstrap CI above zero in SB 2018+.
+    (2026-12-23) The deep re-run can now use research/deep_proxy_extended.csv (deep log + live splice, validated on overlap).
 P0f. (new 2026-11-27) YIELD CURVE REGIME, forward track and refine. yield_curve.csv (Treasury 2y/3m/10y, 1990+, daily) and
     research/yield_curve/FINDINGS.md: since 2010 the bear flattener is the weakest SPY regime (+3.3% 120d, 32% chance of a
     10%+ drop); the bull steepener flips by era (pre-2010 -4.9% / 56%, 2010+ +11.0% / 12.8%). Ideas: (a) does credit
@@ -91,14 +92,11 @@ P8. [TESTED 2026-11-28 — (c) PASS, PR claude/pr-strongbuy-rsi40; (a) REJECTED;
     never reach RSI<40 (+1.67 20d) -> BUY_WATCH. Live contradicts on return (+0.98 n=7 vs +1.44 n=10). Re-fires below the
     first fire were the BEST fires (88%/+3.66), so no re-fire veto. Rotation R / R+credit veto: 0-1 historical SB days.
     Follow-up: after merge, track live STRONG_BUY (RSI<40) vs BUY_WATCH-with-RSI 40-50-and-GEX<-10 separately, monthly.
-P8e. (new 2026-11-28, from P8) Whale-flow veto, live-only hypothesis. V_RC (SMH/SPY10<=-6 & RSP/SPY10>=+2.5 & HYG/IEF10<=-1)
-    caught live 10-16/10-22/10-26 (-4.19% avg 20d, n=3) but fires on 0 deep-history SB days, so it can't be backtested.
-    V_OR (SMH/SPY10<=-6 or def/cyc10>=+3) on top of RSI<40 helps SBX 2018+ (+3.02 vs +0.66) and pre-2010 but reverses
-    2010-17. Re-test V_OR as a filter on RSI<40 fires once the deep log is re-run through Nov 2026; log V_RC live.
-    (2026-12-02, from P6) V_QC = QQQ/SPY10<=-2 AND HYG/IEF10<=-1 is the testable cousin of V_RC: it split live Jul-2026
-    STRONG_BUY winners (5/5) from Oct/Nov losers (caught 4 of 5). Deep: SBX40 2018+ supp -1.03 vs kept +2.04 (n=12), 2007-09
-    -1.76 vs -0.58, but 2010-17 reverses (+3.29 vs +2.36, n=5); clusters 8 win / 7 lose; SB40 (SKEW-gated) 2 days ever.
-    Log V_QC on every live STRONG_BUY; re-test with the deep log re-run through Nov 2026.
+P8e. [TESTED 2026-12-23 — REJECTED as vetoes, see WEEKLY_RESEARCH_LOG.md] Whale-flow vetoes on RSI<40 fires, proxy spliced
+    through 2026-12-23 (research/deep_proxy_extend.py). V_OR reverses 2007-09/2010-17 and blocks 52% of 2018+ SBX40 fires; V_C
+    reverses; V_RC 2 days ever. V_QC: SBX40 2018+ supp 15 / 33.3% / -1.93 vs kept +1.92 (CI [+0.20, +7.07]) but 2010-17 supp
+    5/5 winners (+3.29) and the 2018+ gain since 12-02 is the in-sample Oct-Nov 2026 fires. KEEP LOGGING V_QC (and V_RC) on every
+    live STRONG_BUY as a flag; re-test only after >= 5 out-of-sample V_QC-on fires. 0 so far (12-04..12-22 all V_QC off).
 P10. [TESTED 2026-12-09 — inconclusive, no code change; see WEEKLY_RESEARCH_LOG.md] DEFENSIVE on the first post-shock
     RSI<30 close: MAE20 -8.36 vs -3.55, P(MAE20<=-5) 75% vs 31% (n=8 vs 13; DEF worse MAE in 4/4 definitions) but fwd60 still
     +4.56 (75% hit); all the extra risk is pre-2010 (2018+ DEF 2/2 winners, live 11-20 +5.57% 10d). Waiting for DEF to clear
@@ -116,7 +114,7 @@ P11. [TESTED 2026-12-16 — REJECTED, keep the simple-average RSI; see WEEKLY_RE
     "Wilder" / "simple avg" on the dashboard and show both when the gap is >= 10 pts (wording is in the log entry).
 P11b. (new 2026-12-16, from P11) BOTH RSIs low (SMA<40 and Wilder<43.9), hypothesis only. SBX: better than SMA<40 alone on both
     sides in all 3 eras (2018+ +2.32/-2.56 vs +1.81/-2.77), but in SB 2018+ the dropped days won (n=11, 90.9%/+2.20) and live
-    disagrees (both -0.56 n=8 vs SMA-only -0.04 n=3). Re-test once the deep log runs through Dec 2026. Same trip: SMA gate
+    disagrees (both -0.56 n=8 vs SMA-only -0.04 n=3). Re-test once the deep log runs through Dec 2026 (or on research/deep_proxy_extended.csv, available since 12-23). Same trip: SMA gate
     switched on by window roll-off (n=34, +0.01 vs +1.31; reverses 2010-17).
 
 ## General backlog (from earlier runs)
