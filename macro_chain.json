@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "rules": {
     "frozen_on": "2026-12-12",
     "lookback_days": 10,
@@ -29,32 +29,32 @@
     "gauges": {
       "ovx": {
         "label": "Oil volatility (OVX) jumping",
-        "move_10d": 1.0899999999999963,
-        "percentile": 64.02116402116403,
+        "move_10d": 1.0,
+        "percentile": 63.492063492063494,
         "turning": false
       },
       "curve": {
         "label": "Crude curve tightening (front month beating the 12-month strip)",
-        "move_10d": 0.021503896489685204,
-        "percentile": 87.3015873015873,
+        "move_10d": 0.007337822231278546,
+        "percentile": 66.53439153439153,
         "turning": false
       },
       "rbob": {
         "label": "Gasoline futures surging",
-        "move_10d": 0.007798681460041923,
-        "percentile": 56.87830687830688,
+        "move_10d": -0.006908740359897081,
+        "percentile": 47.22222222222222,
         "turning": false
       },
       "xle_qqq": {
         "label": "Money rotating from tech into energy",
-        "move_10d": -0.04782893198978533,
-        "percentile": 17.724867724867725,
+        "move_10d": -0.054468543231762645,
+        "percentile": 14.682539682539682,
         "turning": false
       },
       "breakeven": {
         "label": "5-year inflation expectations rising",
-        "move_10d": 0.03000000000000025,
-        "percentile": 61.904761904761905,
+        "move_10d": 0.040000000000000036,
+        "percentile": 64.28571428571429,
         "turning": false
       }
     }
@@ -68,93 +68,92 @@
       "bear_flattener": true,
       "fed_futures": true
     },
-    "y2": 4.85,
-    "y10": 5.02,
-    "y2_change_10d_bp": 2.0,
-    "fed_futures_implied": 4.349997999999999
+    "y2": 4.86,
+    "y10": 5.03,
+    "y2_change_10d_bp": 8.0,
+    "fed_futures_implied": 4.355002999999996
   },
   "derisk": [
     {
-      "ticker": "QQQ",
+      "ticker": "SPY",
       "flag": "DE-RISK",
       "signs": 3,
       "which": [
         "below_50ma",
         "below_200ma",
-        "negative_gamma"
+        "near_call_wall"
       ],
-      "long_duration": true,
+      "long_duration": false,
       "action": "No new adds, smaller size, tighten stops. Trimming is your call."
     }
   ],
   "positioning": {
-    "headline": "Money is moving out of long Treasuries and into stocks. Money-flow card: RISK-OFF FLOWS, risk appetite 10th pct. Leading: Technology, Bitcoin. Be Stricter.",
-    "flow_line": "Money is moving out of long Treasuries and into stocks. Money-flow card: RISK-OFF FLOWS, risk appetite 10th pct. Leading: Technology, Bitcoin.",
+    "headline": "Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services. Be Stricter.",
+    "flow_line": "Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services.",
     "chain_line": "Oil CALM (0 of 5 gauges) -> Rates RATE PRESSURE -> De-risk 1 name(s)",
     "stance": "BE STRICTER: keep the buy plan but smaller size and no early adds.",
     "derisk_names": [
-      "QQQ"
+      "SPY"
     ],
     "top_flows": [
       {
         "pair": "stocks_vs_bonds",
-        "move_20d": 0.0317,
+        "move_20d": 0.0423,
         "toward": "stocks",
         "away_from": "long Treasuries"
       },
       {
-        "pair": "gold_vs_stocks",
-        "move_20d": -0.0187,
-        "toward": "stocks",
-        "away_from": "gold"
+        "pair": "energy_vs_tech",
+        "move_20d": -0.0408,
+        "toward": "tech",
+        "away_from": "energy"
       },
       {
         "pair": "junk_vs_treasuries",
-        "move_20d": 0.0044,
+        "move_20d": 0.0068,
         "toward": "junk bonds",
         "away_from": "Treasuries"
       },
       {
         "pair": "dollar",
-        "move_20d": -0.0034,
-        "toward": null,
-        "away_from": "the dollar"
+        "move_20d": 0.004,
+        "toward": "the dollar",
+        "away_from": null
       },
       {
-        "pair": "energy_vs_tech",
-        "move_20d": -0.0015,
-        "toward": "tech",
-        "away_from": "energy"
+        "pair": "gold_vs_stocks",
+        "move_20d": -0.0037,
+        "toward": "stocks",
+        "away_from": "gold"
       }
     ],
     "sector_leaders": [
       "Technology",
-      "Bitcoin"
+      "Bitcoin",
+      "Emerging Market Equities",
+      "Communication Services",
+      "Energy"
     ],
     "sector_laggers": [
-      "Emerging Market Equities",
-      "Small Caps (Russell 2000)",
-      "Energy",
-      "Communication Services",
       "Industrials",
       "Financials",
-      "Gold",
-      "Real Estate",
+      "Small Caps (Russell 2000)",
       "Consumer Discretionary",
-      "Healthcare",
-      "Utilities",
       "Materials",
-      "High-Yield Credit",
+      "Healthcare",
+      "Gold",
+      "Utilities",
+      "Real Estate",
       "Consumer Staples",
+      "High-Yield Credit",
       "US Dollar Index",
       "Long-Term US Treasuries (20yr+)"
     ],
-    "risk_appetite_percentile": 10.3,
+    "risk_appetite_percentile": 10.9,
     "money_flow_state": "RISK-OFF FLOWS",
     "money_flow_strong_pairs_toward": [
       "US stocks",
-      "Treasuries",
-      "bonds"
+      "Treasuries"
     ],
     "inputs_missing": [],
     "status": "INFORMATION ONLY until the backtest and forward log back it up"
@@ -177,12 +176,12 @@
     },
     "oil_alert_to_next_hike": null
   },
-  "generated_at": "2026-12-22T23:01:20+00:00",
+  "generated_at": "2026-12-23T23:01:03+00:00",
   "summary_lines": [
     "Oil shock: CALM (0 of 5)",
-    "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.85%, 2.0bp in 10 days",
-    "Money flow: Money is moving out of long Treasuries and into stocks. Money-flow card: RISK-OFF FLOWS, risk appetite 10th pct. Leading: Technology, Bitcoin.",
+    "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.86%, 8.0bp in 10 days",
+    "Money flow: Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services.",
     "Stance: BE STRICTER: keep the buy plan but smaller size and no early adds.",
-    "Plateau list: QQQ (DE-RISK, 3 signs)"
+    "Plateau list: SPY (DE-RISK, 3 signs)"
   ]
 }
