@@ -1,6 +1,6 @@
 {
-  "generated_from_rows": 523,
-  "unique_signal_days": 181,
+  "generated_from_rows": 526,
+  "unique_signal_days": 182,
   "note": "Directional only while sample sizes are small (this regime_signal system's history starts 2026-03-30) \u2014 treat hit_rate/avg_return_pct as exploratory until each bucket has a meaningful n, not statistical proof. Each bucket below carries its own 'confidence' tag for the same reason \u2014 read it before acting on a bucket's numbers.",
   "never_fired_live": [
     "CRISIS"
@@ -17,9 +17,9 @@
         "confidence": "reasonably sampled \u2014 still not a guarantee, but n supports the read"
       },
       "10": {
-        "n": 34,
-        "avg_return_pct": 0.09,
-        "hit_rate_pct": 64.7,
+        "n": 35,
+        "avg_return_pct": 0.12,
+        "hit_rate_pct": 65.7,
         "best_pct": 2.41,
         "worst_pct": -5.27,
         "confidence": "reasonably sampled \u2014 still not a guarantee, but n supports the read"
@@ -103,9 +103,9 @@
         "confidence": "developing \u2014 directional, treat cautiously"
       },
       "20": {
-        "n": 17,
-        "avg_return_pct": -0.93,
-        "hit_rate_pct": 35.3,
+        "n": 18,
+        "avg_return_pct": -0.74,
+        "hit_rate_pct": 38.9,
         "best_pct": 15.44,
         "worst_pct": -6.87,
         "confidence": "developing \u2014 directional, treat cautiously"
@@ -113,9 +113,9 @@
     },
     "STRONG_BUY": {
       "5": {
-        "n": 26,
-        "avg_return_pct": 0.61,
-        "hit_rate_pct": 65.4,
+        "n": 27,
+        "avg_return_pct": 0.79,
+        "hit_rate_pct": 66.7,
         "best_pct": 5.98,
         "worst_pct": -8.43,
         "confidence": "developing \u2014 directional, treat cautiously"
