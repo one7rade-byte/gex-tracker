@@ -65,12 +65,12 @@
   },
   {
    "label": "Yield curve",
-   "text": "Bear Flattener (yields rising, 2y faster: the Fed is tightening). 2y 4.86%, 10y 5.03%, spread +0.17; 20d change 2y +0.23, 10y +0.12. Since 2010, SPY in this regime: median +3.3% over 120d with a 10%+ drop 32% of the time (all days: +6.7%, 21%). CURVE CAUTION ON (bear flattener (Fed tightening)): use half size for new adds, especially TQQQ. Not a sell signal",
-   "tone": "amber"
+   "text": "Flat (the 10y-2y spread moved less than 10bp in 20 sessions). 2y 4.85%, 10y 5.04%, spread +0.19; 20d change 2y +0.24, 10y +0.19. Since 2010, SPY in this regime: median +6.0% over 120d with a 10%+ drop 21% of the time (all days: +6.7%, 21%). Curve caution off",
+   "tone": "gray"
   },
   {
    "label": "TQQQ",
-   "text": "entry zone open since 2026-11-20 (QQQ 608.45, -19.9%); past entries returned a median +150% in 12 months (3/5 positive). Stop adding if QQQ closes below 547.61 (10% under the entry). Curve caution is ON: half size",
+   "text": "entry zone open since 2026-11-20 (QQQ 608.45, -19.9%); past entries returned a median +150% in 12 months (3/5 positive). Stop adding if QQQ closes below 547.61 (10% under the entry)",
    "tone": "green"
   }
  ],
@@ -337,29 +337,29 @@
   "guard_hit": null
  },
  "yield_curve": {
-  "date": "2026-12-23",
-  "y2": 4.86,
-  "y10": 5.03,
-  "spread": 0.17,
-  "chg2": 0.23,
-  "chg10": 0.12,
-  "regime": "BEAR FLATTENER",
-  "meaning": "yields rising, 2y faster: the Fed is tightening",
+  "date": "2026-12-24",
+  "y2": 4.85,
+  "y10": 5.04,
+  "spread": 0.19,
+  "chg2": 0.24,
+  "chg10": 0.19,
+  "regime": "FLAT",
+  "meaning": "the 10y-2y spread moved less than 10bp in 20 sessions",
   "inverted": false,
   "hist_all": {
-   "n": 668,
-   "median_60d": 0.92,
-   "median_120d": 3.14,
-   "up_120d_pct": 66.6,
-   "drop10_120d_pct": 28.1,
-   "share_of_days_pct": 8.8
+   "n": 4295,
+   "median_60d": 3.39,
+   "median_120d": 5.9,
+   "up_120d_pct": 73.6,
+   "drop10_120d_pct": 22.7,
+   "share_of_days_pct": 56.2
   },
   "hist_2010": {
-   "n": 315,
-   "median_60d": 1.23,
-   "median_120d": 3.34,
-   "up_120d_pct": 65.1,
-   "drop10_120d_pct": 32.1
+   "n": 2280,
+   "median_60d": 3.57,
+   "median_120d": 6.04,
+   "up_120d_pct": 77.4,
+   "drop10_120d_pct": 21.3
   },
   "base_2010": {
    "n": 4099,
@@ -368,10 +368,8 @@
    "up_120d_pct": 78.8,
    "drop10_120d_pct": 20.7
   },
-  "caution": true,
-  "caution_why": [
-   "bear flattener (Fed tightening)"
-  ],
+  "caution": false,
+  "caution_why": [],
   "hyg_ief_20d_pct": 1.27
  },
  "money_flow": {
@@ -533,8 +531,8 @@
    },
    {
     "label": "Yield curve",
-    "tone": "amber",
-    "text": "Bear Flattener; caution on, half size"
+    "tone": "gray",
+    "text": "Flat; caution off"
    }
   ],
   "inputs": {
@@ -548,7 +546,7 @@
    "oil": "CALM",
    "rate": "RATE PRESSURE",
    "money_flow": "RISK-OFF FLOWS",
-   "curve_caution": true
+   "curve_caution": false
   },
   "note": "Rules-based read, not financial advice. Long or cash only."
  }

@@ -37,8 +37,8 @@
   },
   {
    "label": "Yield curve",
-   "tone": "amber",
-   "text": "Bear Flattener; caution on, half size"
+   "tone": "gray",
+   "text": "Flat; caution off"
   }
  ],
  "inputs": {
@@ -52,7 +52,7 @@
   "oil": "CALM",
   "rate": "RATE PRESSURE",
   "money_flow": "RISK-OFF FLOWS",
-  "curve_caution": true
+  "curve_caution": false
  },
  "note": "Rules-based read, not financial advice. Long or cash only."
 }

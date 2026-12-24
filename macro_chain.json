@@ -53,8 +53,8 @@
       },
       "breakeven": {
         "label": "5-year inflation expectations rising",
-        "move_10d": 0.040000000000000036,
-        "percentile": 64.28571428571429,
+        "move_10d": 0.020000000000000018,
+        "percentile": 55.15873015873016,
         "turning": false
       }
     }
@@ -68,18 +68,33 @@
       "bear_flattener": true,
       "fed_futures": true
     },
-    "y2": 4.86,
-    "y10": 5.03,
-    "y2_change_10d_bp": 8.0,
+    "y2": 4.85,
+    "y10": 5.04,
+    "y2_change_10d_bp": 7.0,
     "fed_futures_implied": 4.169998000000007
   },
-  "derisk": [],
+  "derisk": [
+    {
+      "ticker": "NVDA",
+      "flag": "DE-RISK",
+      "signs": 3,
+      "which": [
+        "below_50ma",
+        "below_200ma",
+        "near_call_wall"
+      ],
+      "long_duration": true,
+      "action": "No new adds, smaller size, tighten stops. Trimming is your call."
+    }
+  ],
   "positioning": {
     "headline": "Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services. Be Stricter.",
     "flow_line": "Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services.",
-    "chain_line": "Oil CALM (0 of 5 gauges) -> Rates RATE PRESSURE -> De-risk 0 name(s)",
+    "chain_line": "Oil CALM (0 of 5 gauges) -> Rates RATE PRESSURE -> De-risk 1 name(s)",
     "stance": "BE STRICTER: keep the buy plan but smaller size and no early adds.",
-    "derisk_names": [],
+    "derisk_names": [
+      "NVDA"
+    ],
     "top_flows": [
       {
         "pair": "stocks_vs_bonds",
@@ -161,11 +176,12 @@
     },
     "oil_alert_to_next_hike": null
   },
-  "generated_at": "2026-12-24T19:01:06+00:00",
+  "generated_at": "2026-12-24T23:01:08+00:00",
   "summary_lines": [
     "Oil shock: CALM (0 of 5)",
-    "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.86%, 8.0bp in 10 days",
+    "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.85%, 7.0bp in 10 days",
     "Money flow: Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services.",
-    "Stance: BE STRICTER: keep the buy plan but smaller size and no early adds."
+    "Stance: BE STRICTER: keep the buy plan but smaller size and no early adds.",
+    "Plateau list: NVDA (DE-RISK, 3 signs)"
   ]
 }
