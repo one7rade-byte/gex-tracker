@@ -3,6 +3,7 @@
   "buy_opportunity": "SPY -3% or more below its 252-day high, close within 2% of the lowest close from 10 days before to 20 days after, and SPY +3% or more 20 days later",
   "buy_call": [
    "BUY_WATCH",
+   "OVERSOLD_PANIC",
    "STRONG_BUY"
   ],
   "early_buy": "buy call followed by a -5% or worse drop within 20 days"

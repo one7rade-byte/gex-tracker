@@ -340,12 +340,12 @@ function buildRegimePanel(regime){
   var sigColor={
     'STRONG_BUY':'#27500A','BUY_WATCH':'#633806',
     'STRONG_HOLD':'#185FA5','HOLD':'#555',
-    'CAUTION':'#854F0B','DEFENSIVE':'#791F1F','CRISIS':'#fff'
+    'CAUTION':'#854F0B','DEFENSIVE':'#791F1F','CRISIS':'#fff','OVERSOLD_PANIC':'#6E4A0E'
   }[last.signal]||'#555';
   var sigBg={
     'STRONG_BUY':'#EAF3DE','BUY_WATCH':'#FAEEDA',
     'STRONG_HOLD':'#E6F1FB','HOLD':'#f0ede8',
-    'CAUTION':'#FAEEDA','DEFENSIVE':'#FCEBEB','CRISIS':'#7B1111'
+    'CAUTION':'#FAEEDA','DEFENSIVE':'#FCEBEB','CRISIS':'#7B1111','OVERSOLD_PANIC':'#F7EEDC'
   }[last.signal]||'#f0ede8';
 
   // Composite trend (last 10 days)
@@ -1703,6 +1703,7 @@ function buildUI(data){
     // Shows every distinct backend label (order matters: STRONG BUY before
     // BUY WATCH, STRONG HOLD before HOLD) instead of collapsing to Buy/Hold.
     const u=(s||'').toUpperCase();
+    if(u.indexOf('OVERSOLD PANIC')>=0)return{bc:'ba',label:'Oversold panic'};
     if(u.indexOf('STRONG BUY')>=0)return{bc:'b-sbuy',label:'Strong Buy'};
     if(u.indexOf('BUY')>=0)return{bc:'bg',label:'Buy Watch'};
     if(u.indexOf('EXIT')>=0)return{bc:'b-exit',label:'Exit'};

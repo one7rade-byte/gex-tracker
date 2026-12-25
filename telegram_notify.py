@@ -113,6 +113,15 @@ def plain_english_regime(signal, composite, hyg, vix, gex, rsi):
             )
             action = "📌 Action: Hold positions. Reduce size on new trades."
 
+    elif signal == "OVERSOLD_PANIC":
+        headline = "🟠 OVERSOLD PANIC — fear at an extreme"
+        summary = (
+            "The market is deeply oversold and fear is very high. In the past this has "
+            "usually been near a low, though it can drop further first. This is not a "
+            "time to sell."
+        )
+        action = "📌 Action: Don't de-risk. Follow the dip plan in small steps."
+
     elif signal == "DEFENSIVE":
         headline = "🔴 DEFENSIVE — Credit stress detected"
         summary = (

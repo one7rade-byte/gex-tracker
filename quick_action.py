@@ -399,7 +399,7 @@ def main():
     fear_txt = f"VIX {vix:.1f}, " + (f"backwardation day {backw}" if backw else term or "n/a")
     reasons = [
         {"label": "Signal", "text": signal.replace("_", " ").title() or "n/a",
-         "tone": "green" if buy else "red" if signal in ("DEFENSIVE", "CRISIS") else "amber" if signal == "CAUTION" else "blue"},
+         "tone": "green" if buy else "red" if signal in ("DEFENSIVE", "CRISIS") else "amber" if signal in ("CAUTION", "OVERSOLD_PANIC") else "blue"},
         {"label": "Big money", "text": flow[0] if flow else "flow data not available yet",
          "tone": flow[1] if flow else "gray"},
         {"label": "Credit", "text": credit_txt,

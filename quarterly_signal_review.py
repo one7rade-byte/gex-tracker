@@ -39,7 +39,7 @@ import statistics as st
 import sys
 from collections import Counter, defaultdict
 
-BUY = {"STRONG_BUY", "BUY_WATCH"}
+BUY = {"STRONG_BUY", "BUY_WATCH", "OVERSOLD_PANIC"}  # OVERSOLD_PANIC (S1) is a buy-small call
 # regime_log rows before this date were backfilled, not called live (live logging
 # started 2026-08-18). buy_alerts.json was first built on 2026-12-13, so every
 # dip alert before then is a backfill of today's frozen filter, not a live call.

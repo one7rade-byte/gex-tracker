@@ -47,7 +47,7 @@ HORIZONS = [5, 10, 20]
 # summary can call out signals that have NEVER fired live yet (e.g. DEFENSIVE/
 # CRISIS, which require real credit stress that hasn't occurred since this
 # system launched 2026-03-30) instead of just silently omitting them.
-ALL_REGIME_SIGNALS = ["STRONG_BUY", "BUY_WATCH", "HOLD", "CAUTION", "STRONG_HOLD", "DEFENSIVE", "CRISIS"]
+ALL_REGIME_SIGNALS = ["STRONG_BUY", "BUY_WATCH", "HOLD", "CAUTION", "STRONG_HOLD", "DEFENSIVE", "CRISIS", "OVERSOLD_PANIC"]
 
 # Confidence tiers for n — purely a labeling discipline (no thresholds here
 # touch regime_analyzer.py's actual signal logic). Keeps the project's
