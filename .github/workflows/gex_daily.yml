@@ -13,6 +13,11 @@ on:
   repository_dispatch:
     types: [run-gex-tracker]
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even on a weekend or market holiday"
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -32,12 +37,21 @@ jobs:
       - name: Install dependencies
         run: pip install requests beautifulsoup4
 
+      # S3: skip everything on NYSE holidays and weekends (stale rows shifted
+      # every "N trading days later" calculation). market_calendar.py.
+      - name: Market holiday check
+        id: cal
+        continue-on-error: true   # if this ever fails, the pull still runs
+        run: python market_calendar.py
+
       - name: Run GEX tracker
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         env:
           GMAIL_PASS: ${{ secrets.GMAIL_PASS }}
         run: python gex_tracker.py
 
       - name: Run Regime Analyzer
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         run: python regime_analyzer.py
 
       # Post-pull sanity checks (GEX sanity cap, gex vs regime signal
@@ -45,6 +59,7 @@ jobs:
       # Alerts Telegram only on a finding. continue-on-error so a finding
       # can never block the CSV commit below.
       - name: Validate dashboard signal
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -56,23 +71,36 @@ jobs:
       # credit quality, VVIX/MOVE, yen, copper/gold, BTC, SPY volume).
       # Research data only — nothing in the dashboard/signal reads it yet.
       - name: Collect flow extras
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         run: python flow_extras.py
 
       # De-risking warnings forward test (rules frozen 2026-11-25, see
       # research/derisk/README.md). Logging only; changes no signal.
       # 2y/10y Treasury curve regime (bull/bear steepener/flattener), FRED.
+      # S3: check today's logged SPY price and RSI against real closes.
+      - name: Data quality check
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
+        continue-on-error: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_PRIVATE_CHAT_ID: ${{ secrets.TELEGRAM_PRIVATE_CHAT_ID }}
+        run: python data_quality.py
+
       - name: Yield curve
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         run: python yield_curve.py
 
       - name: De-risk forward test
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         run: python research/derisk/forward_test.py
 
       # Cross-asset money flow (risk appetite score across stocks, bonds,
       # gold, credit, sectors, copper, dollar, small caps, EM).
       - name: Money flow
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         run: python money_flow.py
 
@@ -80,6 +108,7 @@ jobs:
       # read (macro_chain.json). Rules frozen 2026-12-12; information only
       # until macro_chain_backtest.py and the forward log back it up.
       - name: Oil, rates and de-risk chain
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         run: python macro_chain.py
 
@@ -87,6 +116,7 @@ jobs:
       # (buy_alerts.json). Logged signals are unchanged. Repo variable
       # BUY_DIP_FILTER=off switches the gate off.
       - name: Buy alert dip filter
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         env:
           BUY_DIP_FILTER: ${{ vars.BUY_DIP_FILTER || 'on' }}
@@ -95,6 +125,7 @@ jobs:
       # One-line "what to do now" read for the dashboard card and the top of
       # the Telegram summary (quick_action.json).
       - name: Quick action
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         env:
           BUY_DIP_FILTER: ${{ vars.BUY_DIP_FILTER || 'on' }}
@@ -103,10 +134,12 @@ jobs:
       # News-shock read: Mag 7 + any S&P 500 stock with a shock drop in the
       # last 5 sessions, scored by dip_quality_model.json (dip_quality.json).
       - name: Dip quality
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         continue-on-error: true
         run: python dip_quality.py
 
       - name: Save CSVs to repository
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         run: |
           git config user.name "GEX Bot"
           git config user.email "one7rade@gmail.com"
@@ -121,6 +154,7 @@ jobs:
           [ -f macro_chain_log.csv ] && git add macro_chain_log.csv
           [ -f buy_alerts.json ] && git add buy_alerts.json
           [ -f verdict.json ] && git add verdict.json
+          [ -f data_quality.json ] && git add data_quality.json
           git add research/derisk/forward_log.csv research/derisk/forward_summary.json 2>/dev/null || true
           git diff --staged --quiet || git commit -m "Daily update $(date +'%Y-%m-%d')"
           for i in 1 2 3 4 5; do
@@ -132,9 +166,11 @@ jobs:
           done
 
       - name: Wait for GitHub Pages to update
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         run: sleep 60
 
       - name: Send Telegram summary
+        if: (steps.cal.outputs.holiday != 'true' || inputs.force == true)
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

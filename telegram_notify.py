@@ -355,9 +355,10 @@ def send_telegram(text, parse_mode="Markdown", chat_id=None):
     payload = {
         "chat_id": chat_id or TELEGRAM_CHAT_ID,
         "text": text,
-        "parse_mode": parse_mode,
         "disable_web_page_preview": True,
     }
+    if parse_mode:
+        payload["parse_mode"] = parse_mode
     try:
         r = requests.post(url, json=payload, timeout=15)
         if r.status_code == 200:
@@ -446,7 +447,7 @@ def main():
     # Suggestions awaiting Simon's OK: private chat only, never the public channel
     try:
         import suggestions
-        suggestions.send_private(lambda text, chat: send_telegram(text, chat_id=chat))
+        suggestions.send_private(lambda text, chat: send_telegram(text, parse_mode=None, chat_id=chat))
     except Exception as e:
         print(f"  (suggestions skipped: {e})")
 

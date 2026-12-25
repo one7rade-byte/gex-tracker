@@ -372,6 +372,11 @@ def main():
             head += f" Fear is still high ({stress_why}), so a retest is likely; that's not a reason for a second buy unless the switch level breaks."
         elif confirmed:
             head += f" {n_conf}/5 confirmations are in, so the bounce has support."
+    elif signal == "OVERSOLD_PANIC" and not buy:
+        # S1: fear at an extreme is never a de-risk call (a fired dip alert still says buy)
+        action, tone = "FEAR EXTREME: FOLLOW THE DIP PLAN", "amber"
+        head = ("RSI under 30 and VIX 30+. Not a time to de-risk. Follow the dip plan in small steps; more downside is possible."
+                + (f" The buy zone opens at {lad['tiers'][0]['price']:.2f} (-8% from the high)." if lad else ""))
     elif stress:
         action, tone = "NO RUSH", "amber"
         head = (f"Fear is high ({stress_why}). Not a sell signal: hold, but don't add in size yet."

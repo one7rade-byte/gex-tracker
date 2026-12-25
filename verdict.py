@@ -97,6 +97,13 @@ def decide(date, signal, lad, bf, stress, stress_why, confirmed, n_conf, n_total
                 ("yield-curve caution is on", caution),
                 (f"oil {oil.lower()}", oil in ("ALERT", "WATCH")),
                 (f"rates {rate.lower()}", rate in ("RATE SHOCK", "RATE WATCH", "RATE PRESSURE"))) if on) + "."
+    elif signal == "OVERSOLD_PANIC" and not (zone_open and deep):
+        # S1: fear at an extreme is never a de-risk call (never exit into a drop)
+        strong = False
+        call, tone = "HOLD: FOLLOW THE DIP PLAN", "amber"
+        line = ("Fear at an extreme (RSI under 30, VIX 30+). Not a time to de-risk. "
+                "Follow the dip plan in small steps; more downside is possible"
+                + (f"; the next buy comes at a dip alert, {nxt}" if nxt else "") + ".")
     elif (regime_bad or oil_rate_hot or (stress and not zone_open)) and not (zone_open and deep):
         strong = False
         call, tone = "DE-RISK: NO NEW BUYS", "red" if (regime_bad or rate == "RATE SHOCK") else "amber"
@@ -147,7 +154,7 @@ def decide(date, signal, lad, bf, stress, stress_why, confirmed, n_conf, n_total
                     "text": ("Fired today at a dip low" if fired else
                              "Setup only, no alert" + (f": {held_back}" if held_back else "") if setup else
                              "No buy setup today")})
-    reasons.append({"label": "Regime", "tone": "red" if regime_bad else "amber" if signal == "CAUTION" else "gray",
+    reasons.append({"label": "Regime", "tone": "red" if regime_bad else "amber" if signal in ("CAUTION", "OVERSOLD_PANIC") else "gray",
                     "text": (signal.replace("_", " ").title() or "n/a")
                     + (" (shown as Setup: not at a dip low)" if signal in ("STRONG_BUY", "BUY_WATCH") and not fired else "")})
     reasons.append({"label": "Fear and credit", "tone": "red" if stress else "gray",

@@ -6,7 +6,10 @@
   "why": "Live: DEFENSIVE fired at the Nov 20 low (SPY +6% in 20 days). It breaks your 'never exit into a drop' rule.",
   "evidence": "Since 1995, 13 such episodes: first day median +6.5% over 20 days, 10-11 of 13 up (the two checkers differ by one); but 8 of 13 fell another 6-25% within 60 days, so this means buy small, not all in. The edge is the oversold panic itself, whatever the label.",
   "checked": "Recomputed independently (match); audit: holds, reported by episode",
-  "status": "awaiting_ok"
+  "status": "done",
+  "done": "2026-12-25",
+  "approved_by": "Simon (2026-12-25)",
+  "change": "Regime now says OVERSOLD PANIC (follow the dip plan, buy small) instead of CAUTION/DEFENSIVE when RSI < 30 and VIX >= 30. Only Nov 20 would have changed in the live log."
  },
  {
   "id": "S2",
@@ -15,15 +18,40 @@
   "why": "Live: the raw label said buy on 15 days in the Oct 15-Nov 18 selloff at 1-6% below the high; every one was followed by a 5-10% drop.",
   "evidence": "One live episode only (15 days). The dip filter, frozen since Dec 13, would have held 14 of the 15 back; its record before Dec 13 is a backfill, so it is not proven live yet.",
   "checked": "Recomputed independently (match); audit: holds, but 1 episode, and the filter has no live record",
-  "status": "awaiting_ok"
+  "status": "done",
+  "done": "2026-12-25",
+  "approved_by": "Simon (2026-12-25)",
+  "change": "Telegram already leads with the dip filter. The email cannot yet: it is sent before the day's signal is computed (see S4)."
  },
  {
   "id": "S3",
   "added": "2026-12-25",
   "title": "Fix the daily logger's data errors before they feed more signals",
   "why": "The signals and backtests read these logs.",
-  "evidence": "17 days where the logged SPY price is off by 0.5-4.8% (placeholders such as 624.00 on Apr 1 vs a real 655.24); 4 market holidays logged with stale data; logged RSI on Apr 16-30 reads 80-98 vs about 67-73 from closes; Mar 31 and May 13/15/20 missing.",
-  "checked": "Found by the independent recompute; audit agrees",
-  "status": "awaiting_ok"
+  "evidence": "17 days where the logged SPY price is off by 0.5-4.8% (placeholders such as 624.00 on Apr 1 vs a real 655.24); 4 market holidays logged with stale data; Mar 31 and May 13/15/20 missing.",
+  "checked": "Recompute + audit + code check. Correction: logged RSI is fine; it uses a simple-average formula, which our first check mistook for an error.",
+  "status": "done",
+  "done": "2026-12-25",
+  "approved_by": "Simon (2026-12-25)",
+  "change": "Daily run now skips NYSE holidays and weekends, and checks the logged SPY price and RSI against real closes every day (data_quality.json). Logged history is not edited."
+ },
+ {
+  "id": "S4",
+  "added": "2026-12-25",
+  "title": "Send the daily email after the signal and dip filter run, not before",
+  "why": "The email reads yesterday's regime row, so it runs a day behind the signal it reports.",
+  "evidence": "gex_daily.yml sends the email inside the first step, before Regime Analyzer and the dip filter.",
+  "checked": "Code read only",
+  "status": "todo"
+ },
+ {
+  "id": "S5",
+  "added": "2026-12-25",
+  "title": "Fix the RSI the logger writes: it does not match RSI from closes",
+  "why": "RSI feeds the buy signal.",
+  "evidence": "2026-12-11 logged 57.3 vs 36.8 from closes; Apr 16-30 logged 80-98 vs about 67-73.",
+  "checked": "Independent recompute + data_quality.py",
+  "status": "declined",
+  "note": "Withdrawn 2026-12-25: logged RSI matches its own (simple-average) formula on every day. Switching formula would shift every RSI threshold."
  }
 ]
