@@ -3,8 +3,8 @@ quarterly_signal_review.py
 ──────────────────────────
 Hindsight review of the dashboard's daily buy calls. Run once a quarter.
 
-It grades every logged day (regime_log.csv regime_signal, SPY close from
-gex_log.csv) against what SPY actually did next, and lists:
+It grades every logged trading day (regime_log.csv regime_signal; SPY
+closes from flow_history.csv) against what SPY actually did next, and lists:
   - right buys   : buy call on a day that turned out to be a buy opportunity
   - early buys   : buy call followed by a further drop of 5%+ within 20 days
   - missed buys  : a buy opportunity the system did NOT call a buy
@@ -17,7 +17,13 @@ Definitions (fixed, so quarters are comparable):
                     close from 10 days before to 20 days after, AND SPY is
                     3%+ higher 20 trading days later. Breakouts near the
                     high are not counted: the plan buys dips.
-  buy call        : regime_signal STRONG_BUY or BUY_WATCH
+  buy call        : regime_signal STRONG_BUY or BUY_WATCH. Graded at any
+                    depth: "right" if it closed within 2% of the window low
+                    and SPY was 3%+ higher 20 days later, "early" if a 5%+
+                    drop followed. Only missed buys require the 3% dip.
+  live / backfill : rows before LIVE_FROM were backfilled; counts are
+                    reported separately and by episode (same verdict within
+                    10 trading days = one episode).
 
 It never edits the logged signals. The verdicts go to signal_review.csv
 (one row per graded day, rewritten each run) and signal_review_summary.json,
@@ -34,6 +40,10 @@ import sys
 from collections import Counter, defaultdict
 
 BUY = {"STRONG_BUY", "BUY_WATCH"}
+# regime_log rows before this date were backfilled, not called live (live logging
+# started 2026-08-18). buy_alerts.json was first built on 2026-12-13, so every
+# dip alert before then is a backfill of today's frozen filter, not a live call.
+LIVE_FROM, ALERTS_LIVE_FROM = "2026-08-18", "2026-12-13"
 DERISK = {"CAUTION", "DEFENSIVE", "CRISIS"}
 H, PRE, NEAR, PAYOFF, EARLY_DROP, DIP = 20, 10, 0.02, 0.03, -0.05, -0.03
 
@@ -69,7 +79,7 @@ def main():
     for i, d in enumerate(days):
         sig = reg[d]["regime_signal"]
         row = {
-            "date": d, "quarter": quarter(d), "signal": sig,
+            "date": d, "quarter": quarter(d), "signal": sig, "live": d >= LIVE_FROM,
             "gex_label": gex[d].get("signal", ""),
             "spy": px[i], "from_high_pct": round(dd252[d] * 100, 1) if d in dd252 else None,
             "rsi": num(gex[d].get("spy_rsi_14")), "vix": num(gex[d].get("vix")),
@@ -84,9 +94,11 @@ def main():
         lo = min(px[max(0, i - PRE): i + H + 1])
         drop = min(px[i: i + H + 1]) / px[i] - 1
         dip = row["from_high_pct"] is not None and row["from_high_pct"] <= DIP * 100
-        opp = dip and px[i] / lo - 1 <= NEAR and fwd >= PAYOFF
+        at_low = px[i] / lo - 1 <= NEAR and fwd >= PAYOFF
+        opp = dip and at_low
         if sig in BUY:
-            v = "right buy" if opp else "early buy" if drop <= EARLY_DROP else "buy, ok"
+            # graded the same way at any depth, so shallow calls can score right as well as early
+            v = "right buy" if at_low else "early buy" if drop <= EARLY_DROP else "buy, ok"
         elif sig in DERISK:
             v = "wrong de-risk" if (px[i] / lo - 1 <= 0.03 and fwd >= PAYOFF) else "de-risk, ok"
         else:
@@ -111,7 +123,7 @@ def main():
             lo = min(px[max(0, i - PRE): i + H + 1])
             drop = min(px[i: i + H + 1]) / px[i] - 1
             v = "right buy" if (px[i] / lo - 1 <= NEAR and fwd >= PAYOFF) else "early buy" if drop <= EARLY_DROP else "buy, ok"
-            alerts.append({"date": a["date"], "kind": a.get("kind"), "verdict": v,
+            alerts.append({"date": a["date"], "kind": a.get("kind"), "verdict": v, "live": a["date"] >= ALERTS_LIVE_FROM,
                            "fwd20_pct": round(fwd * 100, 1), "drop_after_pct": round(drop * 100, 1)})
     except FileNotFoundError:
         pass
@@ -123,6 +135,22 @@ def main():
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
+
+    def episodes(dates):
+        k, last, pos = 0, None, {d: j for j, d in enumerate(days)}
+        for d in dates:
+            if last is None or pos[d] - pos[last] > 10:
+                k += 1
+            last = d
+        return k
+
+    def tally(sub):
+        out = {}
+        for v in ("right buy", "early buy", "missed buy", "wrong de-risk", "buy, ok", "hold, ok", "de-risk, ok"):
+            ds = [r["date"] for r in sub if r["verdict"] == v]
+            if ds:
+                out[v] = {"days": len(ds), "episodes": episodes(ds)}
+        return out
 
     by_q = defaultdict(Counter)
     for r in rows:
@@ -152,20 +180,23 @@ def main():
         "buy_calls": len(calls),
         "buy_call_precision_pct": round(100 * sum(r["verdict"] == "right buy" for r in calls) / len(calls)) if calls else None,
         "by_quarter": {q: dict(c) for q, c in sorted(by_q.items())},
+        "live_from": LIVE_FROM,
+        "live": tally([r for r in graded if r["live"]]),
+        "backfilled": tally([r for r in graded if not r["live"]]),
         "profiles": {v: feat(v) for v in ("right buy", "missed buy", "early buy", "wrong de-risk", "buy, ok", "hold, ok")},
         "gex_log_spot_mismatch_days": bad_spot,
         "dip_alerts": alerts,
         # Shown in the dashboard's Full History table as a "Looking back" tag
-        "marks": {r["date"]: {"verdict": r["verdict"], "fwd20_pct": r["fwd20_pct"], "drop_after_pct": r["drop_after_pct"]}
+        "marks": {r["date"]: {"verdict": r["verdict"], "signal": r["signal"], "live": r["live"], "fwd20_pct": r["fwd20_pct"], "drop_after_pct": r["drop_after_pct"]}
                   for r in graded if r["verdict"] in ("right buy", "early buy", "missed buy", "wrong de-risk")},
         "dip_alerts_count": dict(Counter(a["verdict"] for a in alerts)),
-        "caveat": "Hindsight labels on a short live history; one market path. Use to find patterns worth testing, not as proof.",
+        "caveat": "Hindsight labels on a short live history; one market path. Count episodes, not days: neighbouring days are one decision. Grades use the after-close label and close; the 2pm label/price shown live can differ (11 label changes seen Oct-Dec 2026). Use to find patterns worth testing, not as proof.",
     }
     with open("signal_review_summary.json", "w") as fh:
         json.dump(summary, fh, indent=1)
 
     want = sys.argv[1] if len(sys.argv) > 1 else None
-    print(json.dumps({k: summary[k] for k in ("graded_days", "pending_days", "opportunities", "opportunity_days", "opportunities_caught_by_regime_label_pct", "opportunities_caught_by_dip_alert_pct", "buy_calls", "buy_call_precision_pct", "dip_alerts_count")}, indent=1))
+    print(json.dumps({k: summary[k] for k in ("live", "backfilled", "graded_days", "pending_days", "opportunities", "opportunity_days", "opportunities_caught_by_regime_label_pct", "opportunities_caught_by_dip_alert_pct", "buy_calls", "buy_call_precision_pct", "dip_alerts_count")}, indent=1))
     for v in ("missed buy", "early buy", "wrong de-risk", "right buy"):
         lst = [r for r in graded if r["verdict"] == v and (not want or r["date"] >= want)]
         print(f"\n{v} ({len(lst)}):")

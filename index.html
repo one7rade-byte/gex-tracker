@@ -1762,11 +1762,12 @@ function buildUI(data){
     let lbTag='';
     const mk=((window.SIG_REVIEW||{}).marks||{})[e.d];
     if(mk){
-      const tip=(mk.fwd20_pct!=null?'SPY '+(mk.fwd20_pct>=0?'+':'')+mk.fwd20_pct+'% 20 days later':'')+(mk.drop_after_pct!=null?', lowest '+mk.drop_after_pct+'%':'');
-      const t=mk.verdict==='right buy'?['b-sbuy','Looking back: right buy']:
-              mk.verdict==='early buy'?['ba','Looking back: early']:
+      const nm=String(mk.signal||'').replace(/_/g,' ').toLowerCase();
+      const tip='Hindsight review: regime said '+nm+'. SPY '+(mk.fwd20_pct>=0?'+':'')+mk.fwd20_pct+'% 20 trading days later, lowest '+mk.drop_after_pct+'%. '+(mk.live?'Live call.':'Backfilled, not a live call.')+' One market path: neighbouring days are one decision.';
+      const t=mk.verdict==='right buy'?['b-sbuy','Looking back: '+nm+' was right']:
+              mk.verdict==='early buy'?['ba','Looking back: '+nm+' was early']:
               mk.verdict==='missed buy'?['bb','Looking back: missed buy']:
-              ['bb','Looking back: was a buy'];
+              ['bb','Looking back: '+nm+' was at a low'];
       lbTag=' <span class="badge '+t[0]+'" title="'+qaEsc(tip)+'">'+t[1]+'</span>';
     }
     const gC=e.g<0?'#A32D2D':e.g<3?'#BA7517':'#3B6D11',vC=e.v<=17?'#3B6D11':e.v<=19?'#BA7517':'#A32D2D';
