@@ -7,36 +7,38 @@
   ],
   "early_buy": "buy call followed by a -5% or worse drop within 20 days"
  },
- "graded_days": 168,
+ "graded_days": 164,
  "pending_days": 20,
  "first_day": "2026-03-30",
  "last_day": "2026-12-24",
- "opportunities": 3,
+ "opportunities": 4,
  "opportunity_days": [
   "2026-03-30",
+  "2026-06-10",
   "2026-07-29",
   "2026-11-20"
  ],
- "opportunities_caught_by_regime_label_pct": 33,
+ "opportunities_caught_by_regime_label_pct": 50,
  "opportunities_caught_by_dip_alert_pct": 100,
  "buy_calls": 56,
- "buy_call_precision_pct": 2,
+ "buy_call_precision_pct": 4,
  "by_quarter": {
   "2026-Q1": {
    "wrong de-risk": 1
   },
   "2026-Q2": {
-   "hold, ok": 50,
-   "buy, ok": 10
+   "hold, ok": 49,
+   "buy, ok": 9,
+   "right buy": 1
   },
   "2026-Q3": {
-   "hold, ok": 39,
+   "hold, ok": 37,
    "buy, ok": 26,
    "right buy": 1
   },
   "2026-Q4": {
    "buy, ok": 4,
-   "hold, ok": 21,
+   "hold, ok": 20,
    "early buy": 15,
    "wrong de-risk": 1,
    "pending": 20
@@ -44,15 +46,15 @@
  },
  "profiles": {
   "right buy": {
-   "n": 1,
-   "from_high_pct_median": -4.0,
-   "rsi_median": 30.7,
-   "vix_median": 20.7,
-   "net_gex_b_median": -22.8,
-   "composite_median": 5.0,
-   "fwd20_pct_median": 5.0,
+   "n": 2,
+   "from_high_pct_median": -4.2,
+   "rsi_median": 34.0,
+   "vix_median": 21.4,
+   "net_gex_b_median": -20.8,
+   "composite_median": 4.9,
+   "fwd20_pct_median": 4.5,
    "signals": {
-    "STRONG_BUY": 1
+    "STRONG_BUY": 2
    }
   },
   "missed buy": {
@@ -72,7 +74,7 @@
    "vix_median": 19.5,
    "net_gex_b_median": -14.5,
    "composite_median": 4.5,
-   "fwd20_pct_median": -4.7,
+   "fwd20_pct_median": -3.4,
    "signals": {
     "BUY_WATCH": 6,
     "STRONG_BUY": 9
@@ -85,36 +87,36 @@
    "vix_median": 30.6,
    "net_gex_b_median": -8.3,
    "composite_median": -2.1,
-   "fwd20_pct_median": 9.0,
+   "fwd20_pct_median": 9.3,
    "signals": {
     "CAUTION": 1,
     "DEFENSIVE": 1
    }
   },
   "buy, ok": {
-   "n": 40,
+   "n": 39,
    "from_high_pct_median": -2.1,
-   "rsi_median": 45.5,
+   "rsi_median": 45.7,
    "vix_median": 17.2,
-   "net_gex_b_median": -10.9,
+   "net_gex_b_median": -10.3,
    "composite_median": 6.2,
-   "fwd20_pct_median": 1.4,
+   "fwd20_pct_median": 1.3,
    "signals": {
-    "STRONG_BUY": 13,
+    "STRONG_BUY": 12,
     "BUY_WATCH": 27
    }
   },
   "hold, ok": {
-   "n": 110,
+   "n": 106,
    "from_high_pct_median": -0.7,
-   "rsi_median": 61.5,
+   "rsi_median": 61.6,
    "vix_median": 16.7,
-   "net_gex_b_median": 2.7,
+   "net_gex_b_median": 3.0,
    "composite_median": 8.0,
-   "fwd20_pct_median": 0.3,
+   "fwd20_pct_median": 0.2,
    "signals": {
-    "STRONG_HOLD": 91,
-    "HOLD": 19
+    "STRONG_HOLD": 90,
+    "HOLD": 16
    }
   }
  },
@@ -148,8 +150,8 @@
   {
    "date": "2026-06-10",
    "kind": "regime",
-   "verdict": "buy, ok",
-   "fwd20_pct": 2.8,
+   "verdict": "right buy",
+   "fwd20_pct": 4.1,
    "drop_after_pct": 0.0
   },
   {
@@ -170,14 +172,14 @@
    "date": "2026-11-02",
    "kind": "regime",
    "verdict": "early buy",
-   "fwd20_pct": -2.6,
+   "fwd20_pct": -1.7,
    "drop_after_pct": -8.3
   },
   {
    "date": "2026-11-20",
    "kind": "panic",
    "verdict": "right buy",
-   "fwd20_pct": 5.4,
+   "fwd20_pct": 6.0,
    "drop_after_pct": -0.2
   }
  ],
@@ -185,6 +187,11 @@
   "2026-03-30": {
    "verdict": "wrong de-risk",
    "fwd20_pct": 12.6,
+   "drop_after_pct": 0.0
+  },
+  "2026-06-10": {
+   "verdict": "right buy",
+   "fwd20_pct": 4.1,
    "drop_after_pct": 0.0
   },
   "2026-07-29": {
@@ -214,27 +221,27 @@
   },
   "2026-10-30": {
    "verdict": "early buy",
-   "fwd20_pct": -3.6,
+   "fwd20_pct": -3.0,
    "drop_after_pct": -8.7
   },
   "2026-11-02": {
    "verdict": "early buy",
-   "fwd20_pct": -2.6,
+   "fwd20_pct": -1.7,
    "drop_after_pct": -8.3
   },
   "2026-11-03": {
    "verdict": "early buy",
-   "fwd20_pct": -2.0,
+   "fwd20_pct": -2.1,
    "drop_after_pct": -8.6
   },
   "2026-11-05": {
    "verdict": "early buy",
-   "fwd20_pct": 0.8,
+   "fwd20_pct": -0.7,
    "drop_after_pct": -5.9
   },
   "2026-11-06": {
    "verdict": "early buy",
-   "fwd20_pct": -1.0,
+   "fwd20_pct": -1.9,
    "drop_after_pct": -6.2
   },
   "2026-11-10": {
@@ -244,38 +251,38 @@
   },
   "2026-11-12": {
    "verdict": "early buy",
-   "fwd20_pct": -7.1,
+   "fwd20_pct": -6.8,
    "drop_after_pct": -8.9
   },
   "2026-11-13": {
    "verdict": "early buy",
-   "fwd20_pct": -6.5,
+   "fwd20_pct": -7.5,
    "drop_after_pct": -8.6
   },
   "2026-11-16": {
    "verdict": "early buy",
-   "fwd20_pct": -5.7,
-   "drop_after_pct": -6.8
+   "fwd20_pct": -6.9,
+   "drop_after_pct": -6.9
   },
   "2026-11-17": {
    "verdict": "early buy",
-   "fwd20_pct": -6.0,
+   "fwd20_pct": -5.0,
    "drop_after_pct": -6.0
   },
   "2026-11-18": {
    "verdict": "early buy",
-   "fwd20_pct": -4.7,
+   "fwd20_pct": -1.5,
    "drop_after_pct": -5.7
   },
   "2026-11-20": {
    "verdict": "wrong de-risk",
-   "fwd20_pct": 5.4,
+   "fwd20_pct": 6.0,
    "drop_after_pct": -0.2
   }
  },
  "dip_alerts_count": {
-  "right buy": 3,
-  "buy, ok": 2,
+  "right buy": 4,
+  "buy, ok": 1,
   "early buy": 1
  },
  "caveat": "Hindsight labels on a short live history; one market path. Use to find patterns worth testing, not as proof."

@@ -57,10 +57,12 @@ def main():
     reg = {r["date"]: r for r in csv.DictReader(open("regime_log.csv"))}
     # Grade on flow_history.csv closes: gex_log spot_price has backfilled
     # placeholder values on some early days (e.g. 624.00 on 2026-04-01 vs a
-    # real close of 655.24). Fall back to gex_log only where no close exists.
+    # real close of 655.24).
     close = dict(fh)
-    days = sorted(d for d in gex if d in reg and (close.get(d) or num(gex[d]["spot_price"])))
-    px = [close.get(d) or num(gex[d]["spot_price"]) for d in days]
+    # Only real trading days: market-holiday rows in the logs (e.g. 2026-06-19,
+    # 07-03, 09-07, 11-26) repeat the prior day and would shift the windows.
+    days = sorted(d for d in gex if d in reg and close.get(d))
+    px = [close[d] for d in days]
     bad_spot = [d for d in days if close.get(d) and num(gex[d]["spot_price"]) and abs(num(gex[d]["spot_price"]) / close[d] - 1) > 0.005]
     n = len(days)
     rows = []
