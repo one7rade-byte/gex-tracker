@@ -1,0 +1,193 @@
+{
+ "data": "1999-03-10 to 2026-12-23",
+ "entries": [
+  "2000-04-12",
+  "2018-12-21",
+  "2020-03-12",
+  "2022-01-27",
+  "2025-04-04",
+  "2026-11-20"
+ ],
+ "rules": {
+  "hold": {
+   "per_entry": {
+    "2000-04-12": {
+     "end_value": 1.17,
+     "worst_drop_pct": -99.9,
+     "exit": null
+    },
+    "2018-12-21": {
+     "end_value": 20.94,
+     "worst_drop_pct": -81.0,
+     "exit": null
+    },
+    "2020-03-12": {
+     "end_value": 14.96,
+     "worst_drop_pct": -81.0,
+     "exit": null
+    },
+    "2022-01-27": {
+     "end_value": 3.22,
+     "worst_drop_pct": -73.9,
+     "exit": null
+    },
+    "2025-04-04": {
+     "end_value": 3.03,
+     "worst_drop_pct": -51.5,
+     "exit": null
+    },
+    "2026-11-20": {
+     "end_value": 1.32,
+     "worst_drop_pct": -19.7,
+     "exit": null
+    }
+   },
+   "total_end_value": 44.64,
+   "worst_drop_pct": -99.9
+  },
+  "ath": {
+   "per_entry": {
+    "2000-04-12": {
+     "end_value": 0.2,
+     "worst_drop_pct": -99.9,
+     "exit": "2016-09-06"
+    },
+    "2018-12-21": {
+     "end_value": 7.06,
+     "worst_drop_pct": -35.6,
+     "exit": "2019-04-17"
+    },
+    "2020-03-12": {
+     "end_value": 5.76,
+     "worst_drop_pct": -36.1,
+     "exit": "2020-06-05"
+    },
+    "2022-01-27": {
+     "end_value": 1.85,
+     "worst_drop_pct": -73.9,
+     "exit": "2023-12-15"
+    },
+    "2025-04-04": {
+     "end_value": 2.44,
+     "worst_drop_pct": -20.7,
+     "exit": "2025-06-24"
+    },
+    "2026-11-20": {
+     "end_value": 1.32,
+     "worst_drop_pct": -19.7,
+     "exit": null
+    }
+   },
+   "total_end_value": 18.63,
+   "worst_drop_pct": -99.9
+  },
+  "ath_m5": {
+   "per_entry": {
+    "2000-04-12": {
+     "end_value": 0.21,
+     "worst_drop_pct": -99.9,
+     "exit": "2015-07-16"
+    },
+    "2018-12-21": {
+     "end_value": 6.44,
+     "worst_drop_pct": -35.6,
+     "exit": "2019-03-15"
+    },
+    "2020-03-12": {
+     "end_value": 5.2,
+     "worst_drop_pct": -36.1,
+     "exit": "2020-05-11"
+    },
+    "2022-01-27": {
+     "end_value": 1.74,
+     "worst_drop_pct": -73.9,
+     "exit": "2023-07-18"
+    },
+    "2025-04-04": {
+     "end_value": 2.24,
+     "worst_drop_pct": -20.7,
+     "exit": "2025-05-13"
+    },
+    "2026-11-20": {
+     "end_value": 1.32,
+     "worst_drop_pct": -19.7,
+     "exit": null
+    }
+   },
+   "total_end_value": 17.15,
+   "worst_drop_pct": -99.9
+  },
+  "double": {
+   "per_entry": {
+    "2000-04-12": {
+     "end_value": 1.17,
+     "worst_drop_pct": -99.9,
+     "exit": null
+    },
+    "2018-12-21": {
+     "end_value": 7.3,
+     "worst_drop_pct": -35.6,
+     "exit": "2019-04-23"
+    },
+    "2020-03-12": {
+     "end_value": 5.76,
+     "worst_drop_pct": -36.1,
+     "exit": "2020-06-05"
+    },
+    "2022-01-27": {
+     "end_value": 2.73,
+     "worst_drop_pct": -73.9,
+     "exit": "2024-07-10"
+    },
+    "2025-04-04": {
+     "end_value": 2.49,
+     "worst_drop_pct": -20.7,
+     "exit": "2025-06-26"
+    },
+    "2026-11-20": {
+     "end_value": 1.32,
+     "worst_drop_pct": -19.7,
+     "exit": null
+    }
+   },
+   "total_end_value": 20.77,
+   "worst_drop_pct": -99.9
+  },
+  "12m": {
+   "per_entry": {
+    "2000-04-12": {
+     "end_value": 0.5,
+     "worst_drop_pct": -98.5,
+     "exit": "2001-04-12"
+    },
+    "2018-12-21": {
+     "end_value": 8.51,
+     "worst_drop_pct": -35.6,
+     "exit": "2019-12-23"
+    },
+    "2020-03-12": {
+     "end_value": 8.57,
+     "worst_drop_pct": -36.1,
+     "exit": "2021-03-12"
+    },
+    "2022-01-27": {
+     "end_value": 1.04,
+     "worst_drop_pct": -73.9,
+     "exit": "2023-01-30"
+    },
+    "2025-04-04": {
+     "end_value": 2.87,
+     "worst_drop_pct": -35.0,
+     "exit": "2026-04-08"
+    },
+    "2026-11-20": {
+     "end_value": 1.32,
+     "worst_drop_pct": -19.7,
+     "exit": null
+    }
+   },
+   "total_end_value": 22.81,
+   "worst_drop_pct": -98.5
+  }
+ }
+}
