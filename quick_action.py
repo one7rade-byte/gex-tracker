@@ -477,6 +477,12 @@ def main():
             txt = (f"STOP ADDING: QQQ closed 10% below the {tq['entry_date']} entry on {tq['guard_hit']}, the pattern of the 2000 and 2022 bear markets. "
                    f"No more leveraged buys; any further buys go to the SPY plan")
             tone_ = "red"
+        if tq["status"] != "NOT YET":
+            # 2026-12-25 rotation study (two independent checks): no exit rule showed a reliable
+            # edge; position size is the real risk control. Status only, no rotate signal.
+            txt += (f". QQQ {(tq['qqq_last'] / tq['entry_qqq'] - 1) * 100:+.1f}% since the entry"
+                    + ". Keep TQQQ a small slice: a 3x fund bought at -20% in 2000 lost almost everything."
+                    + " If you rotate gains back to the index, do it in the Roth (no tax)")
         reasons.append({"label": "TQQQ", "text": txt, "tone": tone_})
     if lad:
         reasons.insert(1, {"label": "From high", "text": f"SPY {lad['drawdown_pct']:+.1f}% vs {lad['ath']:.2f} ({lad['ath_date']})",
