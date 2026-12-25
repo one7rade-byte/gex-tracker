@@ -1,10 +1,10 @@
 {
- "date": "2026-12-23",
- "score": -0.87,
- "percentile": 10.9,
- "score_20d_change": 0.04,
+ "date": "2026-12-24",
+ "score": -0.85,
+ "percentile": 11.4,
+ "score_20d_change": 0.07,
  "state": "RISK-OFF FLOWS",
- "spy_vs_high_pct": -5.7,
+ "spy_vs_high_pct": -5.0,
  "risk_on_trigger_today": false,
  "last_risk_on_trigger": null,
  "pairs": [
@@ -13,72 +13,72 @@
    "name": "EM vs US",
    "toward": "US stocks",
    "risk_on": false,
-   "rel_60d_pct": -12.1,
-   "detail": "emerging markets lagged US stocks by 12.1% over 60 days",
-   "z": -2.2
-  },
-  {
-   "key": "credit_vs_treasury",
-   "name": "Junk vs Treasuries",
-   "toward": "Treasuries",
-   "risk_on": false,
-   "rel_60d_pct": -2.91,
-   "detail": "junk bonds lagged Treasuries by 2.9% over 60 days",
-   "z": -1.51
+   "rel_60d_pct": -11.91,
+   "detail": "emerging markets lagged US stocks by 11.9% over 60 days",
+   "z": -2.16
   },
   {
    "key": "cyclical_vs_defens",
    "name": "Cyclicals vs defensives",
    "toward": "defensive sectors",
    "risk_on": false,
-   "rel_60d_pct": -13.32,
-   "detail": "cyclicals/tech lagged defensive sectors by 13.3% over 60 days",
-   "z": -1.46
+   "rel_60d_pct": -14.89,
+   "detail": "cyclicals/tech lagged defensive sectors by 14.9% over 60 days",
+   "z": -1.61
+  },
+  {
+   "key": "credit_vs_treasury",
+   "name": "Junk vs Treasuries",
+   "toward": "Treasuries",
+   "risk_on": false,
+   "rel_60d_pct": -2.64,
+   "detail": "junk bonds lagged Treasuries by 2.6% over 60 days",
+   "z": -1.36
   },
   {
    "key": "stocks_vs_bonds",
    "name": "Stocks vs bonds",
    "toward": "bonds",
    "risk_on": false,
-   "rel_60d_pct": -5.89,
-   "detail": "stocks lagged bonds by 5.9% over 60 days",
-   "z": -1.45
+   "rel_60d_pct": -5.24,
+   "detail": "stocks lagged bonds by 5.2% over 60 days",
+   "z": -1.35
   },
   {
    "key": "dollar_inverted",
    "name": "Dollar",
    "toward": "the dollar",
    "risk_on": false,
-   "rel_60d_pct": -3.36,
-   "detail": "dollar +3.5% over 60 days",
-   "z": -0.99
+   "rel_60d_pct": -3.07,
+   "detail": "dollar +3.2% over 60 days",
+   "z": -0.91
   },
   {
    "key": "copper_vs_gold",
    "name": "Copper vs gold",
    "toward": "gold",
    "risk_on": false,
-   "rel_60d_pct": -3.37,
-   "detail": "copper lagged gold by 3.4% over 60 days",
-   "z": -0.25
+   "rel_60d_pct": -3.49,
+   "detail": "copper lagged gold by 3.5% over 60 days",
+   "z": -0.26
   },
   {
    "key": "small_vs_large",
    "name": "Small vs large caps",
    "toward": "large caps",
    "risk_on": false,
-   "rel_60d_pct": -0.51,
-   "detail": "small caps lagged large caps by 0.5% over 60 days",
-   "z": 0.03
+   "rel_60d_pct": -0.61,
+   "detail": "small caps lagged large caps by 0.6% over 60 days",
+   "z": 0.01
   },
   {
    "key": "stocks_vs_gold",
    "name": "Stocks vs gold",
    "toward": "stocks",
    "risk_on": true,
-   "rel_60d_pct": 11.07,
-   "detail": "stocks beat gold by 11.1% over 60 days",
-   "z": 0.86
+   "rel_60d_pct": 11.19,
+   "detail": "stocks beat gold by 11.2% over 60 days",
+   "z": 0.87
   }
  ],
  "history_for_this_quintile": {
