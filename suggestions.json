@@ -1,0 +1,29 @@
+[
+ {
+  "id": "S1",
+  "added": "2026-12-25",
+  "title": "Don't call DEFENSIVE when SPY is deeply oversold in a panic (RSI under 30 and VIX 30+); show 'oversold panic: buy plan applies' instead",
+  "why": "Live: DEFENSIVE fired at the Nov 20 low (SPY +6% in 20 days). It breaks your 'never exit into a drop' rule.",
+  "evidence": "Since 1995, 13 such episodes: first day median +6.5% over 20 days, 10-11 of 13 up (the two checkers differ by one); but 8 of 13 fell another 6-25% within 60 days, so this means buy small, not all in. The edge is the oversold panic itself, whatever the label.",
+  "checked": "Recomputed independently (match); audit: holds, reported by episode",
+  "status": "awaiting_ok"
+ },
+ {
+  "id": "S2",
+  "added": "2026-12-25",
+  "title": "Use the dip filter's call as the headline buy signal in email and Telegram, not the raw STRONG BUY / BUY WATCH label",
+  "why": "Live: the raw label said buy on 15 days in the Oct 15-Nov 18 selloff at 1-6% below the high; every one was followed by a 5-10% drop.",
+  "evidence": "One live episode only (15 days). The dip filter, frozen since Dec 13, would have held 14 of the 15 back; its record before Dec 13 is a backfill, so it is not proven live yet.",
+  "checked": "Recomputed independently (match); audit: holds, but 1 episode, and the filter has no live record",
+  "status": "awaiting_ok"
+ },
+ {
+  "id": "S3",
+  "added": "2026-12-25",
+  "title": "Fix the daily logger's data errors before they feed more signals",
+  "why": "The signals and backtests read these logs.",
+  "evidence": "17 days where the logged SPY price is off by 0.5-4.8% (placeholders such as 624.00 on Apr 1 vs a real 655.24); 4 market holidays logged with stale data; logged RSI on Apr 16-30 reads 80-98 vs about 67-73 from closes; Mar 31 and May 13/15/20 missing.",
+  "checked": "Found by the independent recompute; audit agrees",
+  "status": "awaiting_ok"
+ }
+]

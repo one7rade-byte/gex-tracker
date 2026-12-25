@@ -341,10 +341,10 @@ _{brief}_"""
 
 # ── Send to Telegram ──────────────────────────────────────────────────────────
 
-def send_telegram(text, parse_mode="Markdown"):
+def send_telegram(text, parse_mode="Markdown", chat_id=None):
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     payload = {
-        "chat_id": TELEGRAM_CHAT_ID,
+        "chat_id": chat_id or TELEGRAM_CHAT_ID,
         "text": text,
         "parse_mode": parse_mode,
         "disable_web_page_preview": True,
@@ -433,6 +433,13 @@ def main():
     # Send deep analysis as second message
     deep_msg = build_deep_analysis(gex, regime)
     send_telegram(deep_msg)
+
+    # Suggestions awaiting Simon's OK: private chat only, never the public channel
+    try:
+        import suggestions
+        suggestions.send_private(lambda text, chat: send_telegram(text, chat_id=chat))
+    except Exception as e:
+        print(f"  (suggestions skipped: {e})")
 
     print("  ✅ Done")
 
