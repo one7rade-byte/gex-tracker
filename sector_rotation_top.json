@@ -1,177 +1,177 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "benchmark": "SPY",
   "rs_window_days": 21,
   "momentum_lag_days": 5,
   "note": "LEADING/IMPROVING = money flowing TOWARD (outperforming SPY and gaining, or still lagging but starting to gain). WEAKENING/LAGGING = money flowing AWAY FROM. Ranked by rs_momentum, most inflow-like first.",
   "ranked": [
     {
-      "ticker": "XLK",
-      "label": "Technology",
-      "quadrant": "LEADING",
-      "rs_now": 105.14,
-      "rs_momentum": 7.35,
-      "return_21d": 11.95
+      "ticker": "XLE",
+      "label": "Energy",
+      "quadrant": "IMPROVING",
+      "rs_now": 99.72,
+      "rs_momentum": 5.38,
+      "return_21d": 2.7
     },
     {
       "ticker": "BTC-USD",
       "label": "Bitcoin",
       "quadrant": "IMPROVING",
-      "rs_now": 71.12,
-      "rs_momentum": 1.59,
-      "return_21d": -27.33
-    },
-    {
-      "ticker": "EEM",
-      "label": "Emerging Market Equities",
-      "quadrant": "IMPROVING",
-      "rs_now": 99.33,
-      "rs_momentum": 0.8,
-      "return_21d": 5.76
+      "rs_now": 75.51,
+      "rs_momentum": 3.42,
+      "return_21d": -23.22
     },
     {
       "ticker": "XLC",
       "label": "Communication Services",
       "quadrant": "LEADING",
-      "rs_now": 109.5,
-      "rs_momentum": 0.63,
-      "return_21d": 16.59
+      "rs_now": 109.73,
+      "rs_momentum": 2.21,
+      "return_21d": 13.0
     },
     {
-      "ticker": "XLE",
-      "label": "Energy",
-      "quadrant": "LAGGING",
-      "rs_now": 95.52,
-      "rs_momentum": -0.54,
-      "return_21d": 1.7
+      "ticker": "GLD",
+      "label": "Gold",
+      "quadrant": "IMPROVING",
+      "rs_now": 99.19,
+      "rs_momentum": 1.18,
+      "return_21d": 2.15
     },
     {
       "ticker": "XLI",
       "label": "Industrials",
-      "quadrant": "WEAKENING",
-      "rs_now": 101.25,
-      "rs_momentum": -2.08,
-      "return_21d": 7.8
+      "quadrant": "LEADING",
+      "rs_now": 101.94,
+      "rs_momentum": 0.78,
+      "return_21d": 4.98
+    },
+    {
+      "ticker": "XLK",
+      "label": "Technology",
+      "quadrant": "LEADING",
+      "rs_now": 103.57,
+      "rs_momentum": 0.34,
+      "return_21d": 6.66
     },
     {
       "ticker": "XLF",
       "label": "Financials",
-      "quadrant": "LAGGING",
-      "rs_now": 95.56,
-      "rs_momentum": -3.04,
-      "return_21d": 1.74
-    },
-    {
-      "ticker": "IWM",
-      "label": "Small Caps (Russell 2000)",
-      "quadrant": "LAGGING",
-      "rs_now": 97.64,
-      "rs_momentum": -3.64,
-      "return_21d": 3.96
+      "quadrant": "IMPROVING",
+      "rs_now": 97.08,
+      "rs_momentum": 0.27,
+      "return_21d": -0.02
     },
     {
       "ticker": "XLB",
       "label": "Materials",
       "quadrant": "LAGGING",
-      "rs_now": 95.81,
-      "rs_momentum": -4.88,
-      "return_21d": 2.01
+      "rs_now": 96.25,
+      "rs_momentum": -0.85,
+      "return_21d": -0.88
     },
     {
       "ticker": "XLY",
       "label": "Consumer Discretionary",
       "quadrant": "LAGGING",
-      "rs_now": 98.88,
-      "rs_momentum": -4.91,
-      "return_21d": 5.27
+      "rs_now": 98.17,
+      "rs_momentum": -2.17,
+      "return_21d": 1.1
     },
     {
       "ticker": "XLV",
       "label": "Healthcare",
       "quadrant": "LAGGING",
-      "rs_now": 95.26,
-      "rs_momentum": -6.78,
-      "return_21d": 1.42
-    },
-    {
-      "ticker": "GLD",
-      "label": "Gold",
-      "quadrant": "LAGGING",
-      "rs_now": 96.38,
-      "rs_momentum": -8.15,
-      "return_21d": 2.61
+      "rs_now": 95.4,
+      "rs_momentum": -2.36,
+      "return_21d": -1.75
     },
     {
       "ticker": "XLRE",
       "label": "Real Estate",
-      "quadrant": "LAGGING",
-      "rs_now": 98.75,
-      "rs_momentum": -8.69,
-      "return_21d": 5.13
+      "quadrant": "WEAKENING",
+      "rs_now": 100.92,
+      "rs_momentum": -2.38,
+      "return_21d": 3.93
     },
     {
       "ticker": "XLU",
       "label": "Utilities",
       "quadrant": "LAGGING",
-      "rs_now": 95.38,
-      "rs_momentum": -8.83,
-      "return_21d": 1.55
+      "rs_now": 97.75,
+      "rs_momentum": -2.46,
+      "return_21d": 0.67
+    },
+    {
+      "ticker": "EEM",
+      "label": "Emerging Market Equities",
+      "quadrant": "LAGGING",
+      "rs_now": 97.82,
+      "rs_momentum": -2.73,
+      "return_21d": 0.74
+    },
+    {
+      "ticker": "IWM",
+      "label": "Small Caps (Russell 2000)",
+      "quadrant": "LAGGING",
+      "rs_now": 97.44,
+      "rs_momentum": -2.85,
+      "return_21d": 0.35
     },
     {
       "ticker": "XLP",
       "label": "Consumer Staples",
       "quadrant": "LAGGING",
-      "rs_now": 91.75,
-      "rs_momentum": -12.52,
-      "return_21d": -2.31
+      "rs_now": 94.07,
+      "rs_momentum": -3.95,
+      "return_21d": -3.12
     },
     {
       "ticker": "HYG",
       "label": "High-Yield Credit",
       "quadrant": "LAGGING",
-      "rs_now": 93.76,
-      "rs_momentum": -14.55,
-      "return_21d": -0.17
+      "rs_now": 97.03,
+      "rs_momentum": -4.33,
+      "return_21d": -0.08
     },
     {
       "ticker": "UUP",
       "label": "US Dollar Index",
       "quadrant": "LAGGING",
-      "rs_now": 94.34,
-      "rs_momentum": -18.04,
-      "return_21d": 0.44
+      "rs_now": 97.27,
+      "rs_momentum": -7.34,
+      "return_21d": 0.17
     },
     {
       "ticker": "TLT",
       "label": "Long-Term US Treasuries (20yr+)",
       "quadrant": "LAGGING",
-      "rs_now": 92.12,
-      "rs_momentum": -21.5,
-      "return_21d": -1.92
+      "rs_now": 94.93,
+      "rs_momentum": -8.23,
+      "return_21d": -2.23
     }
   ],
   "by_quadrant": {
     "LEADING": [
-      "XLK",
-      "XLC"
+      "XLC",
+      "XLI",
+      "XLK"
     ],
     "IMPROVING": [
+      "XLE",
       "BTC-USD",
-      "EEM"
+      "GLD",
+      "XLF"
     ],
     "WEAKENING": [
-      "XLI"
+      "XLRE"
     ],
     "LAGGING": [
-      "XLE",
-      "XLF",
-      "IWM",
       "XLB",
       "XLY",
       "XLV",
-      "GLD",
-      "XLRE",
       "XLU",
+      "EEM",
+      "IWM",
       "XLP",
       "HYG",
       "UUP",
