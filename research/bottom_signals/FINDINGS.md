@@ -1,5 +1,7 @@
 # Bottom signals and the Ackman fingerprint: findings (run 2026-12-18)
 
+> **Independent audit 2026-12-25: conclusions do NOT hold.** Capitulation day fails its own bar once the open episode closes (its low is 2026-12-15, 16 sessions after the 11-20 fire, so near-low becomes 3/8 = 38%); fails 2000-2010 (near-low 17%) and 2000-2026 (31%); passes in only 7 of 72 nearby threshold settings; and against an episode-weighted baseline (60d median about +10.2%) it clears nothing. The Ackman fingerprint only shows his dates were near lows (all 16 episode lows sit in the bottom 21% for RSI). Status: rejected. Nothing promoted.
+
 Data: SPY, VIX, VIX3M, HYG, IEF daily from Yahoo (2007 to 2026-12-18, about 5,000 days); SqueezeMetrics DIX and GEX (3,933 days, 2011-05 to 2026-12-18). Drawdown = SPY 8%+ below its 252-day closing high. Since 2011: 570 drawdown days in 17 episodes (16 closed, the current one open). Script: `bottom_signals_study.py`; log: `decision_log.tsv`; raw numbers: `results.json`.
 
 Caveats that apply to everything below: 16 closed episodes is a small sample; signals are measured at the signal-day close (acting at the next open would be slightly worse); Ackman's dates come from a fan video, are unverified and hand-picked (the misses would not be in a viral chart). No second-model review yet.
@@ -27,7 +29,7 @@ Baseline (buy on any drawdown day): 60-day median +6.7%, near-low rate 13%, medi
 
 | Signal | Fires (episodes) | Lows caught | Near-low | 60d median | Further drop, median / worst | Verdict |
 |---|---|---|---|---|---|---|
-| Capitulation day (vol >=2x, down >=2%) | 8 (6) | 3/16 | 43% | +11.3% | -1.7% / -24.6% | PASS (narrow) |
+| Capitulation day (vol >=2x, down >=2%) | 8 (6) | 3/16 | 43% | +11.3% | -1.7% / -24.6% | PASS (narrow); REJECTED on audit |
 | Panic reversal (gap down >=2%, close top 30%, vol >=1.5x) | 6 (5) | 3/16 | 50% | +9.0% | -2.5% / -24.3% | fail: 5 episodes, needs 6 |
 | Any 2 signals in 3 days | 35 (12) | 9/16 | 29% | +9.9% | -1.7% / -24.3% | fail: near-low |
 | Credit not confirming | 16 (8) | 6/16 | 38% | +7.3% | -2.6% / -16.2% | fail: 60d, near-low |
@@ -41,4 +43,4 @@ Baseline (buy on any drawdown day): 60-day median +6.7%, near-low rate 13%, medi
 - Dark-pool buying (DIX) is early: it shows up throughout drops, not at the turn.
 
 ## Status
-Nothing is promoted. Capitulation day is a candidate for the rule-change gate (playbooks/rule-change-gate.md), Simon's call, after a second-model review.
+Rejected after the independent audit (see the top). Nothing promoted. If revisited: compare against one random drawdown day per episode, test next-open entry, test "first day below -8%" as its own rule, and commit input data hashes so the run can be reproduced.
