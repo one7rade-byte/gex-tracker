@@ -1,5 +1,11 @@
 # Idea Backlog (top = next)
 
+## PRIORITY — beat SPY (added 2026-12-25, Simon: grow the portfolio faster than SPY with good risk)
+- B1. TQQQ sleeve rebalance: hold a target slice (try 20/33/50%); when gains push it past a trim point (e.g. 1.5x the target), sell back to target into the index; compare with holding and with QQQ/SPY only. Real TQQQ costs; Roth vs taxable; 2000 and 2010 starts; leave-one-cycle-out.
+- B2. Best TQQQ sleeve size for a worst drawdown Simon can live with (e.g. no worse than SPY's 2022 -25% plus 10 points).
+- B3. Individual stocks (Mag 7): bank gains back into the index after a recovery vs holding. Needs per-stock daily history (fetch via workflow_dispatch). Survivorship bias: compare within the group.
+- B4. Index core: SPY vs QQQ vs a SPY/QQQ mix as the base, with the current dip plan on top.
+
 ## PRIORITY — signal accuracy (added 2026-11-05 by Simon's request)
 Context: on 2026-11-05 SPY fell 4.4% to 734.40, yet regime_signal said only BUY_WATCH. STRONG_BUY had fired
 Oct 30–Nov 3 at 751–755, which is now underwater (the first live loss after 13/13). Root cause: STRONG_BUY requires
