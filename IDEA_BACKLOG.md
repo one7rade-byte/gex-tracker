@@ -1,8 +1,9 @@
 # Idea Backlog (top = next)
 
 ## PRIORITY — beat SPY (added 2026-12-25, Simon: grow the portfolio faster than SPY with good risk)
-- B1. TQQQ sleeve rebalance: hold a target slice (try 20/33/50%); when gains push it past a trim point (e.g. 1.5x the target), sell back to target into the index; compare with holding and with QQQ/SPY only. Real TQQQ costs; Roth vs taxable; 2000 and 2010 starts; leave-one-cycle-out.
+- B1. [TESTED 2026-12-26 — REJECTED, see WEEKLY_RESEARCH_LOG.md, research/tqqq_sleeve/] One-way trim of a TQQQ sleeve back to target. 2010 real w33: trim 1.5x 49.1x/-54.1% vs hold 93.6x/-77.9% vs QQQ 15.6x/-35.6% vs SPY 6.85x/-34.1%; DD saving rests on single trades (skip the 2013 trim = hold); 1999 edge = 1 trade; trim beat hold in 2/17 rolling decades. No trim rule.
 - B2. Best TQQQ sleeve size for a worst drawdown Simon can live with (e.g. no worse than SPY's 2022 -25% plus 10 points).
+    (2026-12-26, from B1) Include annual two-way rebalance to target as the sizing mechanism to test: at the same w it beat one-way trim on both end value and DD at 7/8 weights (2010 paths), beat hold in 12/17 rolling decades, but next-day vs same-close differs up to 15% and through 2000-02 it averages down to -94%. Use research/tqqq_sleeve/sleeve_rebalance_study.py (frontier section has w=5..50%). Every w33 config falls 87-97% in 2000-02: the livable-DD bar will likely force a small sleeve.
 - B3. Individual stocks (Mag 7): bank gains back into the index after a recovery vs holding. Needs per-stock daily history (fetch via workflow_dispatch). Survivorship bias: compare within the group.
 - B4. Index core: SPY vs QQQ vs a SPY/QQQ mix as the base, with the current dip plan on top.
 

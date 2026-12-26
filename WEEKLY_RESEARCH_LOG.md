@@ -1,5 +1,66 @@
 # Weekly Research Log
 
+## 2026-12-26 — B1: trim a TQQQ sleeve back to its target when gains push it past a trim point, vs holding
+
+**VERDICT: REJECTED (no one-way trim rule). No signal change, no PR, nothing for suggestions.json.** Trimming gives up return in bull runs. The drawdown it saves comes from one or two individual trades, not from the rule. From 1999 its whole edge is one sale (1999-12-20). Annual two-way rebalancing looked better than trimming at the same weight. It is folded into B2 as a hypothesis, not a finding.
+
+**Data and method** (`research/tqqq_sleeve/`: `sleeve_rebalance_study.py`, `DEFINITIONS.md`, `results.json`, `FINDINGS.md`):
+- QQQ/SPY closes come from flow_history.csv (price only, 1999-03-10..2026-12-24).
+- **Real TQQQ closes** come from TradingView (new file `tqqq_tradingview.csv`, 2010-02-11+, split-adjusted). Yahoo, Stooq and FRED all returned 403 from the sandbox.
+- Simulated TQQQ = 3×QQQ − (0.95% fee + 2×3-month T-bill)/252. Since 2010 the sim ends at 201.7x vs 252.0x real (37.0% vs 38.8% CAGR). It runs about 2-3%/yr low in 2010-16 because it has no dividends, and within about ±1%/yr from 2023. Pre-2010 it is probably slightly optimistic (no swap spread).
+- Rules: hold; trim at m×w back to w (m 1.25/1.5/1.75/2.0); two-way band 1.5; annual rebalance. Weights w 20/33/50% (5-50% on the frontier). Core QQQ or SPY. Execution same-close and next-day.
+- Taxable: FIFO lots, 35% short-term (<252 sessions) / 15% long-term, loss bank, liquidated at the end.
+- Starts 1999-03-10, 2000-01-03, 2010-02-11. Plus 17 rolling 10-year windows.
+
+**Results** (QQQ core, w=33%, same close; end multiple / max DD):
+
+| Start | hold | trim 1.5x | annual 2-way | QQQ | SPY |
+|---|---|---|---|---|---|
+| 2010-02-11 real TQQQ | 93.59 / −77.9% | 49.07 / −54.1% (4 trims: 2013-05, 2014-11, 2018-01, 2021-02) | 55.99 / −51.3% | 15.59 / −35.6% | 6.85 / −34.1% |
+| 1999-03-10 sim | 9.36 / −93.1% | 12.24 / −90.1% (1 trim, 1999-12-20) | 28.02 / −94.0% | 13.33 / −83.0% | 5.73 / −56.5% |
+| 2000-01-03 sim | 4.91 / −89.3% | = hold (never fires) | 10.16 / −94.0% | 7.19 / −83.0% | 5.09 / −56.5% |
+
+- **After tax**, 2010 real w33: hold 79.70x, trim 39.58x (checker 38.96x; tax-sizing detail), QQQ 13.40x, SPY 5.97x.
+- **SPY core**, 2010 real w33: hold 87.7x / −79.2%, trim 30.0x / −48.2%, annual 37.1x / −47.7%.
+- **Trim point sensitivity** (2010 real w33): 1.25x 44.1/−53.0, 1.5x 49.1/−54.1, 1.75x 57.6/−51.0, 2.0x 61.6/−54.5. Over m 1.2-2.5 the drawdown runs −52% to −67%, not monotonic in m. From 1999: m 1.4→11.5x, 1.5→12.2, 1.6→13.2, 1.8→15.0, ≥1.9→9.4 (no sale).
+- **Leave-one-trade-out** (2010 real; a skipped trim re-arms only after the sleeve falls back to target): skip 2013 → 93.6/−77.9 (= hold); skip 2014 → 69.0/−74.6; skip 2018 → 55.2/−69.3; skip 2021 → 49.1/−62.1. The drawdown control depends on each trade.
+- **Rolling 10-year** (sim, w33): trim > hold in 2 windows (2003, 2013), < hold in 8 (2008-12, 2014-16), equal in 7 (never fired, 2000-02 and 2004-07). Annual > hold in 12/17; it loses for the 2000 and 2009-12 starts. These windows overlap: about 2.7 independent decades.
+- **Same-close vs next-day:** trims on the 2010 path differ by <0.5%, 1999 QQQ core by up to 5%, 1999 SPY core by 11-12%. Band differs by up to 29% and annual by up to 15%.
+- **Episodes:** 1 trim before 2010, 4 after, all on one 27-year history. The 1999 and 2000 paths share 97% of their days, and the 2010 real and 2010 sim paths are the same dates.
+
+**Failure cases.**
+- 2000-02: every w33 configuration fell 87-97%, and trim never fired from a 2000-01 start.
+- 2009-12 starts: trim cost 27-42% of hold's end value. It sold TQQQ early in the bull run.
+- 2013 start is the one real win: the trim came before the 2015-16 and 2018 drops.
+
+**Checker verdicts.**
+- (1) **Recompute** (own code from DEFINITIONS.md only): every pre-tax number matched exactly (hold 93.588, trim 49.069, annual 55.988, band 59.748; trade dates identical; rolling table identical). After-tax trim 38.958 vs my 39.58 (tax sizing ambiguity; hold 79.700 matches).
+- (2) **Method audit:** no look-ahead and tax bookkeeping correct. It found two problems:
+  - My first leave-one-out test was degenerate: it only delayed the trade. Fixed; the numbers above are the fixed version.
+  - My "hold is dominated in 29/32 configs" claim was a grid artefact. It is 9/32 when the dominating config must be at the same w and actually trade, and 8 of those 9 are the single 1999 trade.
+  - It also flagged a few suspicious 2000 QQQ prints (2000-01-07 +12.4% vs XLK +1.7%) that add noise to the sim dot-com path.
+  - **Recommended REJECTED.**
+
+**Through Simon's rules:** trimming at 1.5x is "bank gains into the index". It sounds prudent, but in this history it mostly sold TQQQ during long bull runs. It didn't reliably protect the next drop either: whether it helped depended on which trims happened to come before which crashes. The thing that actually controls risk is how big the sleeve is to begin with. At 33%, a 2000-style bust takes the whole portfolio down 87-97% whatever the rule. That is B2's question. Never exiting into a drop is unaffected: these trims all sell into strength.
+
+**Live check** (signal_performance_log.csv exits through 12-24; event tracking_log through 12-24; SPY close 12-24 740.11):
+- **STRONG_BUY 20d n=23, 56.5%, +0.03, worst −6.41 (unchanged since 12-15).** 10d n=25, 56.0% / +0.61. 5d n=27, 66.7% / +0.79; new entry 12-16 5d **+5.51%**.
+- To 12-24, the four December STRONG_BUYs are all up: 12-04 +1.54%, 12-07 +2.75%, 12-14 +5.97%, 12-16 +6.32%. The first one resolves 20d on ~2027-01-05.
+- BUY_WATCH 20d n=33 63.6% / −0.18. HOLD 20d n=19 42.1% / −0.53.
+- The 12-10 CAUTION is 10d +5.31%. The 12-15 HOLD (688.89, the drawdown low) is 5d +5.81%. The labels called the low wrong-way, but this is one cluster.
+- Regime 12-22..12-24 HOLD, composite 2.7 → 5.1; SPY 740.11 is back above its 200-day MA (737.04).
+- Event 2026-11-05: STABILIZING 6/6. Ledger: H/I (RSI<30, 690.43) **+7.20%** (max DD −0.22%); A/G trigger close +0.78%; confirmation entries B/C/F −1.71%, D/E −2.57%. Seven weeks in, the early and deep entries still beat the confirmation entries.
+- signal_review_summary: 4 buy opportunities since 2026-03-30 (03-30, 06-10, 07-29, 11-20); the regime label caught 50%.
+- **Buy plan:** Buy 1 (−8%) filled in November. The second-leg Buy 2 condition (5% under the first RSI<30 close 690.43 → 655.9) never came; the low was 688.57 on 12-15. Buy 3 (5 closes above the 50-day) is pending.
+- **No contradiction against a live rule.** The 12-14/12-16 RSI<40 fires keep supporting PR #9.
+
+**Caveats:**
+- All prices are price only. Real TQQQ against a price-only core tilts toward hold by about 0.7%/yr; the sim path gives the same ordering.
+- There is one market history.
+- Annual two-way rebalance was not the question tested, so its result is not a finding.
+- The tax rates are assumptions (35/15).
+- The agent-knowledge repo (AGENTS.md, playbooks, lessons) could not be read: this scheduled task's GitHub access covers only gex-tracker. I followed rule 9 (two checkers) from the task prompt.
+
 ## 2026-12-23 — P8e: whale-flow vetoes (V_OR / V_QC / V_RC / V_C) on RSI<40 STRONG_BUY fires, re-tested with the proxy extended through 2026-12-23
 
 **VERDICT: REJECTED as vetoes (all four fail the pre-set bar). No signal change, no PR.** V_OR and V_C reverse in at least one era. V_RC is too rare to test (2 proxy days ever, both 2026-10). V_QC is the only one that looks good, and it looks good only in 2018+: there, the fires it would have blocked lost. But it reverses in 2010-17, and everything it added since the 12-02 test comes from the Oct-Nov 2026 fires that V_QC was designed to catch. It stays a **live-log hypothesis**. It has had zero out-of-sample fires since it was defined (12-04..12-22 STRONG_BUYs were all V_QC-off).
