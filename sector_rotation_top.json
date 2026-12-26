@@ -1,177 +1,177 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "benchmark": "SPY",
   "rs_window_days": 21,
   "momentum_lag_days": 5,
   "note": "LEADING/IMPROVING = money flowing TOWARD (outperforming SPY and gaining, or still lagging but starting to gain). WEAKENING/LAGGING = money flowing AWAY FROM. Ranked by rs_momentum, most inflow-like first.",
   "ranked": [
     {
-      "ticker": "XLK",
-      "label": "Technology",
-      "quadrant": "LEADING",
-      "rs_now": 104.66,
-      "rs_momentum": 6.86,
-      "return_21d": 10.56
-    },
-    {
       "ticker": "BTC-USD",
       "label": "Bitcoin",
       "quadrant": "IMPROVING",
-      "rs_now": 71.12,
-      "rs_momentum": 1.59,
-      "return_21d": -27.33
-    },
-    {
-      "ticker": "EEM",
-      "label": "Emerging Market Equities",
-      "quadrant": "IMPROVING",
-      "rs_now": 99.67,
-      "rs_momentum": 1.14,
-      "return_21d": 5.29
-    },
-    {
-      "ticker": "XLC",
-      "label": "Communication Services",
-      "quadrant": "LEADING",
-      "rs_now": 109.99,
-      "rs_momentum": 1.12,
-      "return_21d": 16.2
+      "rs_now": 79.94,
+      "rs_momentum": 9.67,
+      "return_21d": -17.67
     },
     {
       "ticker": "XLE",
       "label": "Energy",
       "quadrant": "IMPROVING",
-      "rs_now": 96.13,
-      "rs_momentum": 0.07,
-      "return_21d": 1.55
+      "rs_now": 99.72,
+      "rs_momentum": 5.38,
+      "return_21d": 2.7
+    },
+    {
+      "ticker": "XLC",
+      "label": "Communication Services",
+      "quadrant": "LEADING",
+      "rs_now": 109.73,
+      "rs_momentum": 2.21,
+      "return_21d": 13.0
+    },
+    {
+      "ticker": "GLD",
+      "label": "Gold",
+      "quadrant": "IMPROVING",
+      "rs_now": 99.19,
+      "rs_momentum": 1.18,
+      "return_21d": 2.15
     },
     {
       "ticker": "XLI",
       "label": "Industrials",
-      "quadrant": "WEAKENING",
-      "rs_now": 100.76,
-      "rs_momentum": -2.57,
-      "return_21d": 6.44
+      "quadrant": "LEADING",
+      "rs_now": 101.94,
+      "rs_momentum": 0.78,
+      "return_21d": 4.98
+    },
+    {
+      "ticker": "XLK",
+      "label": "Technology",
+      "quadrant": "LEADING",
+      "rs_now": 103.57,
+      "rs_momentum": 0.34,
+      "return_21d": 6.66
     },
     {
       "ticker": "XLF",
       "label": "Financials",
-      "quadrant": "LAGGING",
-      "rs_now": 95.84,
-      "rs_momentum": -2.75,
-      "return_21d": 1.25
-    },
-    {
-      "ticker": "IWM",
-      "label": "Small Caps (Russell 2000)",
-      "quadrant": "LAGGING",
-      "rs_now": 97.97,
-      "rs_momentum": -3.31,
-      "return_21d": 3.5
-    },
-    {
-      "ticker": "XLY",
-      "label": "Consumer Discretionary",
-      "quadrant": "LAGGING",
-      "rs_now": 99.39,
-      "rs_momentum": -4.39,
-      "return_21d": 5.0
+      "quadrant": "IMPROVING",
+      "rs_now": 97.08,
+      "rs_momentum": 0.27,
+      "return_21d": -0.02
     },
     {
       "ticker": "XLB",
       "label": "Materials",
       "quadrant": "LAGGING",
-      "rs_now": 95.74,
-      "rs_momentum": -4.94,
-      "return_21d": 1.14
+      "rs_now": 96.25,
+      "rs_momentum": -0.85,
+      "return_21d": -0.88
+    },
+    {
+      "ticker": "XLY",
+      "label": "Consumer Discretionary",
+      "quadrant": "LAGGING",
+      "rs_now": 98.17,
+      "rs_momentum": -2.17,
+      "return_21d": 1.1
     },
     {
       "ticker": "XLV",
       "label": "Healthcare",
       "quadrant": "LAGGING",
-      "rs_now": 95.36,
-      "rs_momentum": -6.68,
-      "return_21d": 0.73
+      "rs_now": 95.4,
+      "rs_momentum": -2.36,
+      "return_21d": -1.75
     },
     {
-      "ticker": "GLD",
-      "label": "Gold",
-      "quadrant": "LAGGING",
-      "rs_now": 96.66,
-      "rs_momentum": -7.87,
-      "return_21d": 2.11
+      "ticker": "XLRE",
+      "label": "Real Estate",
+      "quadrant": "WEAKENING",
+      "rs_now": 100.92,
+      "rs_momentum": -2.38,
+      "return_21d": 3.93
     },
     {
       "ticker": "XLU",
       "label": "Utilities",
       "quadrant": "LAGGING",
-      "rs_now": 95.55,
-      "rs_momentum": -8.66,
-      "return_21d": 0.94
+      "rs_now": 97.75,
+      "rs_momentum": -2.46,
+      "return_21d": 0.67
     },
     {
-      "ticker": "XLRE",
-      "label": "Real Estate",
+      "ticker": "EEM",
+      "label": "Emerging Market Equities",
       "quadrant": "LAGGING",
-      "rs_now": 98.63,
-      "rs_momentum": -8.8,
-      "return_21d": 4.19
+      "rs_now": 97.82,
+      "rs_momentum": -2.73,
+      "return_21d": 0.74
+    },
+    {
+      "ticker": "IWM",
+      "label": "Small Caps (Russell 2000)",
+      "quadrant": "LAGGING",
+      "rs_now": 97.44,
+      "rs_momentum": -2.85,
+      "return_21d": 0.35
     },
     {
       "ticker": "XLP",
       "label": "Consumer Staples",
       "quadrant": "LAGGING",
-      "rs_now": 92.05,
-      "rs_momentum": -12.23,
-      "return_21d": -2.76
+      "rs_now": 94.07,
+      "rs_momentum": -3.95,
+      "return_21d": -3.12
     },
     {
       "ticker": "HYG",
       "label": "High-Yield Credit",
       "quadrant": "LAGGING",
-      "rs_now": 94.4,
-      "rs_momentum": -13.91,
-      "return_21d": -0.28
+      "rs_now": 97.03,
+      "rs_momentum": -4.33,
+      "return_21d": -0.08
     },
     {
       "ticker": "UUP",
       "label": "US Dollar Index",
       "quadrant": "LAGGING",
-      "rs_now": 94.85,
-      "rs_momentum": -17.52,
-      "return_21d": 0.2
+      "rs_now": 97.27,
+      "rs_momentum": -7.34,
+      "return_21d": 0.17
     },
     {
       "ticker": "TLT",
       "label": "Long-Term US Treasuries (20yr+)",
       "quadrant": "LAGGING",
-      "rs_now": 92.84,
-      "rs_momentum": -20.79,
-      "return_21d": -1.93
+      "rs_now": 94.93,
+      "rs_momentum": -8.23,
+      "return_21d": -2.23
     }
   ],
   "by_quadrant": {
     "LEADING": [
-      "XLK",
-      "XLC"
+      "XLC",
+      "XLI",
+      "XLK"
     ],
     "IMPROVING": [
       "BTC-USD",
-      "EEM",
-      "XLE"
+      "XLE",
+      "GLD",
+      "XLF"
     ],
     "WEAKENING": [
-      "XLI"
+      "XLRE"
     ],
     "LAGGING": [
-      "XLF",
-      "IWM",
-      "XLY",
       "XLB",
+      "XLY",
       "XLV",
-      "GLD",
       "XLU",
-      "XLRE",
+      "EEM",
+      "IWM",
       "XLP",
       "HYG",
       "UUP",

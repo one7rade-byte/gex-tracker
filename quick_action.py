@@ -372,6 +372,11 @@ def main():
             head += f" Fear is still high ({stress_why}), so a retest is likely; that's not a reason for a second buy unless the switch level breaks."
         elif confirmed:
             head += f" {n_conf}/5 confirmations are in, so the bounce has support."
+    elif signal == "OVERSOLD_PANIC" and not buy:
+        # S1: fear at an extreme is never a de-risk call (a fired dip alert still says buy)
+        action, tone = "FEAR EXTREME: FOLLOW THE DIP PLAN", "amber"
+        head = ("RSI under 30 and VIX 30+. Not a time to de-risk. Follow the dip plan in small steps; more downside is possible."
+                + (f" The buy zone opens at {lad['tiers'][0]['price']:.2f} (-8% from the high)." if lad else ""))
     elif stress:
         action, tone = "NO RUSH", "amber"
         head = (f"Fear is high ({stress_why}). Not a sell signal: hold, but don't add in size yet."
@@ -399,7 +404,7 @@ def main():
     fear_txt = f"VIX {vix:.1f}, " + (f"backwardation day {backw}" if backw else term or "n/a")
     reasons = [
         {"label": "Signal", "text": signal.replace("_", " ").title() or "n/a",
-         "tone": "green" if buy else "red" if signal in ("DEFENSIVE", "CRISIS") else "amber" if signal == "CAUTION" else "blue"},
+         "tone": "green" if buy else "red" if signal in ("DEFENSIVE", "CRISIS") else "amber" if signal in ("CAUTION", "OVERSOLD_PANIC") else "blue"},
         {"label": "Big money", "text": flow[0] if flow else "flow data not available yet",
          "tone": flow[1] if flow else "gray"},
         {"label": "Credit", "text": credit_txt,
@@ -472,6 +477,12 @@ def main():
             txt = (f"STOP ADDING: QQQ closed 10% below the {tq['entry_date']} entry on {tq['guard_hit']}, the pattern of the 2000 and 2022 bear markets. "
                    f"No more leveraged buys; any further buys go to the SPY plan")
             tone_ = "red"
+        if tq["status"] != "NOT YET":
+            # 2026-12-25 rotation study (two independent checks): no exit rule showed a reliable
+            # edge; position size is the real risk control. Status only, no rotate signal.
+            txt += (f". QQQ {(tq['qqq_last'] / tq['entry_qqq'] - 1) * 100:+.1f}% since the entry"
+                    + ". Keep TQQQ a small slice: a 3x fund bought at -20% in 2000 lost almost everything."
+                    + " If you rotate gains back to the index, do it in the Roth (no tax)")
         reasons.append({"label": "TQQQ", "text": txt, "tone": tone_})
     if lad:
         reasons.insert(1, {"label": "From high", "text": f"SPY {lad['drawdown_pct']:+.1f}% vs {lad['ath']:.2f} ({lad['ath_date']})",

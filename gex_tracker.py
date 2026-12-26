@@ -888,6 +888,13 @@ def main():
     except Exception as e:
         print(f"  Black swan check: {e}")
 
+    # Suggestions awaiting Simon's OK (private email only; suggestions.py)
+    try:
+        import suggestions
+        summary += suggestions.email_section()
+    except Exception as e:
+        print(f"  Suggestions: {e}")
+
     send_email(subject, summary)
     print("Done.")
 

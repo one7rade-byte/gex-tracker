@@ -113,6 +113,15 @@ def plain_english_regime(signal, composite, hyg, vix, gex, rsi):
             )
             action = "📌 Action: Hold positions. Reduce size on new trades."
 
+    elif signal == "OVERSOLD_PANIC":
+        headline = "🟠 OVERSOLD PANIC — fear at an extreme"
+        summary = (
+            "The market is deeply oversold and fear is very high. In the past this has "
+            "usually been near a low, though it can drop further first. This is not a "
+            "time to sell."
+        )
+        action = "📌 Action: Don't de-risk. Follow the dip plan in small steps."
+
     elif signal == "DEFENSIVE":
         headline = "🔴 DEFENSIVE — Credit stress detected"
         summary = (
@@ -341,14 +350,15 @@ _{brief}_"""
 
 # ── Send to Telegram ──────────────────────────────────────────────────────────
 
-def send_telegram(text, parse_mode="Markdown"):
+def send_telegram(text, parse_mode="Markdown", chat_id=None):
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     payload = {
-        "chat_id": TELEGRAM_CHAT_ID,
+        "chat_id": chat_id or TELEGRAM_CHAT_ID,
         "text": text,
-        "parse_mode": parse_mode,
         "disable_web_page_preview": True,
     }
+    if parse_mode:
+        payload["parse_mode"] = parse_mode
     try:
         r = requests.post(url, json=payload, timeout=15)
         if r.status_code == 200:
@@ -433,6 +443,13 @@ def main():
     # Send deep analysis as second message
     deep_msg = build_deep_analysis(gex, regime)
     send_telegram(deep_msg)
+
+    # Suggestions awaiting Simon's OK: private chat only, never the public channel
+    try:
+        import suggestions
+        suggestions.send_private(lambda text, chat: send_telegram(text, parse_mode=None, chat_id=chat))
+    except Exception as e:
+        print(f"  (suggestions skipped: {e})")
 
     print("  ✅ Done")
 
