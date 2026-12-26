@@ -51,7 +51,7 @@
 - Regime 12-22..12-24 HOLD, composite 2.7 → 5.1; SPY 740.11 is back above its 200-day MA (737.04).
 - Event 2026-11-05: STABILIZING 6/6. Ledger: H/I (RSI<30, 690.43) **+7.20%** (max DD −0.22%); A/G trigger close +0.78%; confirmation entries B/C/F −1.71%, D/E −2.57%. Seven weeks in, the early and deep entries still beat the confirmation entries.
 - signal_review_summary: 4 buy opportunities since 2026-03-30 (03-30, 06-10, 07-29, 11-20); the regime label caught 50%.
-- **Buy plan:** Buy 1 (−8%) filled in November. The second-leg Buy 2 condition (5% under the first RSI<30 close 690.43 → 655.9) never came; the low was 688.57 on 12-15. Buy 3 (5 closes above the 50-day) is pending.
+- **Buy plan** (quick_action.json ladder, 12-24): Buy 1 (−8%, 716.76) hit 2026-11-19, now +3.27% at 740.23. Buy 2 / deep-drop switch (655.32, 5% under the first oversold close 689.81) not hit; the low was 688.57 on 12-15. Buy 3 (584.32, or 5 closes above the 50-day 738.61) not hit; mode NORMAL. That is one buy in a normal correction, as the plan intends.
 - **No contradiction against a live rule.** The 12-14/12-16 RSI<40 fires keep supporting PR #9.
 
 **Caveats:**
