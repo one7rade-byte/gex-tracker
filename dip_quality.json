@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T23:03:55+00:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T19:03:25+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -8,51 +8,51 @@
   "AAPL": {
    "ticker": "AAPL",
    "status": "no_shock",
-   "date": "2026-12-24",
-   "day_pct": 0.9,
-   "five_day_pct": 5.2
+   "date": "2026-12-28",
+   "day_pct": -0.4,
+   "five_day_pct": 1.9
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
-   "date": "2026-12-24",
-   "day_pct": 1.4,
-   "five_day_pct": 6.2
+   "date": "2026-12-28",
+   "day_pct": -0.4,
+   "five_day_pct": 2.8
   },
   "NVDA": {
    "ticker": "NVDA",
    "status": "no_shock",
-   "date": "2026-12-24",
-   "day_pct": 0.7,
-   "five_day_pct": 2.9
+   "date": "2026-12-28",
+   "day_pct": -1.0,
+   "five_day_pct": -0.6
   },
   "AMZN": {
    "ticker": "AMZN",
    "status": "no_shock",
-   "date": "2026-12-24",
-   "day_pct": 0.4,
-   "five_day_pct": 5.7
+   "date": "2026-12-28",
+   "day_pct": -0.1,
+   "five_day_pct": 3.6
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
-   "date": "2026-12-24",
-   "day_pct": 1.2,
-   "five_day_pct": 4.6
+   "date": "2026-12-28",
+   "day_pct": -0.9,
+   "five_day_pct": 2.8
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
-   "date": "2026-12-24",
-   "day_pct": 0.9,
-   "five_day_pct": 4.7
+   "date": "2026-12-28",
+   "day_pct": -0.8,
+   "five_day_pct": 2.6
   },
   "TSLA": {
    "ticker": "TSLA",
    "status": "no_shock",
-   "date": "2026-12-24",
-   "day_pct": -0.1,
-   "five_day_pct": 4.7
+   "date": "2026-12-28",
+   "day_pct": -2.3,
+   "five_day_pct": -2.2
   }
  },
  "sp500_shocks": [
@@ -60,10 +60,10 @@
    "ticker": "CDNS",
    "status": "shock",
    "shock_date": "2026-12-22",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "drop_pct": -13.9,
    "excess_pct": -13.5,
-   "since_shock_pct": 0.7,
+   "since_shock_pct": -0.5,
    "score": 66,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -92,52 +92,13 @@
    }
   },
   {
-   "ticker": "NKE",
-   "status": "shock",
-   "shock_date": "2026-12-18",
-   "date": "2026-12-24",
-   "drop_pct": -6.6,
-   "excess_pct": -7.8,
-   "since_shock_pct": 4.9,
-   "score": 64,
-   "band": 5,
-   "verdict": "BUYABLE NEWS DIP",
-   "tone": "green",
-   "hist_beat_spy_pct": 54.8,
-   "hist_median_excess_pct": 2.07,
-   "reasons": [
-    {
-     "sign": "+",
-     "text": "Market was also weak, so part of the drop isn't about the company"
-    },
-    {
-     "sign": "+",
-     "text": "Stock was already beaten down before the news (-6% over 60 days, -49% off its high)"
-    }
-   ],
-   "features": {
-    "drop_pct": -6.645,
-    "excess_pct": -7.792,
-    "spy_day_pct": 1.147,
-    "vol_ratio": 2.94,
-    "gap_pct": -2.911,
-    "close_loc": 0.023,
-    "pre60_pct": -5.659,
-    "above_200ma": 0,
-    "off_52w_high_pct": -48.703,
-    "spy_20d_pct": 1.609,
-    "spy_above_200ma": 0,
-    "vix": 17.39
-   }
-  },
-  {
    "ticker": "SN",
    "status": "shock",
    "shock_date": "2026-12-22",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "drop_pct": -6.9,
    "excess_pct": -6.6,
-   "since_shock_pct": 4.3,
+   "since_shock_pct": 5.6,
    "score": 63,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -173,10 +134,10 @@
    "ticker": "HAS",
    "status": "shock",
    "shock_date": "2026-12-21",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "drop_pct": -6.5,
    "excess_pct": -7.1,
-   "since_shock_pct": 2.3,
+   "since_shock_pct": 2.7,
    "score": 60,
    "band": 4,
    "verdict": "LEANS BUYABLE",
@@ -206,45 +167,6 @@
     "spy_20d_pct": 6.041,
     "spy_above_200ma": 0,
     "vix": 17.0
-   }
-  },
-  {
-   "ticker": "MU",
-   "status": "shock",
-   "shock_date": "2026-12-18",
-   "date": "2026-12-24",
-   "drop_pct": -6.2,
-   "excess_pct": -7.4,
-   "since_shock_pct": -5.7,
-   "score": 54,
-   "band": 3,
-   "verdict": "NEUTRAL",
-   "tone": "gray",
-   "hist_beat_spy_pct": 46.1,
-   "hist_median_excess_pct": -1.81,
-   "reasons": [
-    {
-     "sign": "+",
-     "text": "Market was also weak, so part of the drop isn't about the company"
-    },
-    {
-     "sign": "+",
-     "text": "Stock was already beaten down before the news (-20% over 60 days, -29% off its high)"
-    }
-   ],
-   "features": {
-    "drop_pct": -6.215,
-    "excess_pct": -7.363,
-    "spy_day_pct": 1.147,
-    "vol_ratio": 2.032,
-    "gap_pct": -7.203,
-    "close_loc": 0.868,
-    "pre60_pct": -19.785,
-    "above_200ma": 1,
-    "off_52w_high_pct": -29.15,
-    "spy_20d_pct": 1.609,
-    "spy_above_200ma": 0,
-    "vix": 17.39
    }
   }
  ],

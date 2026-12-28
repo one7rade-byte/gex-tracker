@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "rules": {
     "frozen_on": "2026-12-12",
     "lookback_days": 10,
@@ -29,32 +29,32 @@
     "gauges": {
       "ovx": {
         "label": "Oil volatility (OVX) jumping",
-        "move_10d": 0.08000199999999325,
-        "percentile": 59.12698412698413,
+        "move_10d": -2.409999000000006,
+        "percentile": 37.56613756613756,
         "turning": false
       },
       "curve": {
         "label": "Crude curve tightening (front month beating the 12-month strip)",
-        "move_10d": 0.012918966856183545,
-        "percentile": 76.98412698412699,
+        "move_10d": 0.012245683107507066,
+        "percentile": 75.92592592592592,
         "turning": false
       },
       "rbob": {
         "label": "Gasoline futures surging",
-        "move_10d": -0.022675005043373053,
-        "percentile": 35.714285714285715,
+        "move_10d": 0.029919789500488125,
+        "percentile": 69.97354497354497,
         "turning": false
       },
       "xle_qqq": {
         "label": "Money rotating from tech into energy",
-        "move_10d": -0.06649285891532519,
-        "percentile": 10.714285714285714,
+        "move_10d": 0.0001844492683737986,
+        "percentile": 51.19047619047619,
         "turning": false
       },
       "breakeven": {
         "label": "5-year inflation expectations rising",
-        "move_10d": 0.020000000000000018,
-        "percentile": 55.15873015873016,
+        "move_10d": 0.07000000000000028,
+        "percentile": 77.24867724867725,
         "turning": false
       }
     }
@@ -70,86 +70,71 @@
     },
     "y2": 4.85,
     "y10": 5.04,
-    "y2_change_10d_bp": 7.0,
-    "fed_futures_implied": 4.169998000000007
+    "y2_change_10d_bp": 11.0,
+    "fed_futures_implied": 4.349997999999999
   },
-  "derisk": [
-    {
-      "ticker": "NVDA",
-      "flag": "DE-RISK",
-      "signs": 3,
-      "which": [
-        "below_50ma",
-        "below_200ma",
-        "near_call_wall"
-      ],
-      "long_duration": true,
-      "action": "No new adds, smaller size, tighten stops. Trimming is your call."
-    }
-  ],
+  "derisk": [],
   "positioning": {
-    "headline": "Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services. Be Stricter.",
-    "flow_line": "Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services.",
-    "chain_line": "Oil CALM (0 of 5 gauges) -> Rates RATE PRESSURE -> De-risk 1 name(s)",
+    "headline": "Money is moving out of long Treasuries, energy, gold and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 12th pct. Leading: Bitcoin, Energy, Communication Services, Gold. Be Stricter.",
+    "flow_line": "Money is moving out of long Treasuries, energy, gold and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 12th pct. Leading: Bitcoin, Energy, Communication Services, Gold.",
+    "chain_line": "Oil CALM (0 of 5 gauges) -> Rates RATE PRESSURE -> De-risk 0 name(s)",
     "stance": "BE STRICTER: keep the buy plan but smaller size and no early adds.",
-    "derisk_names": [
-      "NVDA"
-    ],
+    "derisk_names": [],
     "top_flows": [
       {
         "pair": "stocks_vs_bonds",
-        "move_20d": 0.0661,
+        "move_20d": 0.0336,
         "toward": "stocks",
         "away_from": "long Treasuries"
       },
       {
         "pair": "energy_vs_tech",
-        "move_20d": -0.0509,
+        "move_20d": -0.0305,
         "toward": "tech",
         "away_from": "energy"
       },
       {
         "pair": "gold_vs_stocks",
-        "move_20d": -0.017,
+        "move_20d": -0.0303,
         "toward": "stocks",
         "away_from": "gold"
       },
       {
         "pair": "junk_vs_treasuries",
-        "move_20d": 0.0127,
+        "move_20d": 0.0063,
         "toward": "junk bonds",
         "away_from": "Treasuries"
       },
       {
         "pair": "dollar",
-        "move_20d": 0.0027,
+        "move_20d": 0.003,
         "toward": "the dollar",
         "away_from": null
       }
     ],
     "sector_leaders": [
-      "Technology",
       "Bitcoin",
-      "Emerging Market Equities",
-      "Communication Services"
+      "Energy",
+      "Communication Services",
+      "Gold",
+      "Industrials",
+      "Technology",
+      "Financials"
     ],
     "sector_laggers": [
-      "Energy",
-      "Industrials",
-      "Financials",
-      "Small Caps (Russell 2000)",
       "Materials",
       "Consumer Discretionary",
       "Healthcare",
-      "Gold",
       "Real Estate",
       "Utilities",
+      "Emerging Market Equities",
+      "Small Caps (Russell 2000)",
       "Consumer Staples",
       "High-Yield Credit",
       "US Dollar Index",
       "Long-Term US Treasuries (20yr+)"
     ],
-    "risk_appetite_percentile": 11.4,
+    "risk_appetite_percentile": 11.9,
     "money_flow_state": "RISK-OFF FLOWS",
     "money_flow_strong_pairs_toward": [
       "US stocks",
@@ -176,12 +161,11 @@
     },
     "oil_alert_to_next_hike": null
   },
-  "generated_at": "2026-12-24T23:01:08+00:00",
+  "generated_at": "2026-12-28T19:01:07+00:00",
   "summary_lines": [
     "Oil shock: CALM (0 of 5)",
-    "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.85%, 7.0bp in 10 days",
-    "Money flow: Money is moving out of long Treasuries, energy and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 11th pct. Leading: Technology, Bitcoin, Emerging Market Equities, Communication Services.",
-    "Stance: BE STRICTER: keep the buy plan but smaller size and no early adds.",
-    "Plateau list: NVDA (DE-RISK, 3 signs)"
+    "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.85%, 11.0bp in 10 days",
+    "Money flow: Money is moving out of long Treasuries, energy, gold and into stocks, tech. Money-flow card: RISK-OFF FLOWS, risk appetite 12th pct. Leading: Bitcoin, Energy, Communication Services, Gold.",
+    "Stance: BE STRICTER: keep the buy plan but smaller size and no early adds."
   ]
 }
