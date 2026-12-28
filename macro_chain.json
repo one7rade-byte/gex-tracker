@@ -29,32 +29,32 @@
     "gauges": {
       "ovx": {
         "label": "Oil volatility (OVX) jumping",
-        "move_10d": -2.409999000000006,
-        "percentile": 37.56613756613756,
+        "move_10d": -2.5499989999999997,
+        "percentile": 37.43386243386244,
         "turning": false
       },
       "curve": {
         "label": "Crude curve tightening (front month beating the 12-month strip)",
-        "move_10d": 0.012245683107507066,
-        "percentile": 75.92592592592592,
+        "move_10d": 0.013628184972189317,
+        "percentile": 77.77777777777777,
         "turning": false
       },
       "rbob": {
         "label": "Gasoline futures surging",
-        "move_10d": 0.029919789500488125,
-        "percentile": 69.97354497354497,
+        "move_10d": 0.02784025803165968,
+        "percentile": 68.91534391534391,
         "turning": false
       },
       "xle_qqq": {
         "label": "Money rotating from tech into energy",
-        "move_10d": 0.0001844492683737986,
+        "move_10d": -0.0002970748473294371,
         "percentile": 51.19047619047619,
         "turning": false
       },
       "breakeven": {
         "label": "5-year inflation expectations rising",
-        "move_10d": 0.07000000000000028,
-        "percentile": 77.24867724867725,
+        "move_10d": 0.08000000000000007,
+        "percentile": 78.96825396825396,
         "turning": false
       }
     }
@@ -71,7 +71,7 @@
     "y2": 4.85,
     "y10": 5.04,
     "y2_change_10d_bp": 11.0,
-    "fed_futures_implied": 4.349997999999999
+    "fed_futures_implied": 4.345000999999996
   },
   "derisk": [],
   "positioning": {
@@ -83,31 +83,31 @@
     "top_flows": [
       {
         "pair": "stocks_vs_bonds",
-        "move_20d": 0.0336,
+        "move_20d": 0.0345,
         "toward": "stocks",
         "away_from": "long Treasuries"
       },
       {
         "pair": "energy_vs_tech",
-        "move_20d": -0.0305,
+        "move_20d": -0.031,
         "toward": "tech",
         "away_from": "energy"
       },
       {
         "pair": "gold_vs_stocks",
-        "move_20d": -0.0303,
+        "move_20d": -0.0298,
         "toward": "stocks",
         "away_from": "gold"
       },
       {
         "pair": "junk_vs_treasuries",
-        "move_20d": 0.0063,
+        "move_20d": 0.0061,
         "toward": "junk bonds",
         "away_from": "Treasuries"
       },
       {
         "pair": "dollar",
-        "move_20d": 0.003,
+        "move_20d": 0.002,
         "toward": "the dollar",
         "away_from": null
       }
@@ -134,7 +134,7 @@
       "US Dollar Index",
       "Long-Term US Treasuries (20yr+)"
     ],
-    "risk_appetite_percentile": 11.9,
+    "risk_appetite_percentile": 12.2,
     "money_flow_state": "RISK-OFF FLOWS",
     "money_flow_strong_pairs_toward": [
       "US stocks",
@@ -161,7 +161,7 @@
     },
     "oil_alert_to_next_hike": null
   },
-  "generated_at": "2026-12-28T19:01:07+00:00",
+  "generated_at": "2026-12-28T23:01:23+00:00",
   "summary_lines": [
     "Oil shock: CALM (0 of 5)",
     "Rate-hike risk: RATE PRESSURE (rates tightening, not driven by oil). 2Y 4.85%, 11.0bp in 10 days",

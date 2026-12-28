@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T19:03:25+00:00",
+ "generated_at": "2026-12-28T23:03:54+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -9,50 +9,50 @@
    "ticker": "AAPL",
    "status": "no_shock",
    "date": "2026-12-28",
-   "day_pct": -0.4,
-   "five_day_pct": 1.9
+   "day_pct": -0.6,
+   "five_day_pct": 1.8
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
    "date": "2026-12-28",
-   "day_pct": -0.4,
-   "five_day_pct": 2.8
+   "day_pct": -0.6,
+   "five_day_pct": 2.6
   },
   "NVDA": {
    "ticker": "NVDA",
    "status": "no_shock",
    "date": "2026-12-28",
-   "day_pct": -1.0,
-   "five_day_pct": -0.6
+   "day_pct": 0.0,
+   "five_day_pct": 0.4
   },
   "AMZN": {
    "ticker": "AMZN",
    "status": "no_shock",
    "date": "2026-12-28",
    "day_pct": -0.1,
-   "five_day_pct": 3.6
+   "five_day_pct": 3.7
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
    "date": "2026-12-28",
    "day_pct": -0.9,
-   "five_day_pct": 2.8
+   "five_day_pct": 2.7
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
    "date": "2026-12-28",
-   "day_pct": -0.8,
-   "five_day_pct": 2.6
+   "day_pct": -1.1,
+   "five_day_pct": 2.3
   },
   "TSLA": {
    "ticker": "TSLA",
    "status": "no_shock",
    "date": "2026-12-28",
-   "day_pct": -2.3,
-   "five_day_pct": -2.2
+   "day_pct": -2.0,
+   "five_day_pct": -1.9
   }
  },
  "sp500_shocks": [
@@ -63,7 +63,7 @@
    "date": "2026-12-28",
    "drop_pct": -13.9,
    "excess_pct": -13.5,
-   "since_shock_pct": -0.5,
+   "since_shock_pct": 0.3,
    "score": 66,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -98,7 +98,7 @@
    "date": "2026-12-28",
    "drop_pct": -6.9,
    "excess_pct": -6.6,
-   "since_shock_pct": 5.6,
+   "since_shock_pct": 5.4,
    "score": 63,
    "band": 5,
    "verdict": "BUYABLE NEWS DIP",
@@ -137,7 +137,7 @@
    "date": "2026-12-28",
    "drop_pct": -6.5,
    "excess_pct": -7.1,
-   "since_shock_pct": 2.7,
+   "since_shock_pct": 3.1,
    "score": 60,
    "band": 4,
    "verdict": "LEANS BUYABLE",
