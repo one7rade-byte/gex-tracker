@@ -48,7 +48,7 @@ REGIME_CSV_HEADERS = [
     "skew_signal",        # panic_buy/normal/warning/black_swan_watch
     "gex_signal",         # positive/negative/deeply_negative
     # Combined signal
-    "regime_signal",      # STRONG_BUY/BUY_WATCH/STRONG_HOLD/HOLD/CAUTION/DEFENSIVE/CRISIS
+    "regime_signal",      # STRONG_BUY/BUY_WATCH/STRONG_HOLD/HOLD/CAUTION/DEFENSIVE/CRISIS/OVERSOLD_PANIC
     "black_swan_watch",   # True/False
     "black_swan_reasons", # pipe-separated list of warning signals
     "brief",              # one-sentence plain English summary
@@ -167,7 +167,24 @@ def get_flow_regime(composite, hyg, dxy, vix):
     return "risk_off"
 
 
+# S1 (approved 2026-12-25): a de-risk call at a deep oversold panic breaks the
+# "never exit into a drop" rule. Since 1995, CAUTION/DEFENSIVE days with RSI < 30
+# and VIX >= 30 were 13 episodes: first-day median +6.5% over 20 days, 10-11 of
+# 13 up, but 8 of 13 fell another 6-25% within 60 days -> follow the dip plan,
+# buy small, never de-risk. A real credit crisis (HYG < 68) still says CRISIS.
+PANIC_RSI, PANIC_VIX = 30.0, 30.0
+
+
 def get_regime_signal(composite, hyg, gex, rsi, skew, vix):
+    """Final signal; turns a de-risk call into OVERSOLD_PANIC at a deep panic (S1)."""
+    sig = _base_regime_signal(composite, hyg, gex, rsi, skew, vix)
+    if (sig in ("CAUTION", "DEFENSIVE") and rsi is not None and vix is not None
+            and rsi < PANIC_RSI and vix >= PANIC_VIX):
+        return "OVERSOLD_PANIC"
+    return sig
+
+
+def _base_regime_signal(composite, hyg, gex, rsi, skew, vix):
     """
     Final combined signal combining macro regime + GEX + RSI + SKEW.
     """
@@ -281,6 +298,8 @@ def get_brief(signal, composite, hyg, vix, gex, skew, flow_regime, bs_watch):
         return f"Strong buy setup — macro healthy (HYG ${hyg:.2f}), GEX {gex:.1f}B deeply negative, RSI oversold, SKEW {skew:.0f} shows panic hedging. Best entry conditions."
     if signal == "BUY_WATCH":
         return f"Buy watch — setup building. GEX negative with healthy credit (HYG ${hyg:.2f}). Scale in cautiously."
+    if signal == "OVERSOLD_PANIC":
+        return f"Oversold panic — RSI deeply oversold with VIX {vix:.1f}. Historically a buy-small zone, not a time to de-risk; more downside is possible, so follow the dip plan in steps."
     if signal == "DEFENSIVE":
         return f"Defensive positioning — HYG ${hyg:.2f} showing credit stress. No new longs until HYG recovers above $76."
     if signal == "CAUTION":
@@ -363,6 +382,7 @@ def update_gex_signal(date, regime_signal, composite_score, flow_regime):
             'CAUTION':     'AMBER Caution — overbought pullback, tighten stops',
             'DEFENSIVE':   'RED Defensive — credit stress, reduce exposure',
             'CRISIS':      'RED CRISIS — credit crisis, exit longs',
+            'OVERSOLD_PANIC': 'OVERSOLD PANIC — RSI under 30, VIX 30+: no de-risking, follow the dip plan',
         }
         display = signal_map.get(regime_signal, regime_signal)
 

@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "benchmark": "SPY",
   "rs_window_days": 21,
   "momentum_lag_days": 5,
   "note": "LEADING/IMPROVING = money flowing TOWARD (outperforming SPY and gaining, or still lagging but starting to gain). WEAKENING/LAGGING = money flowing AWAY FROM. Ranked by rs_momentum, most inflow-like first.",
   "ranked": [
+    {
+      "ticker": "BTC-USD",
+      "label": "Bitcoin",
+      "quadrant": "IMPROVING",
+      "rs_now": 79.94,
+      "rs_momentum": 9.67,
+      "return_21d": -17.67
+    },
     {
       "ticker": "XLE",
       "label": "Energy",
@@ -12,14 +20,6 @@
       "rs_now": 99.72,
       "rs_momentum": 5.38,
       "return_21d": 2.7
-    },
-    {
-      "ticker": "BTC-USD",
-      "label": "Bitcoin",
-      "quadrant": "IMPROVING",
-      "rs_now": 75.51,
-      "rs_momentum": 3.42,
-      "return_21d": -23.22
     },
     {
       "ticker": "XLC",
@@ -157,8 +157,8 @@
       "XLK"
     ],
     "IMPROVING": [
-      "XLE",
       "BTC-USD",
+      "XLE",
       "GLD",
       "XLF"
     ],
