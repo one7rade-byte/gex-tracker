@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T23:03:15+00:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T19:02:47+00:00",
  "model_built_at": "2026-11-16T04:01:15+00:00",
  "model_test_auc": 0.553,
  "lookback_sessions": 5,
@@ -8,128 +8,53 @@
   "AAPL": {
    "ticker": "AAPL",
    "status": "no_shock",
-   "date": "2026-12-29",
-   "day_pct": -0.1,
-   "five_day_pct": 0.4
+   "date": "2026-12-30",
+   "day_pct": -1.4,
+   "five_day_pct": -0.9
   },
   "MSFT": {
    "ticker": "MSFT",
    "status": "no_shock",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "day_pct": -0.4,
-   "five_day_pct": 0.7
+   "five_day_pct": 0.2
   },
   "NVDA": {
    "ticker": "NVDA",
    "status": "no_shock",
-   "date": "2026-12-29",
-   "day_pct": -1.2,
-   "five_day_pct": -0.9
+   "date": "2026-12-30",
+   "day_pct": -2.8,
+   "five_day_pct": 1.0
   },
   "AMZN": {
    "ticker": "AMZN",
    "status": "no_shock",
-   "date": "2026-12-29",
-   "day_pct": -0.0,
-   "five_day_pct": 1.6
+   "date": "2026-12-30",
+   "day_pct": -1.0,
+   "five_day_pct": -0.6
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "status": "no_shock",
-   "date": "2026-12-29",
-   "day_pct": -1.6,
-   "five_day_pct": -1.6
+   "date": "2026-12-30",
+   "day_pct": -1.7,
+   "five_day_pct": -3.1
   },
   "META": {
    "ticker": "META",
    "status": "no_shock",
-   "date": "2026-12-29",
-   "day_pct": -1.0,
-   "five_day_pct": -0.1
+   "date": "2026-12-30",
+   "day_pct": -2.8,
+   "five_day_pct": -4.1
   },
   "TSLA": {
    "ticker": "TSLA",
    "status": "no_shock",
-   "date": "2026-12-29",
-   "day_pct": -0.4,
-   "five_day_pct": -1.9
+   "date": "2026-12-30",
+   "day_pct": -0.1,
+   "five_day_pct": -2.1
   }
  },
- "sp500_shocks": [
-  {
-   "ticker": "CDNS",
-   "status": "shock",
-   "shock_date": "2026-12-22",
-   "date": "2026-12-29",
-   "drop_pct": -13.9,
-   "excess_pct": -13.5,
-   "since_shock_pct": 0.5,
-   "score": 66,
-   "band": 5,
-   "verdict": "BUYABLE NEWS DIP",
-   "tone": "green",
-   "hist_beat_spy_pct": 54.8,
-   "hist_median_excess_pct": 2.07,
-   "reasons": [
-    {
-     "sign": "+",
-     "text": "Market was also weak, so part of the drop isn't about the company"
-    }
-   ],
-   "features": {
-    "drop_pct": -13.864,
-    "excess_pct": -13.484,
-    "spy_day_pct": -0.38,
-    "vol_ratio": 1.669,
-    "gap_pct": -2.298,
-    "close_loc": 0.023,
-    "pre60_pct": -1.141,
-    "above_200ma": 0,
-    "off_52w_high_pct": -22.57,
-    "spy_20d_pct": 0.887,
-    "spy_above_200ma": 0,
-    "vix": 17.35
-   }
-  },
-  {
-   "ticker": "SN",
-   "status": "shock",
-   "shock_date": "2026-12-22",
-   "date": "2026-12-29",
-   "drop_pct": -6.9,
-   "excess_pct": -6.6,
-   "since_shock_pct": 4.8,
-   "score": 63,
-   "band": 5,
-   "verdict": "BUYABLE NEWS DIP",
-   "tone": "green",
-   "hist_beat_spy_pct": 54.8,
-   "hist_median_excess_pct": 2.07,
-   "reasons": [
-    {
-     "sign": "+",
-     "text": "Market was also weak, so part of the drop isn't about the company"
-    },
-    {
-     "sign": "+",
-     "text": "Most of the drop happened during the day, not as an overnight gap"
-    }
-   ],
-   "features": {
-    "drop_pct": -6.947,
-    "excess_pct": -6.567,
-    "spy_day_pct": -0.38,
-    "vol_ratio": 1.551,
-    "gap_pct": -0.856,
-    "close_loc": 0.252,
-    "pre60_pct": 42.545,
-    "above_200ma": 1,
-    "off_52w_high_pct": -4.114,
-    "spy_20d_pct": 0.887,
-    "spy_above_200ma": 0,
-    "vix": 17.35
-   }
-  }
- ],
+ "sp500_shocks": [],
  "note": "Dip Quality ranks news-driven drops by how similar past drops behaved. It is a modest edge (top band beat SPY ~55% vs ~39% for the bottom band, 2019+ out of sample), not a guarantee."
 }
