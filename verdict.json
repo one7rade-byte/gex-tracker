@@ -3,7 +3,7 @@
  "call": "HOLD: WAIT FOR A DIP LOW",
  "tone": "amber",
  "strong_buy": false,
- "line": "Buy 1 came on Nov 19 at 716.76; a buy setup is building but SPY isn't at a dip low (SPY only 1.5% below its 20-day high (needs 3%)). Next buy only at a dip alert, or if SPY closes below 655.32 (deep-drop switch, Buy 2).",
+ "line": "Buy 1 came on Nov 19 at 716.76; a buy setup is building but SPY isn't at a dip low (SPY only 1.4% below its 20-day high (needs 3%)). Next buy only at a dip alert, or if SPY closes below 655.32 (deep-drop switch, Buy 2).",
  "reasons": [
   {
    "label": "Buy plan",
@@ -13,7 +13,7 @@
   {
    "label": "Dip filter",
    "tone": "amber",
-   "text": "Setup only, no alert: SPY only 1.5% below its 20-day high (needs 3%)"
+   "text": "Setup only, no alert: SPY only 1.4% below its 20-day high (needs 3%)"
   },
   {
    "label": "Regime",
@@ -28,12 +28,12 @@
   {
    "label": "Money flow",
    "tone": "amber",
-   "text": "Risk-Off Flows, risk appetite 8th percentile; be patient on adds"
+   "text": "Risk-Off Flows, risk appetite 9th percentile; be patient on adds"
   },
   {
    "label": "Oil and rates",
    "tone": "gray",
-   "text": "Oil calm, rates calm; plateau watch: SPY, QQQ"
+   "text": "Oil calm, rates calm; plateau watch: SPY, QQQ, NVDA, GOOGL"
   },
   {
    "label": "Yield curve",

@@ -55,22 +55,22 @@
   },
   {
    "label": "RSI",
-   "text": "RSI(14) 50.5; first oversold 2026-11-20 at 689.81 (low since 688.57; typical retest zone ~659)",
+   "text": "RSI(14) 50.8; first oversold 2026-11-20 at 689.81 (low since 688.57; typical retest zone ~659)",
    "tone": "gray"
   },
   {
    "label": "Money flow",
-   "text": "Risk-Off Flows: risk appetite at the 8th percentile (falling over 20 days). Biggest moves: US over EM; bonds over stocks; defensives over cyclicals; Treasuries over junk. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
+   "text": "Risk-Off Flows: risk appetite at the 9th percentile (falling over 20 days). Biggest moves: US over EM; bonds over stocks; defensives over cyclicals; Treasuries over junk. Since 2010 at this level, a 10%+ drop followed within 120 days 30% of the time (all days 20%).",
    "tone": "amber"
   },
   {
    "label": "Yield curve",
-   "text": "Flat (the 10y-2y spread moved less than 10bp in 20 sessions). 2y 4.85%, 10y 5.07%, spread +0.22; 20d change 2y +0.11, 10y +0.14. Since 2010, SPY in this regime: median +6.0% over 120d with a 10%+ drop 21% of the time (all days: +6.7%, 21%). Curve caution off",
+   "text": "Flat (the 10y-2y spread moved less than 10bp in 20 sessions). 2y 4.83%, 10y 5.06%, spread +0.23; 20d change 2y -0.01, 10y +0.00. Since 2010, SPY in this regime: median +6.0% over 120d with a 10%+ drop 21% of the time (all days: +6.7%, 21%). Curve caution off",
    "tone": "gray"
   },
   {
    "label": "TQQQ",
-   "text": "entry zone open since 2026-11-20 (QQQ 608.45, -19.9%); past entries returned a median +150% in 12 months (3/5 positive). Stop adding if QQQ closes below 547.61 (10% under the entry). QQQ +9.8% since the entry. Keep TQQQ a small slice: a 3x fund bought at -20% in 2000 lost almost everything. If you rotate gains back to the index, do it in the Roth (no tax)",
+   "text": "entry zone open since 2026-11-20 (QQQ 608.45, -19.9%); past entries returned a median +150% in 12 months (3/5 positive). Stop adding if QQQ closes below 547.61 (10% under the entry). QQQ +10.1% since the entry. Keep TQQQ a small slice: a 3x fund bought at -20% in 2000 lost almost everything. If you rotate gains back to the index, do it in the Roth (no tax)",
    "tone": "green"
   }
  ],
@@ -78,7 +78,7 @@
  "ladder": {
   "ath": 779.09,
   "ath_date": "2026-10-06",
-  "last": 729.14,
+  "last": 729.61,
   "drawdown_pct": -6.4,
   "tiers": [
    {
@@ -106,7 +106,7 @@
    "date": "2026-11-20",
    "close": 689.81
   },
-  "ma50": 736.66,
+  "ma50": 736.67,
   "study": {
    "n_completed": 17,
    "single_buy": {
@@ -304,7 +304,7 @@
   }
  },
  "rsi_oversold": {
-  "rsi": 50.5,
+  "rsi": 50.8,
   "first_oversold_date": "2026-11-20",
   "first_oversold_close": 689.81,
   "vix_over_30": true,
@@ -319,8 +319,8 @@
  "tqqq": {
   "qqq_ath": 759.66,
   "qqq_ath_date": "2026-10-06",
-  "qqq_last": 668.35,
-  "qqq_dd_pct": -12.0,
+  "qqq_last": 669.63,
+  "qqq_dd_pct": -11.9,
   "trigger_level": 607.73,
   "entry_date": "2026-11-20",
   "status": "ZONE OPEN",
@@ -337,12 +337,12 @@
   "guard_hit": null
  },
  "yield_curve": {
-  "date": "2026-12-29",
-  "y2": 4.85,
-  "y10": 5.07,
-  "spread": 0.22,
-  "chg2": 0.11,
-  "chg10": 0.14,
+  "date": "2026-12-30",
+  "y2": 4.83,
+  "y10": 5.06,
+  "spread": 0.23,
+  "chg2": -0.01,
+  "chg10": 0.0,
   "regime": "FLAT",
   "meaning": "the 10y-2y spread moved less than 10bp in 20 sessions",
   "inverted": false,
@@ -370,13 +370,13 @@
   },
   "caution": false,
   "caution_why": [],
-  "hyg_ief_20d_pct": -0.26
+  "hyg_ief_20d_pct": -0.23
  },
  "money_flow": {
   "date": "2026-12-30",
-  "score": -0.99,
-  "percentile": 8.4,
-  "score_20d_change": -0.29,
+  "score": -0.97,
+  "percentile": 8.6,
+  "score_20d_change": -0.28,
   "state": "RISK-OFF FLOWS",
   "spy_vs_high_pct": -6.4,
   "risk_on_trigger_today": false,
@@ -387,53 +387,53 @@
     "name": "EM vs US",
     "toward": "US stocks",
     "risk_on": false,
-    "rel_60d_pct": -12.78,
-    "detail": "emerging markets lagged US stocks by 12.8% over 60 days",
-    "z": -2.31
+    "rel_60d_pct": -12.9,
+    "detail": "emerging markets lagged US stocks by 12.9% over 60 days",
+    "z": -2.33
    },
    {
     "key": "stocks_vs_bonds",
     "name": "Stocks vs bonds",
     "toward": "bonds",
     "risk_on": false,
-    "rel_60d_pct": -8.43,
-    "detail": "stocks lagged bonds by 8.4% over 60 days",
-    "z": -1.8
+    "rel_60d_pct": -8.29,
+    "detail": "stocks lagged bonds by 8.3% over 60 days",
+    "z": -1.78
    },
    {
     "key": "cyclical_vs_defens",
     "name": "Cyclicals vs defensives",
     "toward": "defensive sectors",
     "risk_on": false,
-    "rel_60d_pct": -16.42,
-    "detail": "cyclicals/tech lagged defensive sectors by 16.4% over 60 days",
-    "z": -1.75
+    "rel_60d_pct": -16.12,
+    "detail": "cyclicals/tech lagged defensive sectors by 16.1% over 60 days",
+    "z": -1.72
    },
    {
     "key": "credit_vs_treasury",
     "name": "Junk vs Treasuries",
     "toward": "Treasuries",
     "risk_on": false,
-    "rel_60d_pct": -2.97,
-    "detail": "junk bonds lagged Treasuries by 3.0% over 60 days",
-    "z": -1.52
+    "rel_60d_pct": -2.94,
+    "detail": "junk bonds lagged Treasuries by 2.9% over 60 days",
+    "z": -1.5
    },
    {
     "key": "dollar_inverted",
     "name": "Dollar",
     "toward": "the dollar",
     "risk_on": false,
-    "rel_60d_pct": -3.21,
+    "rel_60d_pct": -3.24,
     "detail": "dollar +3.3% over 60 days",
-    "z": -0.97
+    "z": -0.98
    },
    {
     "key": "small_vs_large",
     "name": "Small vs large caps",
     "toward": "large caps",
     "risk_on": false,
-    "rel_60d_pct": -1.66,
-    "detail": "small caps lagged large caps by 1.7% over 60 days",
+    "rel_60d_pct": -1.65,
+    "detail": "small caps lagged large caps by 1.6% over 60 days",
     "z": -0.23
    },
    {
@@ -441,18 +441,18 @@
     "name": "Copper vs gold",
     "toward": "gold",
     "risk_on": false,
-    "rel_60d_pct": -2.05,
-    "detail": "copper lagged gold by 2.1% over 60 days",
-    "z": -0.14
+    "rel_60d_pct": -1.62,
+    "detail": "copper lagged gold by 1.6% over 60 days",
+    "z": -0.1
    },
    {
     "key": "stocks_vs_gold",
     "name": "Stocks vs gold",
     "toward": "stocks",
     "risk_on": true,
-    "rel_60d_pct": 10.64,
-    "detail": "stocks beat gold by 10.6% over 60 days",
-    "z": 0.83
+    "rel_60d_pct": 10.91,
+    "detail": "stocks beat gold by 10.9% over 60 days",
+    "z": 0.84
    }
   ],
   "history_for_this_quintile": {
@@ -487,17 +487,17 @@
   ]
  },
  "flow_10d_pct": {
-  "smh_spy": 0.71,
-  "rsp_spy": -1.95,
-  "defensive_cyclical": -4.82,
-  "hyg_ief": 1.78
+  "smh_spy": 0.72,
+  "rsp_spy": -2.01,
+  "defensive_cyclical": -5.16,
+  "hyg_ief": 1.81
  },
  "verdict": {
   "date": "2026-12-30",
   "call": "HOLD: WAIT FOR A DIP LOW",
   "tone": "amber",
   "strong_buy": false,
-  "line": "Buy 1 came on Nov 19 at 716.76; a buy setup is building but SPY isn't at a dip low (SPY only 1.5% below its 20-day high (needs 3%)). Next buy only at a dip alert, or if SPY closes below 655.32 (deep-drop switch, Buy 2).",
+  "line": "Buy 1 came on Nov 19 at 716.76; a buy setup is building but SPY isn't at a dip low (SPY only 1.4% below its 20-day high (needs 3%)). Next buy only at a dip alert, or if SPY closes below 655.32 (deep-drop switch, Buy 2).",
   "reasons": [
    {
     "label": "Buy plan",
@@ -507,7 +507,7 @@
    {
     "label": "Dip filter",
     "tone": "amber",
-    "text": "Setup only, no alert: SPY only 1.5% below its 20-day high (needs 3%)"
+    "text": "Setup only, no alert: SPY only 1.4% below its 20-day high (needs 3%)"
    },
    {
     "label": "Regime",
@@ -522,12 +522,12 @@
    {
     "label": "Money flow",
     "tone": "amber",
-    "text": "Risk-Off Flows, risk appetite 8th percentile; be patient on adds"
+    "text": "Risk-Off Flows, risk appetite 9th percentile; be patient on adds"
    },
    {
     "label": "Oil and rates",
     "tone": "gray",
-    "text": "Oil calm, rates calm; plateau watch: SPY, QQQ"
+    "text": "Oil calm, rates calm; plateau watch: SPY, QQQ, NVDA, GOOGL"
    },
    {
     "label": "Yield curve",
