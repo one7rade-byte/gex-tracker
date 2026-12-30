@@ -2,10 +2,10 @@
 
 ## PRIORITY — beat SPY (added 2026-12-25, Simon: grow the portfolio faster than SPY with good risk)
 - B1. [TESTED 2026-12-26 — REJECTED, see WEEKLY_RESEARCH_LOG.md, research/tqqq_sleeve/] One-way trim of a TQQQ sleeve back to target. 2010 real w33: trim 1.5x 49.1x/-54.1% vs hold 93.6x/-77.9% vs QQQ 15.6x/-35.6% vs SPY 6.85x/-34.1%; DD saving rests on single trades (skip the 2013 trim = hold); 1999 edge = 1 trade; trim beat hold in 2/17 rolling decades. No trim rule.
-- B2. Best TQQQ sleeve size for a worst drawdown Simon can live with (e.g. no worse than SPY's 2022 -25% plus 10 points).
-    (2026-12-26, from B1) Include annual two-way rebalance to target as the sizing mechanism to test: at the same w it beat one-way trim on both end value and DD at 7/8 weights (2010 paths), beat hold in 12/17 rolling decades, but next-day vs same-close differs up to 15% and through 2000-02 it averages down to -94%. Use research/tqqq_sleeve/sleeve_rebalance_study.py (frontier section has w=5..50%). Every w33 config falls 87-97% in 2000-02: the livable-DD bar will likely force a small sleeve.
+- B2. [TESTED 2026-12-30 — WORTH WIRING IN as a sizing guide, awaiting Simon (S6, PR claude/pr-tqqq-sleeve-size); see WEEKLY_RESEARCH_LOG.md, research/tqqq_size/] SPY core + TQQQ rebalanced yearly: 5% (cutoff ~7%) keeps every bear since 1999 within SPY DD -10 pts; 15% (~18%) only for 2022-type bears / 2010+ real. 1999 sim +5% 8.13x/-62.0% vs SPY 5.73x/-56.5%; 2010 real +15% 15.76x/-40.6% vs SPY 6.85x/-34.1% (QQQ 15.59x/-35.6%). 5% cap rests on 2000-02 alone (LOO). Drifting sleeve fails at every w; QQQ core fails even at 0%.
+- B5. (new 2026-12-30, from B2) Size a DEEP-DROP-ONLY TQQQ sleeve (Simon's actual rule: TQQQ only in deep drops, bought at the deep-drop switch, rolled into SPY on recovery) under the same SPY-10 bar, vs the always-held 5% sleeve. B2 sized only an always-held sleeve.
 - B3. Individual stocks (Mag 7): bank gains back into the index after a recovery vs holding. Needs per-stock daily history (fetch via workflow_dispatch). Survivorship bias: compare within the group.
-- B4. Index core: SPY vs QQQ vs a SPY/QQQ mix as the base, with the current dip plan on top.
+- B4. Index core: SPY vs QQQ vs a SPY/QQQ mix as the base, with the current dip plan on top. (2026-12-30, from B2) QQQ core fails the SPY-10 bar at any size from 1999 (-83% in 2000-02) and misses by 0.2 pt in 2022 from 2010; on 2010 real QQQ alone matched SPY+15% TQQQ with less DD, and 45% QQQ beat SPY+5% TQQQ on both. Test the SPY/QQQ mix frontier under the same bar.
 
 ## PRIORITY — signal accuracy (added 2026-11-05 by Simon's request)
 Context: on 2026-11-05 SPY fell 4.4% to 734.40, yet regime_signal said only BUY_WATCH. STRONG_BUY had fired

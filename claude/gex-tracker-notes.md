@@ -3,7 +3,10 @@ NOTE 2026-11-01: original notes file was not found in the repo (branch or main);
 NOTE 2026-11-07: the original long-form notes live in the claude.ai Project "GEX " as doc `claude/gex-tracker-notes.md` (history through 2026-10-22). This repo file tracks research-routine state only.
 
 ## Known open items
-(updated 2026-12-26)
+(updated 2026-12-30)
+- B2 (TQQQ sleeve size) WORTH WIRING IN 2026-12-30 as a sizing guide, awaiting Simon: S6 in suggestions.json on PR branch claude/pr-tqqq-sleeve-size. SPY core + TQQQ rebalanced yearly: 5% (cutoff ~7%) passes every bear since 1999 at SPY DD -10 pts; 15% (~18%) only 2022-type / 2010+ real. 5% cap rests on 2000-02 alone. Drifting sleeve fails at every size; QQQ core fails even at 0%. Both checkers agree (recompute exact; audit: worth wiring in as a range). Next: B3 (Mag 7 bank-gains, needs per-stock history; TradingView connector can supply it), B4 (SPY/QQQ mix, now sharper), new B5 (deep-drop-only sleeve size).
+- Live 12-30: SPY ~729.15, regime BUY_WATCH (composite 3.9, GEX -7.3B), Quick Action SINGLE BUY. STRONG_BUY 20d n=23 56.5% +0.03 unchanged; 12-14 10d +5.41%. Event 11-05 STABILIZING 6/6; H/I +6.62%, confirmation entries -2.2/-3.1%. Buy 1 (716.76) +1.7%; deep-drop switch 655.32 not hit.
+- agent-knowledge repo still NOT in this task's GitHub scope (checked 12-30).
 - B1 (TQQQ sleeve one-way trim vs hold) REJECTED 2026-12-26, no change. 2010 real TQQQ w33: trim 1.5x 49.1x/-54.1% vs hold 93.6x/-77.9% vs QQQ 15.6x/-35.6% vs SPY 6.85x/-34.1%; DD saving rests on single trades (LOO), 1999 edge = one sale, trim beat hold 2/17 rolling decades. Annual 2-way rebalance folded into B2 (hypothesis). Next: B2 (sleeve size under a livable DD), then B3 (needs per-stock history), B4.
 - NEW data: research/tqqq_sleeve/tqqq_tradingview.csv = real TQQQ daily closes 2010-02-11..2026-12-24 via the TradingView connector (Yahoo/Stooq/FRED blocked from the sandbox). TradingView bars are split-adjusted only; it can also supply Mag 7 history for B3.
 - agent-knowledge repo is NOT in this scheduled task's GitHub scope (403): AGENTS.md / playbooks / lessons could not be read or updated. Simon needs to add it to the task.

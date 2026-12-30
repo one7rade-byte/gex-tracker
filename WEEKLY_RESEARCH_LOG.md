@@ -1,5 +1,54 @@
 # Weekly Research Log
 
+## 2026-12-30 — B2: best TQQQ sleeve size for a drawdown Simon can live with
+
+**VERDICT: WORTH WIRING IN as a sizing guide, awaiting Simon (suggestions.json S6 on PR branch claude/pr-tqqq-sleeve-size). No signal or dashboard change.** With an SPY core and one rebalance a year, **5% TQQQ (cutoff about 7%)** is the largest sleeve that keeps every SPY bear since 1999, including 2000-02, within SPY's drawdown minus 10 points. **15% (cutoff about 18%)** passes only for 2022-type bears and on the real-TQQQ 2010+ path. A drifting (never rebalanced) sleeve fails at every size from 2010. A QQQ core fails at every size, even with 0% TQQQ (QQQ alone fell -83.0% in 2000-02).
+
+**Data and method** (`research/tqqq_size/`: `sleeve_size_study.py`, `DEFINITIONS.md`, `results.json`, `FINDINGS.md`; reuses the B1 engine):
+- Same data as B1: price-only QQQ/SPY (flow_history.csv), sim TQQQ = 3x QQQ − (0.95% fee + 2×3m T-bill), real TQQQ (TradingView) from 2010-02-11. End 2026-12-24.
+- Grid: core SPY or QQQ; w 0/5/10/15/20/25/33/50%; hold vs annual 2-way rebalance; same-close and next-day. Paths 1999-03-10 (sim), 2000-01-03 (sim), 2010-02-11 (real), plus +1%/yr TQQQ cost stress.
+- Bar: 6 SPY episodes (≥15%): 2000-02, 2007-13 window (contains 2011), 2018Q4, 2020, 2022, 2025. Portfolio episode DD ≥ SPY episode DD − 10 pts in every one.
+
+**Results** (SPY core, annual, same close; end / CAGR / max DD / after tax):
+
+| Path | Config | End | CAGR | Max DD | After tax |
+|---|---|---|---|---|---|
+| 1999 sim | SPY | 5.73x | 6.48% | −56.5% | 5.02x |
+| 1999 sim | +5% TQQQ | 8.13x | 7.83% | −62.0% | 6.65x |
+| 1999 sim | +10% TQQQ | 11.05x | 9.03% | −67.7% | 8.55x |
+| 1999 sim | QQQ | 13.33x | 9.77% | −83.0% | 11.48x |
+| 2010 real | SPY | 6.85x | 12.08% | −34.1% | 5.97x |
+| 2010 real | +5% TQQQ | 9.16x | 14.04% | −36.3% | 7.66x |
+| 2010 real | +15% TQQQ | 15.76x | 17.76% | −40.6% | 12.35x |
+| 2010 real | +5% TQQQ, hold | 19.10x | 19.11% | −64.0% | 16.39x |
+| 2010 real | QQQ | 15.59x | 17.69% | −35.6% | 13.40x |
+
+- **Binding episode: 2000-02.** +10% falls −63.0% vs bar −59.1% (misses by 3.9 pts; robust to the Jan-2000 bad prints and to +1%/yr extra cost). +5%: −56.5%.
+- **Leave-one-episode-out:** drop 2000-02 → 15%; drop any other episode → 5%. The 5% cap rests on ONE simulated episode.
+- **Bar sensitivity:** −5 pts → 0%, −10 → 5%, −15 → 10%; proportional (1.4× SPY's DD) → 15%; literal "2022 no worse than −35%" → 15%.
+- **Next-day execution:** same max w; +5% 7.88x / −62.6%.
+- **Rolling 10y** (17 overlapping, ~2.7 independent): +5% beats SPY 16/17 (median 1.154x, worst 0.941x for the 2000 start; 2001 start a near-tie 1.004x); +10% 15/17 (median 1.321x, worst 0.873x).
+- **Fresh start at each SPY peak, +5%:** 2000 −55.6%, 2007 −59.1%, 2018 −22.0%, 2020 −35.9%, 2022 −28.0%, 2025 −20.9%. Through 2000-07 the sleeve still lags (0.92x vs 1.00x at SPY's recovery); through 2007-13 annual rebalancing gains (+10%: 1.08x vs 1.00x).
+- **Unlevered control** (auditor): long path, a 30% QQQ tilt gives 8.03x / −62.9% and fails 2000-02, so 5% TQQQ beats an equal-return QQQ tilt there. 2010 real: 45% QQQ 10.13x / −31.3% beats 5% TQQQ 9.16x / −36.3% on both. QQQ alone matches +15% TQQQ from 2010 with less drawdown → B4.
+
+**Failure cases.** 2000-02: annual rebalancing keeps buying a 3x Nasdaq fund through a −83% QQQ decline. 2010+: a held sleeve drifts until 2022 costs −64% (5%) to −80% (50%).
+
+**Checker verdicts.**
+- (1) **Recompute** from DEFINITIONS.md only: every number matched (episodes, all episode DDs at 5/10/15%, next-day 7.8808/−0.6255, after tax 6.6495, 2010 15.7629/−0.4055, hold 19.1008/−0.6397, max livable w, LOO, rolling).
+- (2) **Method audit:** no look-ahead. One bug (rolling ties counted as wins, e.g. SPY vs itself 11/17; fixed, w>0 unchanged). Added at its request: 2011 checked separately (real annual 15% −23.0% vs bar −29.4%), coarse grid / interpolated cutoffs, bar-sensitivity, QQQ control, P2000 not independent of P1999, tax simplifications (252-session LT, no $3k loss cap). **Recommended: worth wiring in as a sizing guide for Simon's approval, presented as a range.**
+
+**Through Simon's rules:** this tests an always-held sleeve rebalanced each January. Rebalancing buys after down years ("buy low") and never sells into a drop mid-year. It is NOT "TQQQ only in deep drops"; a deep-drop-only sleeve needs its own sizing test (new B5). The guide: cap a standing TQQQ sleeve at 5% of the portfolio (15% only if he accepts a 2000-style bust beyond SPY −10), keep the core in SPY, rebalance once a year, never let it drift.
+
+**Live check** (signal_performance_log through 12-29; event tracking_log through 12-29; SPY 12-29 close 736.27, 12-30 ~729.15):
+- Regime 12-30 **BUY_WATCH** (composite 3.9, GEX −7.3B) after HOLD 12-22..12-29. Quick Action: "BUY ZONE: SINGLE BUY", 2/5 confirmations.
+- **STRONG_BUY 20d n=23, 56.5%, +0.03 (unchanged).** 10d n=26, 57.7% / +0.80; new 12-14 10d **+5.41%**. 5d n=27 66.7% / +0.79. First December fire (12-04) resolves 20d ~2027-01-05; at 12-29 it is +1.0%.
+- BUY_WATCH 20d n=33 63.6% / −0.18; HOLD 20d n=21 47.6% / −0.40 (11-27 HOLD +1.53, 11-30 +0.22).
+- Event 2026-11-05 STABILIZING 6/6. Ledger: H/I (RSI<30, 690.43) **+6.62%** (max DD −0.22%); A/G +0.24%; confirmation entries B/C/F −2.24%, D/E −3.09%. Early/deep entries still ahead.
+- **Buy plan:** Buy 1 (−8%, 716.76, hit 11-19) is +1.7% at ~729.15. Deep-drop switch (655.32) not hit; one buy in a normal correction, as intended. SPY −6.4% from the 10-06 high (779.09).
+- No contradiction against a live rule.
+
+**Caveats:** one history; 2 deep episodes, both simulated; price-only; tax rates assumed (35/15). agent-knowledge repo still not in this task's GitHub scope (AGENTS.md/playbooks/lessons unreadable); followed rule 9 from the task prompt.
+
 ## 2026-12-26 — B1: trim a TQQQ sleeve back to its target when gains push it past a trim point, vs holding
 
 **VERDICT: REJECTED (no one-way trim rule). No signal change, no PR, nothing for suggestions.json.** Trimming gives up return in bull runs. The drawdown it saves comes from one or two individual trades, not from the rule. From 1999 its whole edge is one sale (1999-12-20). Annual two-way rebalancing looked better than trimming at the same weight. It is folded into B2 as a hypothesis, not a finding.
