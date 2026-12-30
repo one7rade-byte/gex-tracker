@@ -53,5 +53,15 @@
   "checked": "Independent recompute + data_quality.py",
   "status": "declined",
   "note": "Withdrawn 2026-12-25: logged RSI matches its own (simple-average) formula on every day. Switching formula would shift every RSI threshold."
+ },
+ {
+  "id": "S6",
+  "added": "2026-12-30",
+  "title": "Cap a standing TQQQ sleeve at 5% of the portfolio (15% only if you accept a 2000-style bust beyond SPY -10 pts), keep the core in SPY, rebalance once a year",
+  "why": "You asked how big the TQQQ sleeve can be with a drawdown you can live with (no worse than SPY's drop plus 10 points).",
+  "evidence": "Since 1999 (simulated TQQQ), SPY + 5% TQQQ rebalanced each January: 8.13x vs SPY 5.73x (after tax 6.65x vs 5.02x), worst drop -62.0% vs -56.5%, within SPY -10 pts in all 6 bears. 10% fails 2000-02 (-63.0% vs -59.1%). From 2010 (real TQQQ) 15% passes: 15.76x / -40.6% vs SPY 6.85x / -34.1%, but QQQ alone did 15.59x / -35.6%. A sleeve never rebalanced fails at every size (5% fell -64% in 2022). The 5% cap rests on the 2000-02 crash alone; without it 15% passes. One history, only 2 deep bears, both simulated. This sizes an always-held sleeve, not 'TQQQ only in deep drops' (still to test, B5).",
+  "checked": "Recompute from written definitions: every number matched. Method audit: no look-ahead, one rolling-count bug fixed (no effect); recommends a sizing guide presented as a range (5% / 15%).",
+  "status": "awaiting_ok",
+  "change": "None until you approve. If approved: show the sleeve cap and the once-a-year rebalance date on the dashboard's buy-plan panel (text only); no signal change."
  }
 ]
