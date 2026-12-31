@@ -1,136 +1,170 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "11:27 PM",
+  "date": "2026-12-31",
+  "generated_at": "07:00 PM",
   "overall_signal": "HOLD",
   "voo_vgt_action": "HOLD \u2014 No strong signal today. Market is in a mixed regime. Hold existing VOO/VGT positions. Wait for fear score to reach 6+ or bull score to confirm.",
-  "macro_picture": "SPY GEX is deeply negative at $-7.3B \u2014 dealers are net short gamma and amplifying moves in both directions. The market is in an unstable, high-energy state. VIX is 16.8 (calm, falling trend over 5 days). Term structure in contango \u2014 calm, orderly vol curve. SKEW at 150 is extreme \u2014 large institutions are paying a significant premium for deep OTM puts. This level historically precedes a sharp move within 2-4 weeks. GEX is improving over the past week \u2014 dealer positioning is becoming more supportive. Market headlines are dominated by macro fear themes (Fed, inflation, geopolitical) \u2014 this is broad market anxiety, not company-specific deterioration.",
-  "mag7_section": "AAPL OPPORTUNITY (moderate confidence) \u2014 RSI at 11th percentile of own history, 8 of last 10 days oversold, mixed drivers. Score 7/10. Below 200MA \u2014 scale in slowly. AMZN WATCH \u2014 score 6/10, RSI at 81th pct. Not yet at peak oversold but building. META WATCH \u2014 score 5/10, RSI at 71th pct. Not yet at peak oversold but building. TSLA WATCH \u2014 score 5/10, RSI at 98th pct. Not yet at peak oversold but building.",
+  "macro_picture": "SPY GEX is deeply negative at $-10.3B \u2014 dealers are net short gamma and amplifying moves in both directions. The market is in an unstable, high-energy state. VIX is 16.8 (calm, falling trend over 5 days). Term structure in contango \u2014 calm, orderly vol curve. SKEW at 149 is extreme \u2014 large institutions are paying a significant premium for deep OTM puts. This level historically precedes a sharp move within 2-4 weeks. GEX is improving over the past week \u2014 dealer positioning is becoming more supportive. Market headlines are dominated by macro fear themes (Fed, inflation, geopolitical) \u2014 this is broad market anxiety, not company-specific deterioration.",
+  "mag7_section": "AAPL OPPORTUNITY (moderate confidence) \u2014 RSI at 13th percentile of own history, 8 of last 10 days oversold, macro-driven selloff. Score 7/10. Below 200MA \u2014 scale in slowly. AMZN WATCH \u2014 score 6/10, RSI at 84th pct. Not yet at peak oversold but building. META WATCH \u2014 score 5/10, RSI at 73th pct. Not yet at peak oversold but building. TSLA WATCH \u2014 score 5/10, RSI at 98th pct. Not yet at peak oversold but building.",
   "watch_section": "VIX pushing above 22-25 (currently 16.8, needs +5.2 pts) with GEX remaining negative would trigger a high-conviction buy zone. GEX flipping positive would confirm dealer stabilization \u2014 that's the technical all-clear for loading.",
-  "ai_brief": "MACRO PICTURE: SPY GEX is deeply negative at $-7.3B \u2014 dealers are net short gamma and amplifying moves in both directions. The market is in an unstable, high-energy state. VIX is 16.8 (calm, falling trend over 5 days). Term structure in contango \u2014 calm, orderly vol curve. SKEW at 150 is extreme \u2014 large institutions are paying a significant premium for deep OTM puts. This level historically precedes a sharp move within 2-4 weeks. GEX is improving over the past week \u2014 dealer positioning is becoming more supportive. Market headlines are dominated by macro fear themes (Fed, inflation, geopolitical) \u2014 this is broad market anxiety, not company-specific deterioration.\n\nVOO/VGT ACTION: HOLD \u2014 No strong signal today. Market is in a mixed regime. Hold existing VOO/VGT positions. Wait for fear score to reach 6+ or bull score to confirm.\n\nMAG 7 OPPORTUNITIES: AAPL OPPORTUNITY (moderate confidence) \u2014 RSI at 11th percentile of own history, 8 of last 10 days oversold, mixed drivers. Score 7/10. Below 200MA \u2014 scale in slowly. AMZN WATCH \u2014 score 6/10, RSI at 81th pct. Not yet at peak oversold but building. META WATCH \u2014 score 5/10, RSI at 71th pct. Not yet at peak oversold but building. TSLA WATCH \u2014 score 5/10, RSI at 98th pct. Not yet at peak oversold but building.\n\nWATCH FOR: VIX pushing above 22-25 (currently 16.8, needs +5.2 pts) with GEX remaining negative would trigger a high-conviction buy zone. GEX flipping positive would confirm dealer stabilization \u2014 that's the technical all-clear for loading.\n\nOVERALL SIGNAL: HOLD",
+  "ai_brief": "MACRO PICTURE: SPY GEX is deeply negative at $-10.3B \u2014 dealers are net short gamma and amplifying moves in both directions. The market is in an unstable, high-energy state. VIX is 16.8 (calm, falling trend over 5 days). Term structure in contango \u2014 calm, orderly vol curve. SKEW at 149 is extreme \u2014 large institutions are paying a significant premium for deep OTM puts. This level historically precedes a sharp move within 2-4 weeks. GEX is improving over the past week \u2014 dealer positioning is becoming more supportive. Market headlines are dominated by macro fear themes (Fed, inflation, geopolitical) \u2014 this is broad market anxiety, not company-specific deterioration.\n\nVOO/VGT ACTION: HOLD \u2014 No strong signal today. Market is in a mixed regime. Hold existing VOO/VGT positions. Wait for fear score to reach 6+ or bull score to confirm.\n\nMAG 7 OPPORTUNITIES: AAPL OPPORTUNITY (moderate confidence) \u2014 RSI at 13th percentile of own history, 8 of last 10 days oversold, macro-driven selloff. Score 7/10. Below 200MA \u2014 scale in slowly. AMZN WATCH \u2014 score 6/10, RSI at 84th pct. Not yet at peak oversold but building. META WATCH \u2014 score 5/10, RSI at 73th pct. Not yet at peak oversold but building. TSLA WATCH \u2014 score 5/10, RSI at 98th pct. Not yet at peak oversold but building.\n\nWATCH FOR: VIX pushing above 22-25 (currently 16.8, needs +5.2 pts) with GEX remaining negative would trigger a high-conviction buy zone. GEX flipping positive would confirm dealer stabilization \u2014 that's the technical all-clear for loading.\n\nOVERALL SIGNAL: HOLD",
   "macro_trend": {
     "regime": "bear_warning",
     "vix_trend": "falling",
-    "vix_current": 16.75,
+    "vix_current": 16.82,
     "gex_trend": "improving",
-    "gex_current": -7.3,
+    "gex_current": -10.3,
     "fear_trend": "easing",
-    "fear_current": 5.0,
-    "bear_current": 5.0,
+    "fear_current": 6.0,
+    "bear_current": 6.0,
     "bull_current": 3.0,
     "neg_gex_days": 3,
-    "skew_current": 149.95,
+    "skew_current": 149.14,
     "term_struct": "contango",
     "above_200ma": "False",
-    "spy_rsi": 51.95
+    "spy_rsi": 52.26
   },
   "top_opportunity": {
     "ticker": "AAPL",
     "score": 7.0,
-    "reason": "RSI very oversold (bottom 11% of own history) | Options cheap (IV bottom 8% of own history) \u2014 good entry cost | Elevated put buying (P/C 78th pct) | GEX positive \u2014 dealers providing support | Above 200MA \u2014 uptrend intact, dip is buyable",
-    "news": "company_positive"
+    "reason": "RSI very oversold (bottom 13% of own history) | Options cheap (IV bottom 8% of own history) \u2014 good entry cost | Elevated put buying (P/C 78th pct) | GEX negative \u2014 unstable, watch for stabilization | Above 200MA \u2014 uptrend intact, dip is buyable",
+    "news": "macro_fear"
   },
   "avoid_names": [],
   "mag7_snapshot": {
     "AAPL": {
       "score": 7.0,
-      "rsi_pct": 10.7,
+      "rsi_pct": 13.2,
       "above_200ma": true,
-      "news": "company_positive",
+      "news": "macro_fear",
       "rsi_dir": "recovering",
       "days_oversold": 8,
       "headlines": [
-        "Does the AI risk feel 'more existential' for the first time?",
-        "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
-        "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
-        "Your Apple iPhone upgrade may soon get more expensive"
+        "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+        "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
+        "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+        "Apple Near Its High: Too Late To Buy?"
       ]
     },
     "MSFT": {
       "score": 4.0,
-      "rsi_pct": 51.0,
+      "rsi_pct": 53.8,
       "above_200ma": true,
-      "news": "neutral",
+      "news": "company_positive",
       "rsi_dir": "recovering",
       "days_oversold": 3,
       "headlines": [
-        "Microsoft\u2019s AI Monetization Push Is Gaining Momentum. Hedge Funds Are Taking Notice",
-        "Don\u2019t wait: Buy these stocks before a 10\u201315% rally",
-        "Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won't",
-        "Voters Sided Against Data Centers in 40 of 41 Ballot Measures. That\u2019s a Risk to Nvidia\u2019s Buyers"
+        "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
+        "Microsoft\u2019s AI Chief Is \u201cDeeply Shaken by What We\u2019re Seeing.\u201d That Adds Regulatory Risk to Microsoft\u2019s AI Spending",
+        "The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting",
+        "Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows"
       ]
     },
     "NVDA": {
       "score": 1.0,
-      "rsi_pct": 60.7,
+      "rsi_pct": 61.9,
       "above_200ma": false,
-      "news": "neutral",
+      "news": "company_positive",
       "rsi_dir": "recovering",
       "days_oversold": 2,
       "headlines": [
-        "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-        "OpenAI's chip bet could change its IPO story",
-        "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
-        "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each"
+        "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+        "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+        "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
+        "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target"
       ]
     },
     "GOOGL": {
       "score": 4.0,
-      "rsi_pct": 51.5,
+      "rsi_pct": 53.8,
       "above_200ma": false,
-      "news": "company_negative",
+      "news": "company_positive",
       "rsi_dir": "recovering",
       "days_oversold": 0,
       "headlines": [
-        "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers",
-        "What Moved SentinelOne Stock On Tuesday?",
-        "StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target",
-        "CrowdStrike Already Guards 127 Wyoming Agencies. Attacks Are Lifting the Stock"
+        "House Democrat has 3 blunt words for SpaceX and Anthropic",
+        "Berkshire Is Beating the S&amp;P 500 by 23 Points Since September",
+        "Should Investors Be Worried About Alphabet?",
+        "Cyber Budgets Are \u201cGoing to Double\u201d Over the Next 2 or 3 Years, per Dan Ives. That\u2019s Great News for Palo Alto"
       ]
     },
     "META": {
       "score": 5.0,
-      "rsi_pct": 71.4,
+      "rsi_pct": 73.1,
       "above_200ma": true,
-      "news": "macro_fear",
+      "news": "company_positive",
       "rsi_dir": "stable",
       "days_oversold": 0,
       "headlines": [
-        "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-        "Snap Soars 6% on Landmark Teen Safety Settlement of Up to $500 Million: \u201cAn Important Step Forward\u201d",
-        "AI\u2019s Build-Out Is \u201ca Credit Problem, Not the Underlying Rate Problem.\u201d Oracle and Meta Holders Should Watch Spreads",
-        "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI"
+        "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+        "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+        "Meta Platforms\u2019 (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
+        "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here\u2019s What You\u2019d Have Today"
       ]
     },
     "AMZN": {
       "score": 6.0,
-      "rsi_pct": 80.6,
+      "rsi_pct": 83.8,
       "above_200ma": true,
-      "news": "neutral",
+      "news": "company_positive",
       "rsi_dir": "recovering",
       "days_oversold": 0,
       "headlines": [
-        "Goldman Sees Amazon\u2019s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
-        "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
-        "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&amp;P 500 and Still Disappoint Wall Street",
-        "Chinese electric cars. Would you buy?"
+        "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+        "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
+        "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It\u2019s Not Tesla",
+        "Data Center ROI Confidence Offsets Capital Spending Concerns at Amazon.com (AMZN)"
       ]
     },
     "TSLA": {
       "score": 5.0,
-      "rsi_pct": 98.0,
+      "rsi_pct": 98.5,
       "above_200ma": true,
-      "news": "macro_fear",
+      "news": "company_positive",
       "rsi_dir": "recovering",
       "days_oversold": 7,
       "headlines": [
-        "Musk: Tesla vs Other Cars Is \u201cLike Smartphone vs Flip Phone.\u201d Near-Record Sales Say Tesla\u2019s Car Business Is Back",
-        "Musk: \u201cTesla Shanghai Is Incredible.\u201d It Built 1 Million Cars in 2026, and a Record Year Is in Reach",
-        "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over \u2018Tainted Data\u2019",
-        "Elon Musk Says \u2018Tesla Owners Are the Happiest\u2019 After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets"
+        "Watch Telsa\u2019s Optimus Gen 3 robots face off in a soccer match",
+        "Musk Calls Cybercab \u201ca Gamechanger.\u201d Gary Marcus\u2019s No Highways and 50 MPH Cap Say It\u2019s Still Early",
+        "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It\u2019s Not Tesla",
+        "Tesla\u2019s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position"
       ]
     }
   },
   "macro_headlines": [
+    {
+      "title": "This Boring Dollar Fund Beat the S&amp;P 500 in 2026",
+      "link": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/?.tsrc=rss",
+      "pub_date": "2026-12-31",
+      "tickers": [
+        "MARKET"
+      ],
+      "high_impact": true,
+      "sources": [],
+      "source_count": 1
+    },
+    {
+      "title": "Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally",
+      "link": "https://247wallst.com/investing/2026/12/31/jim-cramer-has-a-4-word-investing-rule-that-helped-nvidia-investors-capture-an-800-rally/?.tsrc=rss",
+      "pub_date": "2026-12-31",
+      "tickers": [
+        "NVDA"
+      ],
+      "high_impact": false,
+      "sources": [],
+      "source_count": 1
+    },
+    {
+      "title": "S&amp;P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+      "pub_date": "2026-12-30",
+      "tickers": [
+        "NVDA",
+        "QQQ"
+      ],
+      "high_impact": true,
+      "sources": [],
+      "source_count": 1
+    },
     {
       "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
       "link": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss",
@@ -154,32 +188,20 @@
       "source_count": 1
     },
     {
-      "title": "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes \u2013 Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build",
-      "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/cNdzd70RaQA?.tsrc=rss",
-      "pub_date": "2026-12-30",
+      "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "link": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
+      "pub_date": "2026-12-31",
       "tickers": [
-        "GOOGL",
-        "SPY"
+        "NVDA"
       ],
       "high_impact": false,
       "sources": [],
       "source_count": 1
     },
     {
-      "title": "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&amp;P 500 Fund",
-      "link": "https://www.trefis.com/stock/schd/articles/638555/schd-or-an-s-p-500-fund-for-10-years-of-income/2026-12-30?.tsrc=rss",
-      "pub_date": "2026-12-30",
-      "tickers": [
-        "MARKET"
-      ],
-      "high_impact": false,
-      "sources": [],
-      "source_count": 1
-    },
-    {
-      "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-      "link": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/?.tsrc=rss",
-      "pub_date": "2026-12-30",
+      "title": "Bitcoin (BTC-USD) Today: What the Cryptocurrency\u2019s Latest Rally Tells Investors They Should Watch Next",
+      "link": "https://247wallst.com/investing/2026/12/31/bitcoin-btc-usd-today-what-the-cryptocurrencys-latest-rally-tells-investors-they-should-watch-next/?.tsrc=rss",
+      "pub_date": "2026-12-31",
       "tickers": [
         "MARKET"
       ],
@@ -188,53 +210,32 @@
       "source_count": 1
     },
     {
-      "title": "The S&amp;P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-      "link": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss",
-      "pub_date": "2026-12-30",
+      "title": "Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus This Morning",
+      "link": "https://247wallst.com/investing/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning-2/?.tsrc=rss",
+      "pub_date": "2026-12-31",
       "tickers": [
-        "MARKET"
+        "SPY",
+        "QQQ"
       ],
       "high_impact": false,
       "sources": [],
       "source_count": 1
     },
     {
-      "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other",
-      "link": "https://247wallst.com/investing/2026/12/30/goldman-is-cutting-memory-stocks-with-one-hand-and-calling-micron-a-buy-with-the-other/?.tsrc=rss",
-      "pub_date": "2026-12-30",
+      "title": "Geopolitical Strains Lower Pre-Markets on New Year's Eve",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html?.tsrc=rss",
+      "pub_date": "2026-12-31",
       "tickers": [
         "MARKET"
       ],
-      "high_impact": false,
+      "high_impact": true,
       "sources": [],
       "source_count": 1
     },
     {
-      "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
-      "link": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30?.tsrc=rss",
-      "pub_date": "2026-12-30",
-      "tickers": [
-        "MARKET"
-      ],
-      "high_impact": false,
-      "sources": [],
-      "source_count": 1
-    },
-    {
-      "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
-      "link": "https://247wallst.com/investing/2026/12/30/eaton-has-a-20-billion-backlog-and-its-worst-quarter-in-a-decade/?.tsrc=rss",
-      "pub_date": "2026-12-30",
-      "tickers": [
-        "MARKET"
-      ],
-      "high_impact": false,
-      "sources": [],
-      "source_count": 1
-    },
-    {
-      "title": "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here\u2019s What $5,000 Invested 10 Years Ago Is Worth Now",
-      "link": "https://247wallst.com/investing/2026/12/30/hormel-is-the-second-highest-yielding-dividend-aristocrat-heres-what-5000-invested-10-years-ago-is-worth-now/?.tsrc=rss",
-      "pub_date": "2026-12-30",
+      "title": "The S&amp;P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+      "link": "https://www.fool.com/investing/2026/12/31/sp-500-isnt-as-passive-as-most-investors-think-what-happens-behind-scenes/?.tsrc=rss",
+      "pub_date": "2026-12-31",
       "tickers": [
         "MARKET"
       ],
