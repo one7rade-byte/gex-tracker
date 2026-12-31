@@ -16,11 +16,11 @@
   "min_ret": 0.01
  },
  "today": {
-  "date": "2026-12-30",
-  "regime_signal": "BUY_WATCH",
-  "candidate": true,
+  "date": "2026-12-31",
+  "regime_signal": "HOLD",
+  "candidate": false,
   "fired": false,
-  "held_back": "SPY only 1.4% below its 20-day high (needs 3%)"
+  "held_back": null
  },
  "alerts": [
   {
