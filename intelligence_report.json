@@ -1,12 +1,12 @@
 {
   "date": "2027-01-01",
-  "generated_at": "07:00 PM",
+  "generated_at": "11:00 PM",
   "overall_signal": "HOLD",
   "voo_vgt_action": "HOLD \u2014 No strong signal today. Market is in a mixed regime. Hold existing VOO/VGT positions. Wait for fear score to reach 6+ or bull score to confirm.",
   "macro_picture": "SPY GEX is deeply negative at $-11.7B \u2014 dealers are net short gamma and amplifying moves in both directions. The market is in an unstable, high-energy state. VIX is 17.7 (calm, falling trend over 5 days). Term structure in contango \u2014 calm, orderly vol curve. SKEW at 148 is extreme \u2014 large institutions are paying a significant premium for deep OTM puts. This level historically precedes a sharp move within 2-4 weeks. GEX is improving over the past week \u2014 dealer positioning is becoming more supportive. No dominant negative news theme today \u2014 market moves appear technical rather than news-driven.",
-  "mag7_section": "AAPL WATCH \u2014 score 6/10, RSI at 25th pct. Not yet at peak oversold but building. AMZN WATCH \u2014 score 6/10, RSI at 91th pct. Not yet at peak oversold but building. META WATCH \u2014 score 5/10, RSI at 73th pct. Not yet at peak oversold but building. MSFT WATCH \u2014 score 4/10, RSI at 73th pct. Not yet at peak oversold but building.",
+  "mag7_section": "AAPL WATCH \u2014 score 6/10, RSI at 25th pct. Not yet at peak oversold but building. AMZN WATCH \u2014 score 6/10, RSI at 91th pct. Not yet at peak oversold but building. META AVOID \u2014 structural news (fraud / restatement / bankruptcy-type): 'What Could Meta Platforms (META) Discovery In California Sca...' This is the kind of news that can change the story; don't buy until it's resolved. TSLA WATCH \u2014 score 5/10, RSI at 99th pct. Not yet at peak oversold but building.",
   "watch_section": "VIX pushing above 22-25 (currently 17.7, needs +4.3 pts) with GEX remaining negative would trigger a high-conviction buy zone. GEX flipping positive would confirm dealer stabilization \u2014 that's the technical all-clear for loading.",
-  "ai_brief": "MACRO PICTURE: SPY GEX is deeply negative at $-11.7B \u2014 dealers are net short gamma and amplifying moves in both directions. The market is in an unstable, high-energy state. VIX is 17.7 (calm, falling trend over 5 days). Term structure in contango \u2014 calm, orderly vol curve. SKEW at 148 is extreme \u2014 large institutions are paying a significant premium for deep OTM puts. This level historically precedes a sharp move within 2-4 weeks. GEX is improving over the past week \u2014 dealer positioning is becoming more supportive. No dominant negative news theme today \u2014 market moves appear technical rather than news-driven.\n\nVOO/VGT ACTION: HOLD \u2014 No strong signal today. Market is in a mixed regime. Hold existing VOO/VGT positions. Wait for fear score to reach 6+ or bull score to confirm.\n\nMAG 7 OPPORTUNITIES: AAPL WATCH \u2014 score 6/10, RSI at 25th pct. Not yet at peak oversold but building. AMZN WATCH \u2014 score 6/10, RSI at 91th pct. Not yet at peak oversold but building. META WATCH \u2014 score 5/10, RSI at 73th pct. Not yet at peak oversold but building. MSFT WATCH \u2014 score 4/10, RSI at 73th pct. Not yet at peak oversold but building.\n\nWATCH FOR: VIX pushing above 22-25 (currently 17.7, needs +4.3 pts) with GEX remaining negative would trigger a high-conviction buy zone. GEX flipping positive would confirm dealer stabilization \u2014 that's the technical all-clear for loading.\n\nOVERALL SIGNAL: HOLD",
+  "ai_brief": "MACRO PICTURE: SPY GEX is deeply negative at $-11.7B \u2014 dealers are net short gamma and amplifying moves in both directions. The market is in an unstable, high-energy state. VIX is 17.7 (calm, falling trend over 5 days). Term structure in contango \u2014 calm, orderly vol curve. SKEW at 148 is extreme \u2014 large institutions are paying a significant premium for deep OTM puts. This level historically precedes a sharp move within 2-4 weeks. GEX is improving over the past week \u2014 dealer positioning is becoming more supportive. No dominant negative news theme today \u2014 market moves appear technical rather than news-driven.\n\nVOO/VGT ACTION: HOLD \u2014 No strong signal today. Market is in a mixed regime. Hold existing VOO/VGT positions. Wait for fear score to reach 6+ or bull score to confirm.\n\nMAG 7 OPPORTUNITIES: AAPL WATCH \u2014 score 6/10, RSI at 25th pct. Not yet at peak oversold but building. AMZN WATCH \u2014 score 6/10, RSI at 91th pct. Not yet at peak oversold but building. META AVOID \u2014 structural news (fraud / restatement / bankruptcy-type): 'What Could Meta Platforms (META) Discovery In California Sca...' This is the kind of news that can change the story; don't buy until it's resolved. TSLA WATCH \u2014 score 5/10, RSI at 99th pct. Not yet at peak oversold but building.\n\nWATCH FOR: VIX pushing above 22-25 (currently 17.7, needs +4.3 pts) with GEX remaining negative would trigger a high-conviction buy zone. GEX flipping positive would confirm dealer stabilization \u2014 that's the technical all-clear for loading.\n\nOVERALL SIGNAL: HOLD",
   "macro_trend": {
     "regime": "bear_warning",
     "vix_trend": "falling",
@@ -29,7 +29,9 @@
     "reason": "",
     "news": ""
   },
-  "avoid_names": [],
+  "avoid_names": [
+    "META"
+  ],
   "mag7_snapshot": {
     "AAPL": {
       "score": 6.0,
@@ -39,10 +41,10 @@
       "rsi_dir": "recovering",
       "days_oversold": 8,
       "headlines": [
+        "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+        "How Much Risk is AI Market Concentration Posing?",
         "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still Buying",
-        "Apple Stock Is Beating the S&amp;P 500 by 12 Points Since Tim Cook Stepped Down",
-        "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
-        "Apple Reportedly Agreed to Samsung\u2019s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron\u2019s Phone Memory Pricing Holds"
+        "Apple Stock Is Beating the S&amp;P 500 by 12 Points Since Tim Cook Stepped Down"
       ]
     },
     "MSFT": {
@@ -51,26 +53,26 @@
       "above_200ma": true,
       "news": "company_positive",
       "rsi_dir": "recovering",
-      "days_oversold": 2,
+      "days_oversold": 1,
       "headlines": [
+        "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
         "$6K/month teaching Microsoft Excel",
         "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover\u2014The \u201cSafe\u201d Giant Might Crack First",
-        "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
-        "Cloud AI Today - NexusTek Gains Recognition in Secure AI Productivity"
+        "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft"
       ]
     },
     "NVDA": {
       "score": 1.0,
       "rsi_pct": 73.7,
       "above_200ma": false,
-      "news": "company_negative",
+      "news": "macro_fear",
       "rsi_dir": "recovering",
       "days_oversold": 2,
       "headlines": [
-        "3 Quantum Computing Stocks That Could Help Make You a Fortune",
-        "AI Compute Is \u201cReally a Race of Two,\u201d Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-        "\u2018NVIDIA Is Rigorous About Consistent Pricing,\u2019 Says Elon Musk. NVDA Sank 27% in 2026. Here\u2019s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
-        "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
+        "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+        "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+        "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+        "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says"
       ]
     },
     "GOOGL": {
@@ -81,24 +83,24 @@
       "rsi_dir": "recovering",
       "days_oversold": 0,
       "headlines": [
-        "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
-        "Billionaire Chris Hohn Has $4.9 Billion Invested in These 2 Railroad Stocks, More Than His Entire Google Stake",
-        "Is Alphabet (GOOGL) Facing A Turning Point After Its $1 Billion AI Settlement?",
-        "Billionaire Bill Ackman Warns of a \u2018Massive\u2019 Cybersecurity Threat and These 2 Stocks Could Benefit"
+        "PFF Charges 0.45% and Yields About 6.4%. Global X\u2019s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+        "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+        "Gemini Predicts Where Solana Could Be by the End of January",
+        "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?"
       ]
     },
     "META": {
       "score": 5.0,
       "rsi_pct": 72.7,
       "above_200ma": true,
-      "news": "company_positive",
-      "rsi_dir": "stable",
+      "news": "structural",
+      "rsi_dir": "getting_more_oversold",
       "days_oversold": 0,
       "headlines": [
+        "Opinion: \u201cMeta Could Benefit From an AI Bust,\u201d per Dan Niles. Here Are His Other 2027 Picks",
+        "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
         "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s",
-        "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have",
-        "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-        "The 2027 AI trade: Buy intelligence, question infrastructure"
+        "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have"
       ]
     },
     "AMZN": {
@@ -109,24 +111,24 @@
       "rsi_dir": "recovering",
       "days_oversold": 0,
       "headlines": [
+        "1 Reason to Buy Amazon Stock for the New Year",
         "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
         "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
-        "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s",
-        "Cathie Wood Just Sold $7 Million of Amazon Across 2 ARK Funds"
+        "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s"
       ]
     },
     "TSLA": {
-      "score": 4.0,
+      "score": 5.0,
       "rsi_pct": 99.0,
       "above_200ma": true,
       "news": "company_positive",
       "rsi_dir": "recovering",
-      "days_oversold": 6,
+      "days_oversold": 5,
       "headlines": [
         "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
         "8 bold AI predictions for 2027",
-        "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
-        "Tesla's European Comeback Could Get Another Boost"
+        "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+        "Tesla faces a looming test that could redefine its future"
       ]
     }
   },
@@ -154,9 +156,20 @@
       "source_count": 1
     },
     {
-      "title": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss",
-      "pub_date": "2026-12-31",
+      "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+      "link": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/?.tsrc=rss",
+      "pub_date": "2027-01-01",
+      "tickers": [
+        "MARKET"
+      ],
+      "high_impact": false,
+      "sources": [],
+      "source_count": 1
+    },
+    {
+      "title": "You\u2019re About to Pull Out Your W-2s. $1,000 in H&amp;R Block Five Years Ago Has More Than Doubled",
+      "link": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss",
+      "pub_date": "2027-01-01",
       "tickers": [
         "MARKET"
       ],
@@ -222,17 +235,6 @@
     {
       "title": "Warren Buffett\u2019s Simple Investing Bet Returned 125.8%. 1 of Wall Street\u2019s Handpicked Funds Managed Just 2.8%",
       "link": "https://247wallst.com/investing/2027/01/01/warren-buffetts-simple-investing-bet-returned-125-8-1-of-wall-streets-handpicked-funds-managed-just-2-8/?.tsrc=rss",
-      "pub_date": "2027-01-01",
-      "tickers": [
-        "MARKET"
-      ],
-      "high_impact": false,
-      "sources": [],
-      "source_count": 1
-    },
-    {
-      "title": "Stocks Rose Four Years Running. Should You Sell Some?",
-      "link": "https://www.trefis.com/stock/spy/articles/640966/stocks-rose-four-years-running-should-you-sell-some/2027-01-01?.tsrc=rss",
       "pub_date": "2027-01-01",
       "tickers": [
         "MARKET"
